@@ -1,0 +1,1 @@
+{{- $l := slice }}{{ range site.Pages }}{{ if and .Params.hub (or (eq .Section "tools") (eq .Kind "section")) }}{{ $l = $l | append (dict "u" .RelPermalink "t" .Params.h1) }}{{ end }}{{ end }}{{ $l | jsonify -}}

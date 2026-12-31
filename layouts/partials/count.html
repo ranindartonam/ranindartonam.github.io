@@ -1,0 +1,3 @@
+{{- $n := int . }}{{ $a := mod $n 10 }}{{ $b := mod $n 100 }}{{ $word := "narzędzi" }}
+{{- if eq $n 1 }}{{ $word = "narzędzie" }}{{ else if and (ge $a 2) (le $a 4) (or (lt $b 12) (gt $b 14)) }}{{ $word = "narzędzia" }}{{ end }}
+{{- return (printf "%d %s" $n $word) -}}

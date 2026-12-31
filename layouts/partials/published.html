@@ -1,0 +1,1 @@
+{{ $s := newScratch }}{{ range where site.RegularPages "Section" "tools" }}{{ $s.SetInMap "m" .RelPermalink true }}{{ end }}{{ return ($s.Get "m" | default dict) }}

@@ -1,0 +1,5 @@
+{{ $items := slice (dict "@type" "ListItem" "position" 1 "name" "Strona główna" "item" site.Home.Permalink) }}
+{{ with .Params.hub }}{{ with partialCached "hubpage.html" . . }}{{ if ne .RelPermalink $.RelPermalink }}{{ $items = $items | append (dict "@type" "ListItem" "position" 2 "name" .Params.h1 "item" .Permalink) }}{{ end }}{{ end }}{{ end }}
+{{ if .IsHome }}{{ $s := dict "@context" "https://schema.org" "@graph" (slice (dict "@type" "WebSite" "name" "PL" "url" .Permalink "inLanguage" "pl") (dict "@type" "Organization" "name" "PL" "url" .Permalink)) }}<script type="application/ld+json">{{ $s | jsonify | safeJS }}</script>
+{{ else }}{{ $items = $items | append (dict "@type" "ListItem" "position" (add (len $items) 1) "name" .Params.h1 "item" .Permalink) }}<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $items | jsonify | safeJS }}</script>{{ end }}
+{{ if eq .Kind "section" }}<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Params.h1 "url" .Permalink | jsonify | safeJS }}</script>{{ end }}

@@ -1,0 +1,1 @@
+{{ $r := false }}{{ $k := . }}{{ range where site.Pages "Kind" "section" }}{{ if eq .Params.hub $k }}{{ $r = . }}{{ end }}{{ end }}{{ return $r }}

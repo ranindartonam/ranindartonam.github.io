@@ -1,0 +1,38 @@
+.ink { max-width: 720px; margin: 1.5rem auto; }
+.ink *, .ink *::before, .ink *::after { box-sizing: border-box; }
+.ink-tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: .8rem; }
+.ink button, .ink select, .ink input, .ink textarea { font: inherit; color: inherit; }
+.ink button { cursor: pointer; padding: .5rem .9rem; border: 1px solid #8886; border-radius: 8px; background: transparent; }
+.ink button:hover { border-color: #4f46e5; }
+.ink :focus-visible { outline: 3px solid #818cf8; outline-offset: 2px; }
+.ink [role="tab"][aria-selected="true"] { background: #4f46e5; border-color: #4f46e5; color: #fff; }
+.ink-panel { border: 1px solid #8886; border-radius: 12px; padding: 1rem; }
+.ink-panel[hidden] { display: none; }
+.ink-panel h3 { margin: .5rem 0; }
+.ink label { display: block; margin: .6rem 0 .25rem; font-weight: 600; }
+.ink textarea, .ink input[type="text"], .ink input[type="number"], .ink select {
+  width: 100%; padding: .55rem .7rem; border: 1px solid #8886; border-radius: 8px; background: transparent;
+}
+.ink select option { color: #111; }
+.ink textarea { resize: vertical; }
+.ink-row { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-top: .7rem; }
+.ink-row label { margin: 0; }
+.ink-row select, .ink-row input[type="number"] { width: auto; max-width: 100%; }
+.ink-note { font-size: .9em; opacity: .8; }
+.ink-result { overflow-wrap: anywhere; white-space: pre-wrap; }
+.ink-status { min-height: 1.5em; text-align: center; font-weight: 600; }
+.ink .ink-cover { position: relative; display: block; width: 100%; min-height: 5rem; overflow: hidden; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ink-cover span { display: block; filter: blur(9px); user-select: none; transition: filter .4s; }
+.ink-cover::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image: radial-gradient(currentColor 1px, transparent 1.5px), radial-gradient(currentColor 1px, transparent 1.5px);
+  background-size: 7px 7px, 11px 11px;
+  opacity: .5; transition: opacity .4s; animation: ink-shimmer 1.2s linear infinite;
+}
+.ink-cover[aria-pressed="true"] span { filter: none; user-select: text; }
+.ink-cover[aria-pressed="true"]::after { opacity: 0; }
+@keyframes ink-shimmer { to { background-position: 14px 7px, -11px 11px; } }
+@media (prefers-reduced-motion: reduce) {
+  .ink-cover::after { animation: none; }
+  .ink-cover span, .ink-cover::after { transition: none; }
+}

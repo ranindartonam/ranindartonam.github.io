@@ -1,0 +1,19 @@
+baseURL = "https://ranindartonam.github.io/"
+languageCode = "pl"
+title = "PL"
+enableRobotsTXT = true
+disableKinds = ["taxonomy","term","RSS"]
+[params]
+  ads = false        # true only after a Google-certified CMP is set up
+  adPlaceholder = false   # true = tampilkan kotak REKLAMA saat preview
+  adClient = ""      # ca-pub-...
+  popular = ["/calculator/percent/", "/emoji/list/", "/random/password/", "/test/keyboard/"]  # homepage chips
+[pagination]
+  pagerSize = 64
+[outputs]
+  home = ["html","json"]
+  section = ["html"]
+[minify]
+  minifyOutput = true
+[markup.goldmark.renderer]
+  unsafe = true

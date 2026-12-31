@@ -1,0 +1,7 @@
+{{ define "main" }}{{ partial "crumbs.html" . }}
+{{ $all := where (where site.RegularPages "Section" "tools") "Params.hub" .Params.hub }}{{ $pg := .Paginate $all }}
+{{ $hub := dict }}{{ range where hugo.Data.hubs "key" .Params.hub }}{{ $hub = . }}{{ end }}
+<div class="hubhead">{{ with $hub.icon }}<span class="box">{{ partial "icon.html" . }}</span>{{ end }}<div><h1>{{ .Params.h1 }}</h1>{{ with $hub.desc }}<p class="sub">{{ . }}</p>{{ end }}</div><span class="label">{{ partial "count.html" (len $all) }}</span></div>
+<div class="grid">{{ range $pg.Pages }}{{ partial "card.html" . }}{{ end }}</div>
+{{ if gt $pg.TotalPages 1 }}<nav class="pager" aria-label="Strony">{{ range $pg.Pagers }}<a href="{{ .URL }}"{{ if eq . $pg }} class="on" aria-current="page"{{ end }}>{{ .PageNumber }}</a>{{ end }}</nav>{{ end }}
+{{ partial "ad.html" (dict "page" . "c" "mid") }}{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}{{ end }}

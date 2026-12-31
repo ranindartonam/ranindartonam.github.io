@@ -1,0 +1,1 @@
+<nav class="bc" aria-label="Okruszki"><a href="/">Strona główna</a>{{ with .Params.hub }}{{ if ne $.Kind "section" }}{{ with partialCached "hubpage.html" . . }}{{ partial "icon.html" "chevron-right" }}<a href="{{ .RelPermalink }}">{{ .Params.h1 }}</a>{{ end }}{{ end }}{{ end }}{{ partial "icon.html" "chevron-right" }}<span aria-current="page">{{ .Params.h1 }}</span></nav>

@@ -1,0 +1,12786 @@
+{
+ "/cool-text/cursive/": [
+  [
+   "/cool-text/invisible-ink/",
+   "Niewidzialny tusz"
+  ],
+  [
+   "/cool-text/small-caps/",
+   "Generator małych liter"
+  ],
+  [
+   "/cool-text/strikethrough-text/",
+   "Generator przekreślonego tekstu"
+  ],
+  [
+   "/cool-text/upside-down/",
+   "Generator tekstu do góry nogami"
+  ],
+  [
+   "/cool-text/zalgo-text/",
+   "Konwerter tekstu Zalgo"
+  ],
+  [
+   "/instagram/fonts/",
+   "Czcionki na Instagramie"
+  ],
+  [
+   "/cool-text/bold-italic/",
+   "Pogrubienie / kursywa"
+  ],
+  [
+   "/cool-text/bubble/",
+   "Generator tekstu bąbelkowego"
+  ]
+ ],
+ "/cool-text/invisible-ink/": [
+  [
+   "/cool-text/small-caps/",
+   "Generator małych liter"
+  ],
+  [
+   "/cool-text/strikethrough-text/",
+   "Generator przekreślonego tekstu"
+  ],
+  [
+   "/cool-text/upside-down/",
+   "Generator tekstu do góry nogami"
+  ],
+  [
+   "/cool-text/zalgo-text/",
+   "Konwerter tekstu Zalgo"
+  ],
+  [
+   "/instagram/fonts/",
+   "Czcionki na Instagramie"
+  ],
+  [
+   "/cool-text/bold-italic/",
+   "Pogrubienie / kursywa"
+  ],
+  [
+   "/cool-text/bubble/",
+   "Generator tekstu bąbelkowego"
+  ],
+  [
+   "/cool-text/old-english/",
+   "Stary angielski generator tekstów"
+  ]
+ ],
+ "/cool-text/small-caps/": [
+  [
+   "/cool-text/strikethrough-text/",
+   "Generator przekreślonego tekstu"
+  ],
+  [
+   "/cool-text/upside-down/",
+   "Generator tekstu do góry nogami"
+  ],
+  [
+   "/cool-text/zalgo-text/",
+   "Konwerter tekstu Zalgo"
+  ],
+  [
+   "/instagram/fonts/",
+   "Czcionki na Instagramie"
+  ],
+  [
+   "/cool-text/bold-italic/",
+   "Pogrubienie / kursywa"
+  ],
+  [
+   "/cool-text/bubble/",
+   "Generator tekstu bąbelkowego"
+  ],
+  [
+   "/cool-text/old-english/",
+   "Stary angielski generator tekstów"
+  ],
+  [
+   "/cool-text/serif/",
+   "Tekst serif / sans-serif"
+  ]
+ ],
+ "/cool-text/strikethrough-text/": [
+  [
+   "/cool-text/upside-down/",
+   "Generator tekstu do góry nogami"
+  ],
+  [
+   "/cool-text/zalgo-text/",
+   "Konwerter tekstu Zalgo"
+  ],
+  [
+   "/instagram/fonts/",
+   "Czcionki na Instagramie"
+  ],
+  [
+   "/cool-text/bold-italic/",
+   "Pogrubienie / kursywa"
+  ],
+  [
+   "/cool-text/bubble/",
+   "Generator tekstu bąbelkowego"
+  ],
+  [
+   "/cool-text/old-english/",
+   "Stary angielski generator tekstów"
+  ],
+  [
+   "/cool-text/serif/",
+   "Tekst serif / sans-serif"
+  ],
+  [
+   "/cool-text/square/",
+   "Generator tekstu kwadratowego"
+  ]
+ ],
+ "/cool-text/upside-down/": [
+  [
+   "/cool-text/zalgo-text/",
+   "Konwerter tekstu Zalgo"
+  ],
+  [
+   "/instagram/fonts/",
+   "Czcionki na Instagramie"
+  ],
+  [
+   "/cool-text/bold-italic/",
+   "Pogrubienie / kursywa"
+  ],
+  [
+   "/cool-text/bubble/",
+   "Generator tekstu bąbelkowego"
+  ],
+  [
+   "/cool-text/old-english/",
+   "Stary angielski generator tekstów"
+  ],
+  [
+   "/cool-text/serif/",
+   "Tekst serif / sans-serif"
+  ],
+  [
+   "/cool-text/square/",
+   "Generator tekstu kwadratowego"
+  ],
+  [
+   "/cool-text/superscript/",
+   "Indeks górny/mały tekst"
+  ]
+ ],
+ "/cool-text/zalgo-text/": [
+  [
+   "/instagram/fonts/",
+   "Czcionki na Instagramie"
+  ],
+  [
+   "/cool-text/bold-italic/",
+   "Pogrubienie / kursywa"
+  ],
+  [
+   "/cool-text/bubble/",
+   "Generator tekstu bąbelkowego"
+  ],
+  [
+   "/cool-text/old-english/",
+   "Stary angielski generator tekstów"
+  ],
+  [
+   "/cool-text/serif/",
+   "Tekst serif / sans-serif"
+  ],
+  [
+   "/cool-text/square/",
+   "Generator tekstu kwadratowego"
+  ],
+  [
+   "/cool-text/superscript/",
+   "Indeks górny/mały tekst"
+  ],
+  [
+   "/copy/",
+   "Skopiuj do schowka"
+  ]
+ ],
+ "/instagram/fonts/": [
+  [
+   "/cool-text/bold-italic/",
+   "Pogrubienie / kursywa"
+  ],
+  [
+   "/cool-text/bubble/",
+   "Generator tekstu bąbelkowego"
+  ],
+  [
+   "/cool-text/old-english/",
+   "Stary angielski generator tekstów"
+  ],
+  [
+   "/cool-text/serif/",
+   "Tekst serif / sans-serif"
+  ],
+  [
+   "/cool-text/square/",
+   "Generator tekstu kwadratowego"
+  ],
+  [
+   "/cool-text/superscript/",
+   "Indeks górny/mały tekst"
+  ],
+  [
+   "/copy/",
+   "Skopiuj do schowka"
+  ],
+  [
+   "/email-html/",
+   "Email HTML – fajny link e-mail"
+  ]
+ ],
+ "/cool-text/bold-italic/": [
+  [
+   "/cool-text/bubble/",
+   "Generator tekstu bąbelkowego"
+  ],
+  [
+   "/cool-text/old-english/",
+   "Stary angielski generator tekstów"
+  ],
+  [
+   "/cool-text/serif/",
+   "Tekst serif / sans-serif"
+  ],
+  [
+   "/cool-text/square/",
+   "Generator tekstu kwadratowego"
+  ],
+  [
+   "/cool-text/superscript/",
+   "Indeks górny/mały tekst"
+  ],
+  [
+   "/copy/",
+   "Skopiuj do schowka"
+  ],
+  [
+   "/email-html/",
+   "Email HTML – fajny link e-mail"
+  ],
+  [
+   "/text-diff/",
+   "Porównywarka Tekstu Online"
+  ]
+ ],
+ "/cool-text/bubble/": [
+  [
+   "/cool-text/old-english/",
+   "Stary angielski generator tekstów"
+  ],
+  [
+   "/cool-text/serif/",
+   "Tekst serif / sans-serif"
+  ],
+  [
+   "/cool-text/square/",
+   "Generator tekstu kwadratowego"
+  ],
+  [
+   "/cool-text/superscript/",
+   "Indeks górny/mały tekst"
+  ],
+  [
+   "/copy/",
+   "Skopiuj do schowka"
+  ],
+  [
+   "/email-html/",
+   "Email HTML – fajny link e-mail"
+  ],
+  [
+   "/text-diff/",
+   "Porównywarka Tekstu Online"
+  ],
+  [
+   "/text-to-speech/",
+   "Zamiana tekstu na mowę"
+  ]
+ ],
+ "/cool-text/old-english/": [
+  [
+   "/cool-text/serif/",
+   "Tekst serif / sans-serif"
+  ],
+  [
+   "/cool-text/square/",
+   "Generator tekstu kwadratowego"
+  ],
+  [
+   "/cool-text/superscript/",
+   "Indeks górny/mały tekst"
+  ],
+  [
+   "/copy/",
+   "Skopiuj do schowka"
+  ],
+  [
+   "/email-html/",
+   "Email HTML – fajny link e-mail"
+  ],
+  [
+   "/text-diff/",
+   "Porównywarka Tekstu Online"
+  ],
+  [
+   "/text-to-speech/",
+   "Zamiana tekstu na mowę"
+  ],
+  [
+   "/cool-text/cursive/",
+   "Generator kursywy"
+  ]
+ ],
+ "/cool-text/serif/": [
+  [
+   "/cool-text/square/",
+   "Generator tekstu kwadratowego"
+  ],
+  [
+   "/cool-text/superscript/",
+   "Indeks górny/mały tekst"
+  ],
+  [
+   "/copy/",
+   "Skopiuj do schowka"
+  ],
+  [
+   "/email-html/",
+   "Email HTML – fajny link e-mail"
+  ],
+  [
+   "/text-diff/",
+   "Porównywarka Tekstu Online"
+  ],
+  [
+   "/text-to-speech/",
+   "Zamiana tekstu na mowę"
+  ],
+  [
+   "/cool-text/cursive/",
+   "Generator kursywy"
+  ],
+  [
+   "/cool-text/invisible-ink/",
+   "Niewidzialny tusz"
+  ]
+ ],
+ "/cool-text/square/": [
+  [
+   "/cool-text/superscript/",
+   "Indeks górny/mały tekst"
+  ],
+  [
+   "/copy/",
+   "Skopiuj do schowka"
+  ],
+  [
+   "/email-html/",
+   "Email HTML – fajny link e-mail"
+  ],
+  [
+   "/text-diff/",
+   "Porównywarka Tekstu Online"
+  ],
+  [
+   "/text-to-speech/",
+   "Zamiana tekstu na mowę"
+  ],
+  [
+   "/cool-text/cursive/",
+   "Generator kursywy"
+  ],
+  [
+   "/cool-text/invisible-ink/",
+   "Niewidzialny tusz"
+  ],
+  [
+   "/cool-text/small-caps/",
+   "Generator małych liter"
+  ]
+ ],
+ "/cool-text/superscript/": [
+  [
+   "/copy/",
+   "Skopiuj do schowka"
+  ],
+  [
+   "/email-html/",
+   "Email HTML – fajny link e-mail"
+  ],
+  [
+   "/text-diff/",
+   "Porównywarka Tekstu Online"
+  ],
+  [
+   "/text-to-speech/",
+   "Zamiana tekstu na mowę"
+  ],
+  [
+   "/cool-text/cursive/",
+   "Generator kursywy"
+  ],
+  [
+   "/cool-text/invisible-ink/",
+   "Niewidzialny tusz"
+  ],
+  [
+   "/cool-text/small-caps/",
+   "Generator małych liter"
+  ],
+  [
+   "/cool-text/strikethrough-text/",
+   "Generator przekreślonego tekstu"
+  ]
+ ],
+ "/copy/": [
+  [
+   "/email-html/",
+   "Email HTML – fajny link e-mail"
+  ],
+  [
+   "/text-diff/",
+   "Porównywarka Tekstu Online"
+  ],
+  [
+   "/text-to-speech/",
+   "Zamiana tekstu na mowę"
+  ],
+  [
+   "/cool-text/cursive/",
+   "Generator kursywy"
+  ],
+  [
+   "/cool-text/invisible-ink/",
+   "Niewidzialny tusz"
+  ],
+  [
+   "/cool-text/small-caps/",
+   "Generator małych liter"
+  ],
+  [
+   "/cool-text/strikethrough-text/",
+   "Generator przekreślonego tekstu"
+  ],
+  [
+   "/cool-text/upside-down/",
+   "Generator tekstu do góry nogami"
+  ]
+ ],
+ "/email-html/": [
+  [
+   "/text-diff/",
+   "Porównywarka Tekstu Online"
+  ],
+  [
+   "/text-to-speech/",
+   "Zamiana tekstu na mowę"
+  ],
+  [
+   "/cool-text/cursive/",
+   "Generator kursywy"
+  ],
+  [
+   "/cool-text/invisible-ink/",
+   "Niewidzialny tusz"
+  ],
+  [
+   "/cool-text/small-caps/",
+   "Generator małych liter"
+  ],
+  [
+   "/cool-text/strikethrough-text/",
+   "Generator przekreślonego tekstu"
+  ],
+  [
+   "/cool-text/upside-down/",
+   "Generator tekstu do góry nogami"
+  ],
+  [
+   "/cool-text/zalgo-text/",
+   "Konwerter tekstu Zalgo"
+  ]
+ ],
+ "/text-diff/": [
+  [
+   "/text-to-speech/",
+   "Zamiana tekstu na mowę"
+  ],
+  [
+   "/cool-text/cursive/",
+   "Generator kursywy"
+  ],
+  [
+   "/cool-text/invisible-ink/",
+   "Niewidzialny tusz"
+  ],
+  [
+   "/cool-text/small-caps/",
+   "Generator małych liter"
+  ],
+  [
+   "/cool-text/strikethrough-text/",
+   "Generator przekreślonego tekstu"
+  ],
+  [
+   "/cool-text/upside-down/",
+   "Generator tekstu do góry nogami"
+  ],
+  [
+   "/cool-text/zalgo-text/",
+   "Konwerter tekstu Zalgo"
+  ],
+  [
+   "/instagram/fonts/",
+   "Czcionki na Instagramie"
+  ]
+ ],
+ "/text-to-speech/": [
+  [
+   "/cool-text/cursive/",
+   "Generator kursywy"
+  ],
+  [
+   "/cool-text/invisible-ink/",
+   "Niewidzialny tusz"
+  ],
+  [
+   "/cool-text/small-caps/",
+   "Generator małych liter"
+  ],
+  [
+   "/cool-text/strikethrough-text/",
+   "Generator przekreślonego tekstu"
+  ],
+  [
+   "/cool-text/upside-down/",
+   "Generator tekstu do góry nogami"
+  ],
+  [
+   "/cool-text/zalgo-text/",
+   "Konwerter tekstu Zalgo"
+  ],
+  [
+   "/instagram/fonts/",
+   "Czcionki na Instagramie"
+  ],
+  [
+   "/cool-text/bold-italic/",
+   "Pogrubienie / kursywa"
+  ]
+ ],
+ "/random/wheel/": [
+  [
+   "/random/bingo/",
+   "Losowanie liczb bingo"
+  ],
+  [
+   "/random/wheel/yes-no/",
+   "Losowy Wybór Tak lub Nie"
+  ],
+  [
+   "/random/coin/",
+   "Rzut monetą"
+  ],
+  [
+   "/random/dice/",
+   "Rzut kostką"
+  ],
+  [
+   "/random/number/",
+   "Generator liczb losowych"
+  ],
+  [
+   "/random/bingo/card/",
+   "Karta do bingo"
+  ],
+  [
+   "/random/list/",
+   "Generator losowej listy"
+  ],
+  [
+   "/random/team/",
+   "Losowy kreator drużyn"
+  ]
+ ],
+ "/random/bingo/": [
+  [
+   "/random/wheel/yes-no/",
+   "Losowy Wybór Tak lub Nie"
+  ],
+  [
+   "/random/coin/",
+   "Rzut monetą"
+  ],
+  [
+   "/random/dice/",
+   "Rzut kostką"
+  ],
+  [
+   "/random/number/",
+   "Generator liczb losowych"
+  ],
+  [
+   "/random/bingo/card/",
+   "Karta do bingo"
+  ],
+  [
+   "/random/list/",
+   "Generator losowej listy"
+  ],
+  [
+   "/random/team/",
+   "Losowy kreator drużyn"
+  ],
+  [
+   "/random/password/",
+   "Generator haseł"
+  ]
+ ],
+ "/random/wheel/yes-no/": [
+  [
+   "/random/coin/",
+   "Rzut monetą"
+  ],
+  [
+   "/random/dice/",
+   "Rzut kostką"
+  ],
+  [
+   "/random/number/",
+   "Generator liczb losowych"
+  ],
+  [
+   "/random/bingo/card/",
+   "Karta do bingo"
+  ],
+  [
+   "/random/list/",
+   "Generator losowej listy"
+  ],
+  [
+   "/random/team/",
+   "Losowy kreator drużyn"
+  ],
+  [
+   "/random/password/",
+   "Generator haseł"
+  ],
+  [
+   "/random/wheel/",
+   "Gra koło fortuny"
+  ]
+ ],
+ "/random/coin/": [
+  [
+   "/random/dice/",
+   "Rzut kostką"
+  ],
+  [
+   "/random/number/",
+   "Generator liczb losowych"
+  ],
+  [
+   "/random/bingo/card/",
+   "Karta do bingo"
+  ],
+  [
+   "/random/list/",
+   "Generator losowej listy"
+  ],
+  [
+   "/random/team/",
+   "Losowy kreator drużyn"
+  ],
+  [
+   "/random/password/",
+   "Generator haseł"
+  ],
+  [
+   "/random/wheel/",
+   "Gra koło fortuny"
+  ],
+  [
+   "/random/bingo/",
+   "Losowanie liczb bingo"
+  ]
+ ],
+ "/random/dice/": [
+  [
+   "/random/number/",
+   "Generator liczb losowych"
+  ],
+  [
+   "/random/bingo/card/",
+   "Karta do bingo"
+  ],
+  [
+   "/random/list/",
+   "Generator losowej listy"
+  ],
+  [
+   "/random/team/",
+   "Losowy kreator drużyn"
+  ],
+  [
+   "/random/password/",
+   "Generator haseł"
+  ],
+  [
+   "/random/wheel/",
+   "Gra koło fortuny"
+  ],
+  [
+   "/random/bingo/",
+   "Losowanie liczb bingo"
+  ],
+  [
+   "/random/wheel/yes-no/",
+   "Losowy Wybór Tak lub Nie"
+  ]
+ ],
+ "/random/number/": [
+  [
+   "/random/bingo/card/",
+   "Karta do bingo"
+  ],
+  [
+   "/random/list/",
+   "Generator losowej listy"
+  ],
+  [
+   "/random/team/",
+   "Losowy kreator drużyn"
+  ],
+  [
+   "/random/password/",
+   "Generator haseł"
+  ],
+  [
+   "/random/wheel/",
+   "Gra koło fortuny"
+  ],
+  [
+   "/random/bingo/",
+   "Losowanie liczb bingo"
+  ],
+  [
+   "/random/wheel/yes-no/",
+   "Losowy Wybór Tak lub Nie"
+  ],
+  [
+   "/random/coin/",
+   "Rzut monetą"
+  ]
+ ],
+ "/random/bingo/card/": [
+  [
+   "/random/list/",
+   "Generator losowej listy"
+  ],
+  [
+   "/random/team/",
+   "Losowy kreator drużyn"
+  ],
+  [
+   "/random/password/",
+   "Generator haseł"
+  ],
+  [
+   "/random/wheel/",
+   "Gra koło fortuny"
+  ],
+  [
+   "/random/bingo/",
+   "Losowanie liczb bingo"
+  ],
+  [
+   "/random/wheel/yes-no/",
+   "Losowy Wybór Tak lub Nie"
+  ],
+  [
+   "/random/coin/",
+   "Rzut monetą"
+  ],
+  [
+   "/random/dice/",
+   "Rzut kostką"
+  ]
+ ],
+ "/random/list/": [
+  [
+   "/random/team/",
+   "Losowy kreator drużyn"
+  ],
+  [
+   "/random/password/",
+   "Generator haseł"
+  ],
+  [
+   "/random/wheel/",
+   "Gra koło fortuny"
+  ],
+  [
+   "/random/bingo/",
+   "Losowanie liczb bingo"
+  ],
+  [
+   "/random/wheel/yes-no/",
+   "Losowy Wybór Tak lub Nie"
+  ],
+  [
+   "/random/coin/",
+   "Rzut monetą"
+  ],
+  [
+   "/random/dice/",
+   "Rzut kostką"
+  ],
+  [
+   "/random/number/",
+   "Generator liczb losowych"
+  ]
+ ],
+ "/random/team/": [
+  [
+   "/random/password/",
+   "Generator haseł"
+  ],
+  [
+   "/random/wheel/",
+   "Gra koło fortuny"
+  ],
+  [
+   "/random/bingo/",
+   "Losowanie liczb bingo"
+  ],
+  [
+   "/random/wheel/yes-no/",
+   "Losowy Wybór Tak lub Nie"
+  ],
+  [
+   "/random/coin/",
+   "Rzut monetą"
+  ],
+  [
+   "/random/dice/",
+   "Rzut kostką"
+  ],
+  [
+   "/random/number/",
+   "Generator liczb losowych"
+  ],
+  [
+   "/random/bingo/card/",
+   "Karta do bingo"
+  ]
+ ],
+ "/random/password/": [
+  [
+   "/random/wheel/",
+   "Gra koło fortuny"
+  ],
+  [
+   "/random/bingo/",
+   "Losowanie liczb bingo"
+  ],
+  [
+   "/random/wheel/yes-no/",
+   "Losowy Wybór Tak lub Nie"
+  ],
+  [
+   "/random/coin/",
+   "Rzut monetą"
+  ],
+  [
+   "/random/dice/",
+   "Rzut kostką"
+  ],
+  [
+   "/random/number/",
+   "Generator liczb losowych"
+  ],
+  [
+   "/random/bingo/card/",
+   "Karta do bingo"
+  ],
+  [
+   "/random/list/",
+   "Generator losowej listy"
+  ]
+ ],
+ "/timer/countdown/": [
+  [
+   "/timer/countdown/date/",
+   "Odliczanie dni"
+  ],
+  [
+   "/timer/pomodoro/",
+   "Minutnik Pomodoro"
+  ],
+  [
+   "/time/analog/",
+   "Zegar online ze wskazówkami"
+  ],
+  [
+   "/time/dst/",
+   "Zmiana czasu"
+  ],
+  [
+   "/time/flip/",
+   "Zegar Flip Online"
+  ],
+  [
+   "/time/standby/",
+   "Zegar w trybie czuwania"
+  ],
+  [
+   "/time/teaching/",
+   "Zegar do nauki godzin online"
+  ],
+  [
+   "/timer/alarm-clock/",
+   "Budzik"
+  ]
+ ],
+ "/timer/countdown/date/": [
+  [
+   "/timer/pomodoro/",
+   "Minutnik Pomodoro"
+  ],
+  [
+   "/time/analog/",
+   "Zegar online ze wskazówkami"
+  ],
+  [
+   "/time/dst/",
+   "Zmiana czasu"
+  ],
+  [
+   "/time/flip/",
+   "Zegar Flip Online"
+  ],
+  [
+   "/time/standby/",
+   "Zegar w trybie czuwania"
+  ],
+  [
+   "/time/teaching/",
+   "Zegar do nauki godzin online"
+  ],
+  [
+   "/timer/alarm-clock/",
+   "Budzik"
+  ],
+  [
+   "/timer/stopwatch/",
+   "Stoper W Internecie"
+  ]
+ ],
+ "/timer/pomodoro/": [
+  [
+   "/time/analog/",
+   "Zegar online ze wskazówkami"
+  ],
+  [
+   "/time/dst/",
+   "Zmiana czasu"
+  ],
+  [
+   "/time/flip/",
+   "Zegar Flip Online"
+  ],
+  [
+   "/time/standby/",
+   "Zegar w trybie czuwania"
+  ],
+  [
+   "/time/teaching/",
+   "Zegar do nauki godzin online"
+  ],
+  [
+   "/timer/alarm-clock/",
+   "Budzik"
+  ],
+  [
+   "/timer/stopwatch/",
+   "Stoper W Internecie"
+  ],
+  [
+   "/timer/countdown/christmas/",
+   "Odliczanie do Bożego Narodzenia"
+  ]
+ ],
+ "/time/analog/": [
+  [
+   "/time/dst/",
+   "Zmiana czasu"
+  ],
+  [
+   "/time/flip/",
+   "Zegar Flip Online"
+  ],
+  [
+   "/time/standby/",
+   "Zegar w trybie czuwania"
+  ],
+  [
+   "/time/teaching/",
+   "Zegar do nauki godzin online"
+  ],
+  [
+   "/timer/alarm-clock/",
+   "Budzik"
+  ],
+  [
+   "/timer/stopwatch/",
+   "Stoper W Internecie"
+  ],
+  [
+   "/timer/countdown/christmas/",
+   "Odliczanie do Bożego Narodzenia"
+  ],
+  [
+   "/timer/countdown/new-year/",
+   "Odliczanie do Nowego Roku 2028"
+  ]
+ ],
+ "/time/dst/": [
+  [
+   "/time/flip/",
+   "Zegar Flip Online"
+  ],
+  [
+   "/time/standby/",
+   "Zegar w trybie czuwania"
+  ],
+  [
+   "/time/teaching/",
+   "Zegar do nauki godzin online"
+  ],
+  [
+   "/timer/alarm-clock/",
+   "Budzik"
+  ],
+  [
+   "/timer/stopwatch/",
+   "Stoper W Internecie"
+  ],
+  [
+   "/timer/countdown/christmas/",
+   "Odliczanie do Bożego Narodzenia"
+  ],
+  [
+   "/timer/countdown/new-year/",
+   "Odliczanie do Nowego Roku 2028"
+  ],
+  [
+   "/time/trading/",
+   "Godziny otwarcia giełd na świecie"
+  ]
+ ],
+ "/time/flip/": [
+  [
+   "/time/standby/",
+   "Zegar w trybie czuwania"
+  ],
+  [
+   "/time/teaching/",
+   "Zegar do nauki godzin online"
+  ],
+  [
+   "/timer/alarm-clock/",
+   "Budzik"
+  ],
+  [
+   "/timer/stopwatch/",
+   "Stoper W Internecie"
+  ],
+  [
+   "/timer/countdown/christmas/",
+   "Odliczanie do Bożego Narodzenia"
+  ],
+  [
+   "/timer/countdown/new-year/",
+   "Odliczanie do Nowego Roku 2028"
+  ],
+  [
+   "/time/trading/",
+   "Godziny otwarcia giełd na świecie"
+  ],
+  [
+   "/time/trading/gpw/",
+   "Giełda Papierów Wartościowych w Warszawie: godziny otwarcia"
+  ]
+ ],
+ "/time/standby/": [
+  [
+   "/time/teaching/",
+   "Zegar do nauki godzin online"
+  ],
+  [
+   "/timer/alarm-clock/",
+   "Budzik"
+  ],
+  [
+   "/timer/stopwatch/",
+   "Stoper W Internecie"
+  ],
+  [
+   "/timer/countdown/christmas/",
+   "Odliczanie do Bożego Narodzenia"
+  ],
+  [
+   "/timer/countdown/new-year/",
+   "Odliczanie do Nowego Roku 2028"
+  ],
+  [
+   "/time/trading/",
+   "Godziny otwarcia giełd na świecie"
+  ],
+  [
+   "/time/trading/gpw/",
+   "Giełda Papierów Wartościowych w Warszawie: godziny otwarcia"
+  ],
+  [
+   "/time/poland/",
+   "Czas w Polsce"
+  ]
+ ],
+ "/time/teaching/": [
+  [
+   "/timer/alarm-clock/",
+   "Budzik"
+  ],
+  [
+   "/timer/stopwatch/",
+   "Stoper W Internecie"
+  ],
+  [
+   "/timer/countdown/christmas/",
+   "Odliczanie do Bożego Narodzenia"
+  ],
+  [
+   "/timer/countdown/new-year/",
+   "Odliczanie do Nowego Roku 2028"
+  ],
+  [
+   "/time/trading/",
+   "Godziny otwarcia giełd na świecie"
+  ],
+  [
+   "/time/trading/gpw/",
+   "Giełda Papierów Wartościowych w Warszawie: godziny otwarcia"
+  ],
+  [
+   "/time/poland/",
+   "Czas w Polsce"
+  ],
+  [
+   "/timer/countdown/",
+   "Minutnik"
+  ]
+ ],
+ "/timer/alarm-clock/": [
+  [
+   "/timer/stopwatch/",
+   "Stoper W Internecie"
+  ],
+  [
+   "/timer/countdown/christmas/",
+   "Odliczanie do Bożego Narodzenia"
+  ],
+  [
+   "/timer/countdown/new-year/",
+   "Odliczanie do Nowego Roku 2028"
+  ],
+  [
+   "/time/trading/",
+   "Godziny otwarcia giełd na świecie"
+  ],
+  [
+   "/time/trading/gpw/",
+   "Giełda Papierów Wartościowych w Warszawie: godziny otwarcia"
+  ],
+  [
+   "/time/poland/",
+   "Czas w Polsce"
+  ],
+  [
+   "/timer/countdown/",
+   "Minutnik"
+  ],
+  [
+   "/timer/countdown/date/",
+   "Odliczanie dni"
+  ]
+ ],
+ "/timer/stopwatch/": [
+  [
+   "/timer/countdown/christmas/",
+   "Odliczanie do Bożego Narodzenia"
+  ],
+  [
+   "/timer/countdown/new-year/",
+   "Odliczanie do Nowego Roku 2028"
+  ],
+  [
+   "/time/trading/",
+   "Godziny otwarcia giełd na świecie"
+  ],
+  [
+   "/time/trading/gpw/",
+   "Giełda Papierów Wartościowych w Warszawie: godziny otwarcia"
+  ],
+  [
+   "/time/poland/",
+   "Czas w Polsce"
+  ],
+  [
+   "/timer/countdown/",
+   "Minutnik"
+  ],
+  [
+   "/timer/countdown/date/",
+   "Odliczanie dni"
+  ],
+  [
+   "/timer/pomodoro/",
+   "Minutnik Pomodoro"
+  ]
+ ],
+ "/timer/countdown/christmas/": [
+  [
+   "/timer/countdown/new-year/",
+   "Odliczanie do Nowego Roku 2028"
+  ],
+  [
+   "/time/trading/",
+   "Godziny otwarcia giełd na świecie"
+  ],
+  [
+   "/time/trading/gpw/",
+   "Giełda Papierów Wartościowych w Warszawie: godziny otwarcia"
+  ],
+  [
+   "/time/poland/",
+   "Czas w Polsce"
+  ],
+  [
+   "/timer/countdown/",
+   "Minutnik"
+  ],
+  [
+   "/timer/countdown/date/",
+   "Odliczanie dni"
+  ],
+  [
+   "/timer/pomodoro/",
+   "Minutnik Pomodoro"
+  ],
+  [
+   "/time/analog/",
+   "Zegar online ze wskazówkami"
+  ]
+ ],
+ "/timer/countdown/new-year/": [
+  [
+   "/time/trading/",
+   "Godziny otwarcia giełd na świecie"
+  ],
+  [
+   "/time/trading/gpw/",
+   "Giełda Papierów Wartościowych w Warszawie: godziny otwarcia"
+  ],
+  [
+   "/time/poland/",
+   "Czas w Polsce"
+  ],
+  [
+   "/timer/countdown/",
+   "Minutnik"
+  ],
+  [
+   "/timer/countdown/date/",
+   "Odliczanie dni"
+  ],
+  [
+   "/timer/pomodoro/",
+   "Minutnik Pomodoro"
+  ],
+  [
+   "/time/analog/",
+   "Zegar online ze wskazówkami"
+  ],
+  [
+   "/time/dst/",
+   "Zmiana czasu"
+  ]
+ ],
+ "/time/trading/": [
+  [
+   "/time/trading/gpw/",
+   "Giełda Papierów Wartościowych w Warszawie: godziny otwarcia"
+  ],
+  [
+   "/time/poland/",
+   "Czas w Polsce"
+  ],
+  [
+   "/timer/countdown/",
+   "Minutnik"
+  ],
+  [
+   "/timer/countdown/date/",
+   "Odliczanie dni"
+  ],
+  [
+   "/timer/pomodoro/",
+   "Minutnik Pomodoro"
+  ],
+  [
+   "/time/analog/",
+   "Zegar online ze wskazówkami"
+  ],
+  [
+   "/time/dst/",
+   "Zmiana czasu"
+  ],
+  [
+   "/time/flip/",
+   "Zegar Flip Online"
+  ]
+ ],
+ "/time/trading/gpw/": [
+  [
+   "/time/poland/",
+   "Czas w Polsce"
+  ],
+  [
+   "/timer/countdown/",
+   "Minutnik"
+  ],
+  [
+   "/timer/countdown/date/",
+   "Odliczanie dni"
+  ],
+  [
+   "/timer/pomodoro/",
+   "Minutnik Pomodoro"
+  ],
+  [
+   "/time/analog/",
+   "Zegar online ze wskazówkami"
+  ],
+  [
+   "/time/dst/",
+   "Zmiana czasu"
+  ],
+  [
+   "/time/flip/",
+   "Zegar Flip Online"
+  ],
+  [
+   "/time/standby/",
+   "Zegar w trybie czuwania"
+  ]
+ ],
+ "/time/poland/": [
+  [
+   "/timer/countdown/",
+   "Minutnik"
+  ],
+  [
+   "/timer/countdown/date/",
+   "Odliczanie dni"
+  ],
+  [
+   "/timer/pomodoro/",
+   "Minutnik Pomodoro"
+  ],
+  [
+   "/time/analog/",
+   "Zegar online ze wskazówkami"
+  ],
+  [
+   "/time/dst/",
+   "Zmiana czasu"
+  ],
+  [
+   "/time/flip/",
+   "Zegar Flip Online"
+  ],
+  [
+   "/time/standby/",
+   "Zegar w trybie czuwania"
+  ],
+  [
+   "/time/teaching/",
+   "Zegar do nauki godzin online"
+  ]
+ ],
+ "/screen/": [
+  [
+   "/screen/black/",
+   "Pełny Ekran Czarny"
+  ],
+  [
+   "/screen/board/",
+   "Tablica online"
+  ],
+  [
+   "/screen/flashing-light/",
+   "Migające Światło"
+  ],
+  [
+   "/screen/led/",
+   "Baner LED online"
+  ],
+  [
+   "/screen/mirror/",
+   "Lustro"
+  ],
+  [
+   "/screen/white/",
+   "Pełny Ekran Biały"
+  ],
+  [
+   "/test/keyboard/",
+   "Test klawiatury"
+  ],
+  [
+   "/test/mic/",
+   "Test mikrofonu"
+  ]
+ ],
+ "/screen/black/": [
+  [
+   "/screen/board/",
+   "Tablica online"
+  ],
+  [
+   "/screen/flashing-light/",
+   "Migające Światło"
+  ],
+  [
+   "/screen/led/",
+   "Baner LED online"
+  ],
+  [
+   "/screen/mirror/",
+   "Lustro"
+  ],
+  [
+   "/screen/white/",
+   "Pełny Ekran Biały"
+  ],
+  [
+   "/test/keyboard/",
+   "Test klawiatury"
+  ],
+  [
+   "/test/mic/",
+   "Test mikrofonu"
+  ],
+  [
+   "/test/mouse/",
+   "Test myszy"
+  ]
+ ],
+ "/screen/board/": [
+  [
+   "/screen/flashing-light/",
+   "Migające Światło"
+  ],
+  [
+   "/screen/led/",
+   "Baner LED online"
+  ],
+  [
+   "/screen/mirror/",
+   "Lustro"
+  ],
+  [
+   "/screen/white/",
+   "Pełny Ekran Biały"
+  ],
+  [
+   "/test/keyboard/",
+   "Test klawiatury"
+  ],
+  [
+   "/test/mic/",
+   "Test mikrofonu"
+  ],
+  [
+   "/test/mouse/",
+   "Test myszy"
+  ],
+  [
+   "/test/screen/",
+   "Test martwych pikseli"
+  ]
+ ],
+ "/screen/flashing-light/": [
+  [
+   "/screen/led/",
+   "Baner LED online"
+  ],
+  [
+   "/screen/mirror/",
+   "Lustro"
+  ],
+  [
+   "/screen/white/",
+   "Pełny Ekran Biały"
+  ],
+  [
+   "/test/keyboard/",
+   "Test klawiatury"
+  ],
+  [
+   "/test/mic/",
+   "Test mikrofonu"
+  ],
+  [
+   "/test/mouse/",
+   "Test myszy"
+  ],
+  [
+   "/test/screen/",
+   "Test martwych pikseli"
+  ],
+  [
+   "/test/speaker/",
+   "Test głośników"
+  ]
+ ],
+ "/screen/led/": [
+  [
+   "/screen/mirror/",
+   "Lustro"
+  ],
+  [
+   "/screen/white/",
+   "Pełny Ekran Biały"
+  ],
+  [
+   "/test/keyboard/",
+   "Test klawiatury"
+  ],
+  [
+   "/test/mic/",
+   "Test mikrofonu"
+  ],
+  [
+   "/test/mouse/",
+   "Test myszy"
+  ],
+  [
+   "/test/screen/",
+   "Test martwych pikseli"
+  ],
+  [
+   "/test/speaker/",
+   "Test głośników"
+  ],
+  [
+   "/test/webcam/",
+   "Test kamery"
+  ]
+ ],
+ "/screen/mirror/": [
+  [
+   "/screen/white/",
+   "Pełny Ekran Biały"
+  ],
+  [
+   "/test/keyboard/",
+   "Test klawiatury"
+  ],
+  [
+   "/test/mic/",
+   "Test mikrofonu"
+  ],
+  [
+   "/test/mouse/",
+   "Test myszy"
+  ],
+  [
+   "/test/screen/",
+   "Test martwych pikseli"
+  ],
+  [
+   "/test/speaker/",
+   "Test głośników"
+  ],
+  [
+   "/test/webcam/",
+   "Test kamery"
+  ],
+  [
+   "/what-is-my/screen-resolution/",
+   "Jaka jest moja rozdzielczość ekranu?"
+  ]
+ ],
+ "/screen/white/": [
+  [
+   "/test/keyboard/",
+   "Test klawiatury"
+  ],
+  [
+   "/test/mic/",
+   "Test mikrofonu"
+  ],
+  [
+   "/test/mouse/",
+   "Test myszy"
+  ],
+  [
+   "/test/screen/",
+   "Test martwych pikseli"
+  ],
+  [
+   "/test/speaker/",
+   "Test głośników"
+  ],
+  [
+   "/test/webcam/",
+   "Test kamery"
+  ],
+  [
+   "/what-is-my/screen-resolution/",
+   "Jaka jest moja rozdzielczość ekranu?"
+  ],
+  [
+   "/speed-test/",
+   "Test szybkości internetu"
+  ]
+ ],
+ "/test/keyboard/": [
+  [
+   "/test/mic/",
+   "Test mikrofonu"
+  ],
+  [
+   "/test/mouse/",
+   "Test myszy"
+  ],
+  [
+   "/test/screen/",
+   "Test martwych pikseli"
+  ],
+  [
+   "/test/speaker/",
+   "Test głośników"
+  ],
+  [
+   "/test/webcam/",
+   "Test kamery"
+  ],
+  [
+   "/what-is-my/screen-resolution/",
+   "Jaka jest moja rozdzielczość ekranu?"
+  ],
+  [
+   "/speed-test/",
+   "Test szybkości internetu"
+  ],
+  [
+   "/speed-test/ping/",
+   "Test ping"
+  ]
+ ],
+ "/test/mic/": [
+  [
+   "/test/mouse/",
+   "Test myszy"
+  ],
+  [
+   "/test/screen/",
+   "Test martwych pikseli"
+  ],
+  [
+   "/test/speaker/",
+   "Test głośników"
+  ],
+  [
+   "/test/webcam/",
+   "Test kamery"
+  ],
+  [
+   "/what-is-my/screen-resolution/",
+   "Jaka jest moja rozdzielczość ekranu?"
+  ],
+  [
+   "/speed-test/",
+   "Test szybkości internetu"
+  ],
+  [
+   "/speed-test/ping/",
+   "Test ping"
+  ],
+  [
+   "/my-ip/",
+   "Moje IP"
+  ]
+ ],
+ "/test/mouse/": [
+  [
+   "/test/screen/",
+   "Test martwych pikseli"
+  ],
+  [
+   "/test/speaker/",
+   "Test głośników"
+  ],
+  [
+   "/test/webcam/",
+   "Test kamery"
+  ],
+  [
+   "/what-is-my/screen-resolution/",
+   "Jaka jest moja rozdzielczość ekranu?"
+  ],
+  [
+   "/speed-test/",
+   "Test szybkości internetu"
+  ],
+  [
+   "/speed-test/ping/",
+   "Test ping"
+  ],
+  [
+   "/my-ip/",
+   "Moje IP"
+  ],
+  [
+   "/actual-size/",
+   "Sprawdź rzeczywisty rozmiar"
+  ]
+ ],
+ "/test/screen/": [
+  [
+   "/test/speaker/",
+   "Test głośników"
+  ],
+  [
+   "/test/webcam/",
+   "Test kamery"
+  ],
+  [
+   "/what-is-my/screen-resolution/",
+   "Jaka jest moja rozdzielczość ekranu?"
+  ],
+  [
+   "/speed-test/",
+   "Test szybkości internetu"
+  ],
+  [
+   "/speed-test/ping/",
+   "Test ping"
+  ],
+  [
+   "/my-ip/",
+   "Moje IP"
+  ],
+  [
+   "/actual-size/",
+   "Sprawdź rzeczywisty rozmiar"
+  ],
+  [
+   "/protractor/",
+   "Kątomierz"
+  ]
+ ],
+ "/test/speaker/": [
+  [
+   "/test/webcam/",
+   "Test kamery"
+  ],
+  [
+   "/what-is-my/screen-resolution/",
+   "Jaka jest moja rozdzielczość ekranu?"
+  ],
+  [
+   "/speed-test/",
+   "Test szybkości internetu"
+  ],
+  [
+   "/speed-test/ping/",
+   "Test ping"
+  ],
+  [
+   "/my-ip/",
+   "Moje IP"
+  ],
+  [
+   "/actual-size/",
+   "Sprawdź rzeczywisty rozmiar"
+  ],
+  [
+   "/protractor/",
+   "Kątomierz"
+  ],
+  [
+   "/ruler/",
+   "Linijka (px)"
+  ]
+ ],
+ "/test/webcam/": [
+  [
+   "/what-is-my/screen-resolution/",
+   "Jaka jest moja rozdzielczość ekranu?"
+  ],
+  [
+   "/speed-test/",
+   "Test szybkości internetu"
+  ],
+  [
+   "/speed-test/ping/",
+   "Test ping"
+  ],
+  [
+   "/my-ip/",
+   "Moje IP"
+  ],
+  [
+   "/actual-size/",
+   "Sprawdź rzeczywisty rozmiar"
+  ],
+  [
+   "/protractor/",
+   "Kątomierz"
+  ],
+  [
+   "/ruler/",
+   "Linijka (px)"
+  ],
+  [
+   "/actual-size/ring-size/",
+   "Rozmiar pierścionka"
+  ]
+ ],
+ "/what-is-my/screen-resolution/": [
+  [
+   "/speed-test/",
+   "Test szybkości internetu"
+  ],
+  [
+   "/speed-test/ping/",
+   "Test ping"
+  ],
+  [
+   "/my-ip/",
+   "Moje IP"
+  ],
+  [
+   "/actual-size/",
+   "Sprawdź rzeczywisty rozmiar"
+  ],
+  [
+   "/protractor/",
+   "Kątomierz"
+  ],
+  [
+   "/ruler/",
+   "Linijka (px)"
+  ],
+  [
+   "/actual-size/ring-size/",
+   "Rozmiar pierścionka"
+  ],
+  [
+   "/transit-maps/",
+   "Mapy komunikacji miejskiej"
+  ]
+ ],
+ "/speed-test/": [
+  [
+   "/speed-test/ping/",
+   "Test ping"
+  ],
+  [
+   "/my-ip/",
+   "Moje IP"
+  ],
+  [
+   "/actual-size/",
+   "Sprawdź rzeczywisty rozmiar"
+  ],
+  [
+   "/protractor/",
+   "Kątomierz"
+  ],
+  [
+   "/ruler/",
+   "Linijka (px)"
+  ],
+  [
+   "/actual-size/ring-size/",
+   "Rozmiar pierścionka"
+  ],
+  [
+   "/transit-maps/",
+   "Mapy komunikacji miejskiej"
+  ],
+  [
+   "/counter/",
+   "Licznik Ręczny"
+  ]
+ ],
+ "/speed-test/ping/": [
+  [
+   "/my-ip/",
+   "Moje IP"
+  ],
+  [
+   "/actual-size/",
+   "Sprawdź rzeczywisty rozmiar"
+  ],
+  [
+   "/protractor/",
+   "Kątomierz"
+  ],
+  [
+   "/ruler/",
+   "Linijka (px)"
+  ],
+  [
+   "/actual-size/ring-size/",
+   "Rozmiar pierścionka"
+  ],
+  [
+   "/transit-maps/",
+   "Mapy komunikacji miejskiej"
+  ],
+  [
+   "/counter/",
+   "Licznik Ręczny"
+  ],
+  [
+   "/scoreboard/",
+   "Tablica wyników"
+  ]
+ ],
+ "/my-ip/": [
+  [
+   "/actual-size/",
+   "Sprawdź rzeczywisty rozmiar"
+  ],
+  [
+   "/protractor/",
+   "Kątomierz"
+  ],
+  [
+   "/ruler/",
+   "Linijka (px)"
+  ],
+  [
+   "/actual-size/ring-size/",
+   "Rozmiar pierścionka"
+  ],
+  [
+   "/transit-maps/",
+   "Mapy komunikacji miejskiej"
+  ],
+  [
+   "/counter/",
+   "Licznik Ręczny"
+  ],
+  [
+   "/scoreboard/",
+   "Tablica wyników"
+  ],
+  [
+   "/vibrator/",
+   "Wibracje telefonu online"
+  ]
+ ],
+ "/actual-size/": [
+  [
+   "/protractor/",
+   "Kątomierz"
+  ],
+  [
+   "/ruler/",
+   "Linijka (px)"
+  ],
+  [
+   "/actual-size/ring-size/",
+   "Rozmiar pierścionka"
+  ],
+  [
+   "/transit-maps/",
+   "Mapy komunikacji miejskiej"
+  ],
+  [
+   "/counter/",
+   "Licznik Ręczny"
+  ],
+  [
+   "/scoreboard/",
+   "Tablica wyników"
+  ],
+  [
+   "/vibrator/",
+   "Wibracje telefonu online"
+  ],
+  [
+   "/japanese/kana/",
+   "Fiszki Kana"
+  ]
+ ],
+ "/protractor/": [
+  [
+   "/ruler/",
+   "Linijka (px)"
+  ],
+  [
+   "/actual-size/ring-size/",
+   "Rozmiar pierścionka"
+  ],
+  [
+   "/transit-maps/",
+   "Mapy komunikacji miejskiej"
+  ],
+  [
+   "/counter/",
+   "Licznik Ręczny"
+  ],
+  [
+   "/scoreboard/",
+   "Tablica wyników"
+  ],
+  [
+   "/vibrator/",
+   "Wibracje telefonu online"
+  ],
+  [
+   "/japanese/kana/",
+   "Fiszki Kana"
+  ],
+  [
+   "/calculator/percent/",
+   "Kalkulator procentowy"
+  ]
+ ],
+ "/ruler/": [
+  [
+   "/actual-size/ring-size/",
+   "Rozmiar pierścionka"
+  ],
+  [
+   "/transit-maps/",
+   "Mapy komunikacji miejskiej"
+  ],
+  [
+   "/counter/",
+   "Licznik Ręczny"
+  ],
+  [
+   "/scoreboard/",
+   "Tablica wyników"
+  ],
+  [
+   "/vibrator/",
+   "Wibracje telefonu online"
+  ],
+  [
+   "/japanese/kana/",
+   "Fiszki Kana"
+  ],
+  [
+   "/calculator/percent/",
+   "Kalkulator procentowy"
+  ],
+  [
+   "/screen/",
+   "Narzędzia ekranowe"
+  ]
+ ],
+ "/actual-size/ring-size/": [
+  [
+   "/transit-maps/",
+   "Mapy komunikacji miejskiej"
+  ],
+  [
+   "/counter/",
+   "Licznik Ręczny"
+  ],
+  [
+   "/scoreboard/",
+   "Tablica wyników"
+  ],
+  [
+   "/vibrator/",
+   "Wibracje telefonu online"
+  ],
+  [
+   "/japanese/kana/",
+   "Fiszki Kana"
+  ],
+  [
+   "/calculator/percent/",
+   "Kalkulator procentowy"
+  ],
+  [
+   "/screen/",
+   "Narzędzia ekranowe"
+  ],
+  [
+   "/screen/black/",
+   "Pełny Ekran Czarny"
+  ]
+ ],
+ "/transit-maps/": [
+  [
+   "/counter/",
+   "Licznik Ręczny"
+  ],
+  [
+   "/scoreboard/",
+   "Tablica wyników"
+  ],
+  [
+   "/vibrator/",
+   "Wibracje telefonu online"
+  ],
+  [
+   "/japanese/kana/",
+   "Fiszki Kana"
+  ],
+  [
+   "/calculator/percent/",
+   "Kalkulator procentowy"
+  ],
+  [
+   "/screen/",
+   "Narzędzia ekranowe"
+  ],
+  [
+   "/screen/black/",
+   "Pełny Ekran Czarny"
+  ],
+  [
+   "/screen/board/",
+   "Tablica online"
+  ]
+ ],
+ "/counter/": [
+  [
+   "/scoreboard/",
+   "Tablica wyników"
+  ],
+  [
+   "/vibrator/",
+   "Wibracje telefonu online"
+  ],
+  [
+   "/japanese/kana/",
+   "Fiszki Kana"
+  ],
+  [
+   "/calculator/percent/",
+   "Kalkulator procentowy"
+  ],
+  [
+   "/screen/",
+   "Narzędzia ekranowe"
+  ],
+  [
+   "/screen/black/",
+   "Pełny Ekran Czarny"
+  ],
+  [
+   "/screen/board/",
+   "Tablica online"
+  ],
+  [
+   "/screen/flashing-light/",
+   "Migające Światło"
+  ]
+ ],
+ "/scoreboard/": [
+  [
+   "/vibrator/",
+   "Wibracje telefonu online"
+  ],
+  [
+   "/japanese/kana/",
+   "Fiszki Kana"
+  ],
+  [
+   "/calculator/percent/",
+   "Kalkulator procentowy"
+  ],
+  [
+   "/screen/",
+   "Narzędzia ekranowe"
+  ],
+  [
+   "/screen/black/",
+   "Pełny Ekran Czarny"
+  ],
+  [
+   "/screen/board/",
+   "Tablica online"
+  ],
+  [
+   "/screen/flashing-light/",
+   "Migające Światło"
+  ],
+  [
+   "/screen/led/",
+   "Baner LED online"
+  ]
+ ],
+ "/vibrator/": [
+  [
+   "/japanese/kana/",
+   "Fiszki Kana"
+  ],
+  [
+   "/calculator/percent/",
+   "Kalkulator procentowy"
+  ],
+  [
+   "/screen/",
+   "Narzędzia ekranowe"
+  ],
+  [
+   "/screen/black/",
+   "Pełny Ekran Czarny"
+  ],
+  [
+   "/screen/board/",
+   "Tablica online"
+  ],
+  [
+   "/screen/flashing-light/",
+   "Migające Światło"
+  ],
+  [
+   "/screen/led/",
+   "Baner LED online"
+  ],
+  [
+   "/screen/mirror/",
+   "Lustro"
+  ]
+ ],
+ "/japanese/kana/": [
+  [
+   "/calculator/percent/",
+   "Kalkulator procentowy"
+  ],
+  [
+   "/screen/",
+   "Narzędzia ekranowe"
+  ],
+  [
+   "/screen/black/",
+   "Pełny Ekran Czarny"
+  ],
+  [
+   "/screen/board/",
+   "Tablica online"
+  ],
+  [
+   "/screen/flashing-light/",
+   "Migające Światło"
+  ],
+  [
+   "/screen/led/",
+   "Baner LED online"
+  ],
+  [
+   "/screen/mirror/",
+   "Lustro"
+  ],
+  [
+   "/screen/white/",
+   "Pełny Ekran Biały"
+  ]
+ ],
+ "/calculator/percent/": [
+  [
+   "/screen/",
+   "Narzędzia ekranowe"
+  ],
+  [
+   "/screen/black/",
+   "Pełny Ekran Czarny"
+  ],
+  [
+   "/screen/board/",
+   "Tablica online"
+  ],
+  [
+   "/screen/flashing-light/",
+   "Migające Światło"
+  ],
+  [
+   "/screen/led/",
+   "Baner LED online"
+  ],
+  [
+   "/screen/mirror/",
+   "Lustro"
+  ],
+  [
+   "/screen/white/",
+   "Pełny Ekran Biały"
+  ],
+  [
+   "/test/keyboard/",
+   "Test klawiatury"
+  ]
+ ],
+ "/pdf/deskew/": [
+  [
+   "/pdf/grayscale/",
+   "Konwertuj PDF na czarno-biały lub skalę szarości"
+  ],
+  [
+   "/pdf/id-card/",
+   "Kopia dowodu osobistego – obie strony na jednej stronie"
+  ],
+  [
+   "/pdf/page-size/",
+   "Zmiana rozmiaru strony PDF i marginesów"
+  ],
+  [
+   "/pdf/pages-per-sheet/",
+   "Drukowanie wielu stron PDF na jednej kartce"
+  ],
+  [
+   "/pdf/compress/",
+   "Kompresja PDF"
+  ],
+  [
+   "/pdf/merge/",
+   "Łączenie PDF"
+  ],
+  [
+   "/pdf/organize/",
+   "Organizacja PDF"
+  ],
+  [
+   "/pdf/page-numbers/",
+   "Numeracja stron PDF"
+  ]
+ ],
+ "/pdf/grayscale/": [
+  [
+   "/pdf/id-card/",
+   "Kopia dowodu osobistego – obie strony na jednej stronie"
+  ],
+  [
+   "/pdf/page-size/",
+   "Zmiana rozmiaru strony PDF i marginesów"
+  ],
+  [
+   "/pdf/pages-per-sheet/",
+   "Drukowanie wielu stron PDF na jednej kartce"
+  ],
+  [
+   "/pdf/compress/",
+   "Kompresja PDF"
+  ],
+  [
+   "/pdf/merge/",
+   "Łączenie PDF"
+  ],
+  [
+   "/pdf/organize/",
+   "Organizacja PDF"
+  ],
+  [
+   "/pdf/page-numbers/",
+   "Numeracja stron PDF"
+  ],
+  [
+   "/pdf/rotate/",
+   "Obróć PDF"
+  ]
+ ],
+ "/pdf/id-card/": [
+  [
+   "/pdf/page-size/",
+   "Zmiana rozmiaru strony PDF i marginesów"
+  ],
+  [
+   "/pdf/pages-per-sheet/",
+   "Drukowanie wielu stron PDF na jednej kartce"
+  ],
+  [
+   "/pdf/compress/",
+   "Kompresja PDF"
+  ],
+  [
+   "/pdf/merge/",
+   "Łączenie PDF"
+  ],
+  [
+   "/pdf/organize/",
+   "Organizacja PDF"
+  ],
+  [
+   "/pdf/page-numbers/",
+   "Numeracja stron PDF"
+  ],
+  [
+   "/pdf/rotate/",
+   "Obróć PDF"
+  ],
+  [
+   "/pdf/sign/",
+   "Dodaj podpis do PDF"
+  ]
+ ],
+ "/pdf/page-size/": [
+  [
+   "/pdf/pages-per-sheet/",
+   "Drukowanie wielu stron PDF na jednej kartce"
+  ],
+  [
+   "/pdf/compress/",
+   "Kompresja PDF"
+  ],
+  [
+   "/pdf/merge/",
+   "Łączenie PDF"
+  ],
+  [
+   "/pdf/organize/",
+   "Organizacja PDF"
+  ],
+  [
+   "/pdf/page-numbers/",
+   "Numeracja stron PDF"
+  ],
+  [
+   "/pdf/rotate/",
+   "Obróć PDF"
+  ],
+  [
+   "/pdf/sign/",
+   "Dodaj podpis do PDF"
+  ],
+  [
+   "/pdf/split/",
+   "Podział PDF"
+  ]
+ ],
+ "/pdf/pages-per-sheet/": [
+  [
+   "/pdf/compress/",
+   "Kompresja PDF"
+  ],
+  [
+   "/pdf/merge/",
+   "Łączenie PDF"
+  ],
+  [
+   "/pdf/organize/",
+   "Organizacja PDF"
+  ],
+  [
+   "/pdf/page-numbers/",
+   "Numeracja stron PDF"
+  ],
+  [
+   "/pdf/rotate/",
+   "Obróć PDF"
+  ],
+  [
+   "/pdf/sign/",
+   "Dodaj podpis do PDF"
+  ],
+  [
+   "/pdf/split/",
+   "Podział PDF"
+  ],
+  [
+   "/pdf/unlock/",
+   "Odblokuj PDF - Usuń hasło i ograniczenia"
+  ]
+ ],
+ "/pdf/compress/": [
+  [
+   "/pdf/merge/",
+   "Łączenie PDF"
+  ],
+  [
+   "/pdf/organize/",
+   "Organizacja PDF"
+  ],
+  [
+   "/pdf/page-numbers/",
+   "Numeracja stron PDF"
+  ],
+  [
+   "/pdf/rotate/",
+   "Obróć PDF"
+  ],
+  [
+   "/pdf/sign/",
+   "Dodaj podpis do PDF"
+  ],
+  [
+   "/pdf/split/",
+   "Podział PDF"
+  ],
+  [
+   "/pdf/unlock/",
+   "Odblokuj PDF - Usuń hasło i ograniczenia"
+  ],
+  [
+   "/pdf/watermark/",
+   "Dodaj znak wodny do PDF"
+  ]
+ ],
+ "/pdf/merge/": [
+  [
+   "/pdf/organize/",
+   "Organizacja PDF"
+  ],
+  [
+   "/pdf/page-numbers/",
+   "Numeracja stron PDF"
+  ],
+  [
+   "/pdf/rotate/",
+   "Obróć PDF"
+  ],
+  [
+   "/pdf/sign/",
+   "Dodaj podpis do PDF"
+  ],
+  [
+   "/pdf/split/",
+   "Podział PDF"
+  ],
+  [
+   "/pdf/unlock/",
+   "Odblokuj PDF - Usuń hasło i ograniczenia"
+  ],
+  [
+   "/pdf/watermark/",
+   "Dodaj znak wodny do PDF"
+  ],
+  [
+   "/generator/",
+   "Generatory online"
+  ]
+ ],
+ "/pdf/organize/": [
+  [
+   "/pdf/page-numbers/",
+   "Numeracja stron PDF"
+  ],
+  [
+   "/pdf/rotate/",
+   "Obróć PDF"
+  ],
+  [
+   "/pdf/sign/",
+   "Dodaj podpis do PDF"
+  ],
+  [
+   "/pdf/split/",
+   "Podział PDF"
+  ],
+  [
+   "/pdf/unlock/",
+   "Odblokuj PDF - Usuń hasło i ograniczenia"
+  ],
+  [
+   "/pdf/watermark/",
+   "Dodaj znak wodny do PDF"
+  ],
+  [
+   "/generator/",
+   "Generatory online"
+  ],
+  [
+   "/generator/qr-code/",
+   "Generator Kodów QR"
+  ]
+ ],
+ "/pdf/page-numbers/": [
+  [
+   "/pdf/rotate/",
+   "Obróć PDF"
+  ],
+  [
+   "/pdf/sign/",
+   "Dodaj podpis do PDF"
+  ],
+  [
+   "/pdf/split/",
+   "Podział PDF"
+  ],
+  [
+   "/pdf/unlock/",
+   "Odblokuj PDF - Usuń hasło i ograniczenia"
+  ],
+  [
+   "/pdf/watermark/",
+   "Dodaj znak wodny do PDF"
+  ],
+  [
+   "/generator/",
+   "Generatory online"
+  ],
+  [
+   "/generator/qr-code/",
+   "Generator Kodów QR"
+  ],
+  [
+   "/generator/qr-code/wifi/",
+   "Generator kodów QR – Wi-Fi"
+  ]
+ ],
+ "/pdf/rotate/": [
+  [
+   "/pdf/sign/",
+   "Dodaj podpis do PDF"
+  ],
+  [
+   "/pdf/split/",
+   "Podział PDF"
+  ],
+  [
+   "/pdf/unlock/",
+   "Odblokuj PDF - Usuń hasło i ograniczenia"
+  ],
+  [
+   "/pdf/watermark/",
+   "Dodaj znak wodny do PDF"
+  ],
+  [
+   "/generator/",
+   "Generatory online"
+  ],
+  [
+   "/generator/qr-code/",
+   "Generator Kodów QR"
+  ],
+  [
+   "/generator/qr-code/wifi/",
+   "Generator kodów QR – Wi-Fi"
+  ],
+  [
+   "/generator/qr-code/youtube-app/",
+   "Generator kodów QR – YouTube App"
+  ]
+ ],
+ "/pdf/sign/": [
+  [
+   "/pdf/split/",
+   "Podział PDF"
+  ],
+  [
+   "/pdf/unlock/",
+   "Odblokuj PDF - Usuń hasło i ograniczenia"
+  ],
+  [
+   "/pdf/watermark/",
+   "Dodaj znak wodny do PDF"
+  ],
+  [
+   "/generator/",
+   "Generatory online"
+  ],
+  [
+   "/generator/qr-code/",
+   "Generator Kodów QR"
+  ],
+  [
+   "/generator/qr-code/wifi/",
+   "Generator kodów QR – Wi-Fi"
+  ],
+  [
+   "/generator/qr-code/youtube-app/",
+   "Generator kodów QR – YouTube App"
+  ],
+  [
+   "/file/",
+   "Narzędzia do plików online"
+  ]
+ ],
+ "/pdf/split/": [
+  [
+   "/pdf/unlock/",
+   "Odblokuj PDF - Usuń hasło i ograniczenia"
+  ],
+  [
+   "/pdf/watermark/",
+   "Dodaj znak wodny do PDF"
+  ],
+  [
+   "/generator/",
+   "Generatory online"
+  ],
+  [
+   "/generator/qr-code/",
+   "Generator Kodów QR"
+  ],
+  [
+   "/generator/qr-code/wifi/",
+   "Generator kodów QR – Wi-Fi"
+  ],
+  [
+   "/generator/qr-code/youtube-app/",
+   "Generator kodów QR – YouTube App"
+  ],
+  [
+   "/file/",
+   "Narzędzia do plików online"
+  ],
+  [
+   "/formatter/",
+   "Formatowanie kodu"
+  ]
+ ],
+ "/pdf/unlock/": [
+  [
+   "/pdf/watermark/",
+   "Dodaj znak wodny do PDF"
+  ],
+  [
+   "/generator/",
+   "Generatory online"
+  ],
+  [
+   "/generator/qr-code/",
+   "Generator Kodów QR"
+  ],
+  [
+   "/generator/qr-code/wifi/",
+   "Generator kodów QR – Wi-Fi"
+  ],
+  [
+   "/generator/qr-code/youtube-app/",
+   "Generator kodów QR – YouTube App"
+  ],
+  [
+   "/file/",
+   "Narzędzia do plików online"
+  ],
+  [
+   "/formatter/",
+   "Formatowanie kodu"
+  ],
+  [
+   "/hash/",
+   "Narzędzia online do skrótów i haseł"
+  ]
+ ],
+ "/pdf/watermark/": [
+  [
+   "/generator/",
+   "Generatory online"
+  ],
+  [
+   "/generator/qr-code/",
+   "Generator Kodów QR"
+  ],
+  [
+   "/generator/qr-code/wifi/",
+   "Generator kodów QR – Wi-Fi"
+  ],
+  [
+   "/generator/qr-code/youtube-app/",
+   "Generator kodów QR – YouTube App"
+  ],
+  [
+   "/file/",
+   "Narzędzia do plików online"
+  ],
+  [
+   "/formatter/",
+   "Formatowanie kodu"
+  ],
+  [
+   "/hash/",
+   "Narzędzia online do skrótów i haseł"
+  ],
+  [
+   "/json/",
+   "Narzędzia JSON"
+  ]
+ ],
+ "/generator/": [
+  [
+   "/generator/qr-code/",
+   "Generator Kodów QR"
+  ],
+  [
+   "/generator/qr-code/wifi/",
+   "Generator kodów QR – Wi-Fi"
+  ],
+  [
+   "/generator/qr-code/youtube-app/",
+   "Generator kodów QR – YouTube App"
+  ],
+  [
+   "/file/",
+   "Narzędzia do plików online"
+  ],
+  [
+   "/formatter/",
+   "Formatowanie kodu"
+  ],
+  [
+   "/hash/",
+   "Narzędzia online do skrótów i haseł"
+  ],
+  [
+   "/json/",
+   "Narzędzia JSON"
+  ],
+  [
+   "/minify/",
+   "Kompresja JS i CSS"
+  ]
+ ],
+ "/generator/qr-code/": [
+  [
+   "/generator/qr-code/wifi/",
+   "Generator kodów QR – Wi-Fi"
+  ],
+  [
+   "/generator/qr-code/youtube-app/",
+   "Generator kodów QR – YouTube App"
+  ],
+  [
+   "/file/",
+   "Narzędzia do plików online"
+  ],
+  [
+   "/formatter/",
+   "Formatowanie kodu"
+  ],
+  [
+   "/hash/",
+   "Narzędzia online do skrótów i haseł"
+  ],
+  [
+   "/json/",
+   "Narzędzia JSON"
+  ],
+  [
+   "/minify/",
+   "Kompresja JS i CSS"
+  ],
+  [
+   "/file/encrypt/",
+   "Szyfruj i odszyfruj pliki online"
+  ]
+ ],
+ "/generator/qr-code/wifi/": [
+  [
+   "/generator/qr-code/youtube-app/",
+   "Generator kodów QR – YouTube App"
+  ],
+  [
+   "/file/",
+   "Narzędzia do plików online"
+  ],
+  [
+   "/formatter/",
+   "Formatowanie kodu"
+  ],
+  [
+   "/hash/",
+   "Narzędzia online do skrótów i haseł"
+  ],
+  [
+   "/json/",
+   "Narzędzia JSON"
+  ],
+  [
+   "/minify/",
+   "Kompresja JS i CSS"
+  ],
+  [
+   "/file/encrypt/",
+   "Szyfruj i odszyfruj pliki online"
+  ],
+  [
+   "/file/md5/",
+   "Generator hash MD5 plików"
+  ]
+ ],
+ "/generator/qr-code/youtube-app/": [
+  [
+   "/file/",
+   "Narzędzia do plików online"
+  ],
+  [
+   "/formatter/",
+   "Formatowanie kodu"
+  ],
+  [
+   "/hash/",
+   "Narzędzia online do skrótów i haseł"
+  ],
+  [
+   "/json/",
+   "Narzędzia JSON"
+  ],
+  [
+   "/minify/",
+   "Kompresja JS i CSS"
+  ],
+  [
+   "/file/encrypt/",
+   "Szyfruj i odszyfruj pliki online"
+  ],
+  [
+   "/file/md5/",
+   "Generator hash MD5 plików"
+  ],
+  [
+   "/file/rar/",
+   "Rozpakuj pliki RAR online"
+  ]
+ ],
+ "/file/": [
+  [
+   "/formatter/",
+   "Formatowanie kodu"
+  ],
+  [
+   "/hash/",
+   "Narzędzia online do skrótów i haseł"
+  ],
+  [
+   "/json/",
+   "Narzędzia JSON"
+  ],
+  [
+   "/minify/",
+   "Kompresja JS i CSS"
+  ],
+  [
+   "/file/encrypt/",
+   "Szyfruj i odszyfruj pliki online"
+  ],
+  [
+   "/file/md5/",
+   "Generator hash MD5 plików"
+  ],
+  [
+   "/file/rar/",
+   "Rozpakuj pliki RAR online"
+  ],
+  [
+   "/file/rename/",
+   "Masowa zmiana nazw plików online"
+  ]
+ ],
+ "/formatter/": [
+  [
+   "/hash/",
+   "Narzędzia online do skrótów i haseł"
+  ],
+  [
+   "/json/",
+   "Narzędzia JSON"
+  ],
+  [
+   "/minify/",
+   "Kompresja JS i CSS"
+  ],
+  [
+   "/file/encrypt/",
+   "Szyfruj i odszyfruj pliki online"
+  ],
+  [
+   "/file/md5/",
+   "Generator hash MD5 plików"
+  ],
+  [
+   "/file/rar/",
+   "Rozpakuj pliki RAR online"
+  ],
+  [
+   "/file/rename/",
+   "Masowa zmiana nazw plików online"
+  ],
+  [
+   "/file/sha/",
+   "Kalkulator Hash SHA Plików Online"
+  ]
+ ],
+ "/hash/": [
+  [
+   "/json/",
+   "Narzędzia JSON"
+  ],
+  [
+   "/minify/",
+   "Kompresja JS i CSS"
+  ],
+  [
+   "/file/encrypt/",
+   "Szyfruj i odszyfruj pliki online"
+  ],
+  [
+   "/file/md5/",
+   "Generator hash MD5 plików"
+  ],
+  [
+   "/file/rar/",
+   "Rozpakuj pliki RAR online"
+  ],
+  [
+   "/file/rename/",
+   "Masowa zmiana nazw plików online"
+  ],
+  [
+   "/file/sha/",
+   "Kalkulator Hash SHA Plików Online"
+  ],
+  [
+   "/file/unzip/",
+   "Rozpakuj plik ZIP online"
+  ]
+ ],
+ "/json/": [
+  [
+   "/minify/",
+   "Kompresja JS i CSS"
+  ],
+  [
+   "/file/encrypt/",
+   "Szyfruj i odszyfruj pliki online"
+  ],
+  [
+   "/file/md5/",
+   "Generator hash MD5 plików"
+  ],
+  [
+   "/file/rar/",
+   "Rozpakuj pliki RAR online"
+  ],
+  [
+   "/file/rename/",
+   "Masowa zmiana nazw plików online"
+  ],
+  [
+   "/file/sha/",
+   "Kalkulator Hash SHA Plików Online"
+  ],
+  [
+   "/file/unzip/",
+   "Rozpakuj plik ZIP online"
+  ],
+  [
+   "/file/zip/",
+   "Utwórz plik ZIP online"
+  ]
+ ],
+ "/minify/": [
+  [
+   "/file/encrypt/",
+   "Szyfruj i odszyfruj pliki online"
+  ],
+  [
+   "/file/md5/",
+   "Generator hash MD5 plików"
+  ],
+  [
+   "/file/rar/",
+   "Rozpakuj pliki RAR online"
+  ],
+  [
+   "/file/rename/",
+   "Masowa zmiana nazw plików online"
+  ],
+  [
+   "/file/sha/",
+   "Kalkulator Hash SHA Plików Online"
+  ],
+  [
+   "/file/unzip/",
+   "Rozpakuj plik ZIP online"
+  ],
+  [
+   "/file/zip/",
+   "Utwórz plik ZIP online"
+  ],
+  [
+   "/formatter/css/",
+   "Formatowanie CSS"
+  ]
+ ],
+ "/file/encrypt/": [
+  [
+   "/file/md5/",
+   "Generator hash MD5 plików"
+  ],
+  [
+   "/file/rar/",
+   "Rozpakuj pliki RAR online"
+  ],
+  [
+   "/file/rename/",
+   "Masowa zmiana nazw plików online"
+  ],
+  [
+   "/file/sha/",
+   "Kalkulator Hash SHA Plików Online"
+  ],
+  [
+   "/file/unzip/",
+   "Rozpakuj plik ZIP online"
+  ],
+  [
+   "/file/zip/",
+   "Utwórz plik ZIP online"
+  ],
+  [
+   "/formatter/css/",
+   "Formatowanie CSS"
+  ],
+  [
+   "/formatter/html/",
+   "Formatowanie HTML"
+  ]
+ ],
+ "/file/md5/": [
+  [
+   "/file/rar/",
+   "Rozpakuj pliki RAR online"
+  ],
+  [
+   "/file/rename/",
+   "Masowa zmiana nazw plików online"
+  ],
+  [
+   "/file/sha/",
+   "Kalkulator Hash SHA Plików Online"
+  ],
+  [
+   "/file/unzip/",
+   "Rozpakuj plik ZIP online"
+  ],
+  [
+   "/file/zip/",
+   "Utwórz plik ZIP online"
+  ],
+  [
+   "/formatter/css/",
+   "Formatowanie CSS"
+  ],
+  [
+   "/formatter/html/",
+   "Formatowanie HTML"
+  ],
+  [
+   "/formatter/js/",
+   "Formatowanie JavaScript"
+  ]
+ ],
+ "/file/rar/": [
+  [
+   "/file/rename/",
+   "Masowa zmiana nazw plików online"
+  ],
+  [
+   "/file/sha/",
+   "Kalkulator Hash SHA Plików Online"
+  ],
+  [
+   "/file/unzip/",
+   "Rozpakuj plik ZIP online"
+  ],
+  [
+   "/file/zip/",
+   "Utwórz plik ZIP online"
+  ],
+  [
+   "/formatter/css/",
+   "Formatowanie CSS"
+  ],
+  [
+   "/formatter/html/",
+   "Formatowanie HTML"
+  ],
+  [
+   "/formatter/js/",
+   "Formatowanie JavaScript"
+  ],
+  [
+   "/hash/crc32/",
+   "Kalkulator sumy kontrolnej CRC32"
+  ]
+ ],
+ "/file/rename/": [
+  [
+   "/file/sha/",
+   "Kalkulator Hash SHA Plików Online"
+  ],
+  [
+   "/file/unzip/",
+   "Rozpakuj plik ZIP online"
+  ],
+  [
+   "/file/zip/",
+   "Utwórz plik ZIP online"
+  ],
+  [
+   "/formatter/css/",
+   "Formatowanie CSS"
+  ],
+  [
+   "/formatter/html/",
+   "Formatowanie HTML"
+  ],
+  [
+   "/formatter/js/",
+   "Formatowanie JavaScript"
+  ],
+  [
+   "/hash/crc32/",
+   "Kalkulator sumy kontrolnej CRC32"
+  ],
+  [
+   "/hash/md5/",
+   "Generator skrótu MD5"
+  ]
+ ],
+ "/file/sha/": [
+  [
+   "/file/unzip/",
+   "Rozpakuj plik ZIP online"
+  ],
+  [
+   "/file/zip/",
+   "Utwórz plik ZIP online"
+  ],
+  [
+   "/formatter/css/",
+   "Formatowanie CSS"
+  ],
+  [
+   "/formatter/html/",
+   "Formatowanie HTML"
+  ],
+  [
+   "/formatter/js/",
+   "Formatowanie JavaScript"
+  ],
+  [
+   "/hash/crc32/",
+   "Kalkulator sumy kontrolnej CRC32"
+  ],
+  [
+   "/hash/md5/",
+   "Generator skrótu MD5"
+  ],
+  [
+   "/hash/password/argon2/",
+   "Generator i Weryfikator Argon2"
+  ]
+ ],
+ "/file/unzip/": [
+  [
+   "/file/zip/",
+   "Utwórz plik ZIP online"
+  ],
+  [
+   "/formatter/css/",
+   "Formatowanie CSS"
+  ],
+  [
+   "/formatter/html/",
+   "Formatowanie HTML"
+  ],
+  [
+   "/formatter/js/",
+   "Formatowanie JavaScript"
+  ],
+  [
+   "/hash/crc32/",
+   "Kalkulator sumy kontrolnej CRC32"
+  ],
+  [
+   "/hash/md5/",
+   "Generator skrótu MD5"
+  ],
+  [
+   "/hash/password/argon2/",
+   "Generator i Weryfikator Argon2"
+  ],
+  [
+   "/hash/password/bcrypt/",
+   "Generator i Weryfikator bcrypt"
+  ]
+ ],
+ "/file/zip/": [
+  [
+   "/formatter/css/",
+   "Formatowanie CSS"
+  ],
+  [
+   "/formatter/html/",
+   "Formatowanie HTML"
+  ],
+  [
+   "/formatter/js/",
+   "Formatowanie JavaScript"
+  ],
+  [
+   "/hash/crc32/",
+   "Kalkulator sumy kontrolnej CRC32"
+  ],
+  [
+   "/hash/md5/",
+   "Generator skrótu MD5"
+  ],
+  [
+   "/hash/password/argon2/",
+   "Generator i Weryfikator Argon2"
+  ],
+  [
+   "/hash/password/bcrypt/",
+   "Generator i Weryfikator bcrypt"
+  ],
+  [
+   "/hash/sha1/",
+   "Generator skrótu SHA-1"
+  ]
+ ],
+ "/formatter/css/": [
+  [
+   "/formatter/html/",
+   "Formatowanie HTML"
+  ],
+  [
+   "/formatter/js/",
+   "Formatowanie JavaScript"
+  ],
+  [
+   "/hash/crc32/",
+   "Kalkulator sumy kontrolnej CRC32"
+  ],
+  [
+   "/hash/md5/",
+   "Generator skrótu MD5"
+  ],
+  [
+   "/hash/password/argon2/",
+   "Generator i Weryfikator Argon2"
+  ],
+  [
+   "/hash/password/bcrypt/",
+   "Generator i Weryfikator bcrypt"
+  ],
+  [
+   "/hash/sha1/",
+   "Generator skrótu SHA-1"
+  ],
+  [
+   "/hash/sha256/",
+   "Generator skrótu SHA-256"
+  ]
+ ],
+ "/formatter/html/": [
+  [
+   "/formatter/js/",
+   "Formatowanie JavaScript"
+  ],
+  [
+   "/hash/crc32/",
+   "Kalkulator sumy kontrolnej CRC32"
+  ],
+  [
+   "/hash/md5/",
+   "Generator skrótu MD5"
+  ],
+  [
+   "/hash/password/argon2/",
+   "Generator i Weryfikator Argon2"
+  ],
+  [
+   "/hash/password/bcrypt/",
+   "Generator i Weryfikator bcrypt"
+  ],
+  [
+   "/hash/sha1/",
+   "Generator skrótu SHA-1"
+  ],
+  [
+   "/hash/sha256/",
+   "Generator skrótu SHA-256"
+  ],
+  [
+   "/hash/sha512/",
+   "Generator skrótu SHA-512"
+  ]
+ ],
+ "/formatter/js/": [
+  [
+   "/hash/crc32/",
+   "Kalkulator sumy kontrolnej CRC32"
+  ],
+  [
+   "/hash/md5/",
+   "Generator skrótu MD5"
+  ],
+  [
+   "/hash/password/argon2/",
+   "Generator i Weryfikator Argon2"
+  ],
+  [
+   "/hash/password/bcrypt/",
+   "Generator i Weryfikator bcrypt"
+  ],
+  [
+   "/hash/sha1/",
+   "Generator skrótu SHA-1"
+  ],
+  [
+   "/hash/sha256/",
+   "Generator skrótu SHA-256"
+  ],
+  [
+   "/hash/sha512/",
+   "Generator skrótu SHA-512"
+  ],
+  [
+   "/javascript-validator/",
+   "Sprawdzanie składni JavaScript"
+  ]
+ ],
+ "/hash/crc32/": [
+  [
+   "/hash/md5/",
+   "Generator skrótu MD5"
+  ],
+  [
+   "/hash/password/argon2/",
+   "Generator i Weryfikator Argon2"
+  ],
+  [
+   "/hash/password/bcrypt/",
+   "Generator i Weryfikator bcrypt"
+  ],
+  [
+   "/hash/sha1/",
+   "Generator skrótu SHA-1"
+  ],
+  [
+   "/hash/sha256/",
+   "Generator skrótu SHA-256"
+  ],
+  [
+   "/hash/sha512/",
+   "Generator skrótu SHA-512"
+  ],
+  [
+   "/javascript-validator/",
+   "Sprawdzanie składni JavaScript"
+  ],
+  [
+   "/json/formatter/",
+   "Formatowanie JSON"
+  ]
+ ],
+ "/hash/md5/": [
+  [
+   "/hash/password/argon2/",
+   "Generator i Weryfikator Argon2"
+  ],
+  [
+   "/hash/password/bcrypt/",
+   "Generator i Weryfikator bcrypt"
+  ],
+  [
+   "/hash/sha1/",
+   "Generator skrótu SHA-1"
+  ],
+  [
+   "/hash/sha256/",
+   "Generator skrótu SHA-256"
+  ],
+  [
+   "/hash/sha512/",
+   "Generator skrótu SHA-512"
+  ],
+  [
+   "/javascript-validator/",
+   "Sprawdzanie składni JavaScript"
+  ],
+  [
+   "/json/formatter/",
+   "Formatowanie JSON"
+  ],
+  [
+   "/json/validator/",
+   "Walidator JSON"
+  ]
+ ],
+ "/hash/password/argon2/": [
+  [
+   "/hash/password/bcrypt/",
+   "Generator i Weryfikator bcrypt"
+  ],
+  [
+   "/hash/sha1/",
+   "Generator skrótu SHA-1"
+  ],
+  [
+   "/hash/sha256/",
+   "Generator skrótu SHA-256"
+  ],
+  [
+   "/hash/sha512/",
+   "Generator skrótu SHA-512"
+  ],
+  [
+   "/javascript-validator/",
+   "Sprawdzanie składni JavaScript"
+  ],
+  [
+   "/json/formatter/",
+   "Formatowanie JSON"
+  ],
+  [
+   "/json/validator/",
+   "Walidator JSON"
+  ],
+  [
+   "/minify/closure-compiler/",
+   "Online Closure Compiler"
+  ]
+ ],
+ "/hash/password/bcrypt/": [
+  [
+   "/hash/sha1/",
+   "Generator skrótu SHA-1"
+  ],
+  [
+   "/hash/sha256/",
+   "Generator skrótu SHA-256"
+  ],
+  [
+   "/hash/sha512/",
+   "Generator skrótu SHA-512"
+  ],
+  [
+   "/javascript-validator/",
+   "Sprawdzanie składni JavaScript"
+  ],
+  [
+   "/json/formatter/",
+   "Formatowanie JSON"
+  ],
+  [
+   "/json/validator/",
+   "Walidator JSON"
+  ],
+  [
+   "/minify/closure-compiler/",
+   "Online Closure Compiler"
+  ],
+  [
+   "/minify/yui-compressor/",
+   "Online YUI Compressor"
+  ]
+ ],
+ "/hash/sha1/": [
+  [
+   "/hash/sha256/",
+   "Generator skrótu SHA-256"
+  ],
+  [
+   "/hash/sha512/",
+   "Generator skrótu SHA-512"
+  ],
+  [
+   "/javascript-validator/",
+   "Sprawdzanie składni JavaScript"
+  ],
+  [
+   "/json/formatter/",
+   "Formatowanie JSON"
+  ],
+  [
+   "/json/validator/",
+   "Walidator JSON"
+  ],
+  [
+   "/minify/closure-compiler/",
+   "Online Closure Compiler"
+  ],
+  [
+   "/minify/yui-compressor/",
+   "Online YUI Compressor"
+  ],
+  [
+   "/mysql-syntax-check/",
+   "Sprawdzanie składni MySQL"
+  ]
+ ],
+ "/hash/sha256/": [
+  [
+   "/hash/sha512/",
+   "Generator skrótu SHA-512"
+  ],
+  [
+   "/javascript-validator/",
+   "Sprawdzanie składni JavaScript"
+  ],
+  [
+   "/json/formatter/",
+   "Formatowanie JSON"
+  ],
+  [
+   "/json/validator/",
+   "Walidator JSON"
+  ],
+  [
+   "/minify/closure-compiler/",
+   "Online Closure Compiler"
+  ],
+  [
+   "/minify/yui-compressor/",
+   "Online YUI Compressor"
+  ],
+  [
+   "/mysql-syntax-check/",
+   "Sprawdzanie składni MySQL"
+  ],
+  [
+   "/php-syntax-check/",
+   "Sprawdzanie składni PHP"
+  ]
+ ],
+ "/hash/sha512/": [
+  [
+   "/javascript-validator/",
+   "Sprawdzanie składni JavaScript"
+  ],
+  [
+   "/json/formatter/",
+   "Formatowanie JSON"
+  ],
+  [
+   "/json/validator/",
+   "Walidator JSON"
+  ],
+  [
+   "/minify/closure-compiler/",
+   "Online Closure Compiler"
+  ],
+  [
+   "/minify/yui-compressor/",
+   "Online YUI Compressor"
+  ],
+  [
+   "/mysql-syntax-check/",
+   "Sprawdzanie składni MySQL"
+  ],
+  [
+   "/php-syntax-check/",
+   "Sprawdzanie składni PHP"
+  ],
+  [
+   "/regex-tester/",
+   "Tester wyrażeń regularnych"
+  ]
+ ],
+ "/javascript-validator/": [
+  [
+   "/json/formatter/",
+   "Formatowanie JSON"
+  ],
+  [
+   "/json/validator/",
+   "Walidator JSON"
+  ],
+  [
+   "/minify/closure-compiler/",
+   "Online Closure Compiler"
+  ],
+  [
+   "/minify/yui-compressor/",
+   "Online YUI Compressor"
+  ],
+  [
+   "/mysql-syntax-check/",
+   "Sprawdzanie składni MySQL"
+  ],
+  [
+   "/php-syntax-check/",
+   "Sprawdzanie składni PHP"
+  ],
+  [
+   "/regex-tester/",
+   "Tester wyrażeń regularnych"
+  ],
+  [
+   "/facebook/favorite-friends/",
+   "Moi ulubieni znajomi z Facebooka"
+  ]
+ ],
+ "/json/formatter/": [
+  [
+   "/json/validator/",
+   "Walidator JSON"
+  ],
+  [
+   "/minify/closure-compiler/",
+   "Online Closure Compiler"
+  ],
+  [
+   "/minify/yui-compressor/",
+   "Online YUI Compressor"
+  ],
+  [
+   "/mysql-syntax-check/",
+   "Sprawdzanie składni MySQL"
+  ],
+  [
+   "/php-syntax-check/",
+   "Sprawdzanie składni PHP"
+  ],
+  [
+   "/regex-tester/",
+   "Tester wyrażeń regularnych"
+  ],
+  [
+   "/facebook/favorite-friends/",
+   "Moi ulubieni znajomi z Facebooka"
+  ],
+  [
+   "/facebook/friends-list/",
+   "Dobrzy przyjaciele zdefiniowani przez Facebooka"
+  ]
+ ],
+ "/json/validator/": [
+  [
+   "/minify/closure-compiler/",
+   "Online Closure Compiler"
+  ],
+  [
+   "/minify/yui-compressor/",
+   "Online YUI Compressor"
+  ],
+  [
+   "/mysql-syntax-check/",
+   "Sprawdzanie składni MySQL"
+  ],
+  [
+   "/php-syntax-check/",
+   "Sprawdzanie składni PHP"
+  ],
+  [
+   "/regex-tester/",
+   "Tester wyrażeń regularnych"
+  ],
+  [
+   "/facebook/favorite-friends/",
+   "Moi ulubieni znajomi z Facebooka"
+  ],
+  [
+   "/facebook/friends-list/",
+   "Dobrzy przyjaciele zdefiniowani przez Facebooka"
+  ],
+  [
+   "/facebook/id/",
+   "Jaki jest mój Facebook ID? User ID / Page ID"
+  ]
+ ],
+ "/minify/closure-compiler/": [
+  [
+   "/minify/yui-compressor/",
+   "Online YUI Compressor"
+  ],
+  [
+   "/mysql-syntax-check/",
+   "Sprawdzanie składni MySQL"
+  ],
+  [
+   "/php-syntax-check/",
+   "Sprawdzanie składni PHP"
+  ],
+  [
+   "/regex-tester/",
+   "Tester wyrażeń regularnych"
+  ],
+  [
+   "/facebook/favorite-friends/",
+   "Moi ulubieni znajomi z Facebooka"
+  ],
+  [
+   "/facebook/friends-list/",
+   "Dobrzy przyjaciele zdefiniowani przez Facebooka"
+  ],
+  [
+   "/facebook/id/",
+   "Jaki jest mój Facebook ID? User ID / Page ID"
+  ],
+  [
+   "/facebook/text-link/",
+   "Link tekstowy na Facebooku"
+  ]
+ ],
+ "/minify/yui-compressor/": [
+  [
+   "/mysql-syntax-check/",
+   "Sprawdzanie składni MySQL"
+  ],
+  [
+   "/php-syntax-check/",
+   "Sprawdzanie składni PHP"
+  ],
+  [
+   "/regex-tester/",
+   "Tester wyrażeń regularnych"
+  ],
+  [
+   "/facebook/favorite-friends/",
+   "Moi ulubieni znajomi z Facebooka"
+  ],
+  [
+   "/facebook/friends-list/",
+   "Dobrzy przyjaciele zdefiniowani przez Facebooka"
+  ],
+  [
+   "/facebook/id/",
+   "Jaki jest mój Facebook ID? User ID / Page ID"
+  ],
+  [
+   "/facebook/text-link/",
+   "Link tekstowy na Facebooku"
+  ],
+  [
+   "/pilipress/float-fb/",
+   "Pływająca wtyczka Facebook na stronę"
+  ]
+ ],
+ "/mysql-syntax-check/": [
+  [
+   "/php-syntax-check/",
+   "Sprawdzanie składni PHP"
+  ],
+  [
+   "/regex-tester/",
+   "Tester wyrażeń regularnych"
+  ],
+  [
+   "/facebook/favorite-friends/",
+   "Moi ulubieni znajomi z Facebooka"
+  ],
+  [
+   "/facebook/friends-list/",
+   "Dobrzy przyjaciele zdefiniowani przez Facebooka"
+  ],
+  [
+   "/facebook/id/",
+   "Jaki jest mój Facebook ID? User ID / Page ID"
+  ],
+  [
+   "/facebook/text-link/",
+   "Link tekstowy na Facebooku"
+  ],
+  [
+   "/pilipress/float-fb/",
+   "Pływająca wtyczka Facebook na stronę"
+  ],
+  [
+   "/pdf/deskew/",
+   "Wyprostuj PDF online"
+  ]
+ ],
+ "/php-syntax-check/": [
+  [
+   "/regex-tester/",
+   "Tester wyrażeń regularnych"
+  ],
+  [
+   "/facebook/favorite-friends/",
+   "Moi ulubieni znajomi z Facebooka"
+  ],
+  [
+   "/facebook/friends-list/",
+   "Dobrzy przyjaciele zdefiniowani przez Facebooka"
+  ],
+  [
+   "/facebook/id/",
+   "Jaki jest mój Facebook ID? User ID / Page ID"
+  ],
+  [
+   "/facebook/text-link/",
+   "Link tekstowy na Facebooku"
+  ],
+  [
+   "/pilipress/float-fb/",
+   "Pływająca wtyczka Facebook na stronę"
+  ],
+  [
+   "/pdf/deskew/",
+   "Wyprostuj PDF online"
+  ],
+  [
+   "/pdf/grayscale/",
+   "Konwertuj PDF na czarno-biały lub skalę szarości"
+  ]
+ ],
+ "/regex-tester/": [
+  [
+   "/facebook/favorite-friends/",
+   "Moi ulubieni znajomi z Facebooka"
+  ],
+  [
+   "/facebook/friends-list/",
+   "Dobrzy przyjaciele zdefiniowani przez Facebooka"
+  ],
+  [
+   "/facebook/id/",
+   "Jaki jest mój Facebook ID? User ID / Page ID"
+  ],
+  [
+   "/facebook/text-link/",
+   "Link tekstowy na Facebooku"
+  ],
+  [
+   "/pilipress/float-fb/",
+   "Pływająca wtyczka Facebook na stronę"
+  ],
+  [
+   "/pdf/deskew/",
+   "Wyprostuj PDF online"
+  ],
+  [
+   "/pdf/grayscale/",
+   "Konwertuj PDF na czarno-biały lub skalę szarości"
+  ],
+  [
+   "/pdf/id-card/",
+   "Kopia dowodu osobistego – obie strony na jednej stronie"
+  ]
+ ],
+ "/facebook/favorite-friends/": [
+  [
+   "/facebook/friends-list/",
+   "Dobrzy przyjaciele zdefiniowani przez Facebooka"
+  ],
+  [
+   "/facebook/id/",
+   "Jaki jest mój Facebook ID? User ID / Page ID"
+  ],
+  [
+   "/facebook/text-link/",
+   "Link tekstowy na Facebooku"
+  ],
+  [
+   "/pilipress/float-fb/",
+   "Pływająca wtyczka Facebook na stronę"
+  ],
+  [
+   "/pdf/deskew/",
+   "Wyprostuj PDF online"
+  ],
+  [
+   "/pdf/grayscale/",
+   "Konwertuj PDF na czarno-biały lub skalę szarości"
+  ],
+  [
+   "/pdf/id-card/",
+   "Kopia dowodu osobistego – obie strony na jednej stronie"
+  ],
+  [
+   "/pdf/page-size/",
+   "Zmiana rozmiaru strony PDF i marginesów"
+  ]
+ ],
+ "/facebook/friends-list/": [
+  [
+   "/facebook/id/",
+   "Jaki jest mój Facebook ID? User ID / Page ID"
+  ],
+  [
+   "/facebook/text-link/",
+   "Link tekstowy na Facebooku"
+  ],
+  [
+   "/pilipress/float-fb/",
+   "Pływająca wtyczka Facebook na stronę"
+  ],
+  [
+   "/pdf/deskew/",
+   "Wyprostuj PDF online"
+  ],
+  [
+   "/pdf/grayscale/",
+   "Konwertuj PDF na czarno-biały lub skalę szarości"
+  ],
+  [
+   "/pdf/id-card/",
+   "Kopia dowodu osobistego – obie strony na jednej stronie"
+  ],
+  [
+   "/pdf/page-size/",
+   "Zmiana rozmiaru strony PDF i marginesów"
+  ],
+  [
+   "/pdf/pages-per-sheet/",
+   "Drukowanie wielu stron PDF na jednej kartce"
+  ]
+ ],
+ "/facebook/id/": [
+  [
+   "/facebook/text-link/",
+   "Link tekstowy na Facebooku"
+  ],
+  [
+   "/pilipress/float-fb/",
+   "Pływająca wtyczka Facebook na stronę"
+  ],
+  [
+   "/pdf/deskew/",
+   "Wyprostuj PDF online"
+  ],
+  [
+   "/pdf/grayscale/",
+   "Konwertuj PDF na czarno-biały lub skalę szarości"
+  ],
+  [
+   "/pdf/id-card/",
+   "Kopia dowodu osobistego – obie strony na jednej stronie"
+  ],
+  [
+   "/pdf/page-size/",
+   "Zmiana rozmiaru strony PDF i marginesów"
+  ],
+  [
+   "/pdf/pages-per-sheet/",
+   "Drukowanie wielu stron PDF na jednej kartce"
+  ],
+  [
+   "/pdf/compress/",
+   "Kompresja PDF"
+  ]
+ ],
+ "/facebook/text-link/": [
+  [
+   "/pilipress/float-fb/",
+   "Pływająca wtyczka Facebook na stronę"
+  ],
+  [
+   "/pdf/deskew/",
+   "Wyprostuj PDF online"
+  ],
+  [
+   "/pdf/grayscale/",
+   "Konwertuj PDF na czarno-biały lub skalę szarości"
+  ],
+  [
+   "/pdf/id-card/",
+   "Kopia dowodu osobistego – obie strony na jednej stronie"
+  ],
+  [
+   "/pdf/page-size/",
+   "Zmiana rozmiaru strony PDF i marginesów"
+  ],
+  [
+   "/pdf/pages-per-sheet/",
+   "Drukowanie wielu stron PDF na jednej kartce"
+  ],
+  [
+   "/pdf/compress/",
+   "Kompresja PDF"
+  ],
+  [
+   "/pdf/merge/",
+   "Łączenie PDF"
+  ]
+ ],
+ "/pilipress/float-fb/": [
+  [
+   "/pdf/deskew/",
+   "Wyprostuj PDF online"
+  ],
+  [
+   "/pdf/grayscale/",
+   "Konwertuj PDF na czarno-biały lub skalę szarości"
+  ],
+  [
+   "/pdf/id-card/",
+   "Kopia dowodu osobistego – obie strony na jednej stronie"
+  ],
+  [
+   "/pdf/page-size/",
+   "Zmiana rozmiaru strony PDF i marginesów"
+  ],
+  [
+   "/pdf/pages-per-sheet/",
+   "Drukowanie wielu stron PDF na jednej kartce"
+  ],
+  [
+   "/pdf/compress/",
+   "Kompresja PDF"
+  ],
+  [
+   "/pdf/merge/",
+   "Łączenie PDF"
+  ],
+  [
+   "/pdf/organize/",
+   "Organizacja PDF"
+  ]
+ ],
+ "/recorder/": [
+  [
+   "/recorder/screen/",
+   "Rejestrator Ekranu Online"
+  ],
+  [
+   "/recorder/voice/",
+   "Dyktafon online"
+  ],
+  [
+   "/recorder/webcam/",
+   "Rejestrator Kamery Internetowej Online"
+  ],
+  [
+   "/audio/",
+   "Narzędzia audio online"
+  ],
+  [
+   "/video/",
+   "Narzędzia wideo online"
+  ],
+  [
+   "/audio/joiner/",
+   "Łączenie audio online"
+  ],
+  [
+   "/audio/split/",
+   "Rozdzielacz Audio Online"
+  ],
+  [
+   "/audio/trim/",
+   "Przycinacz Audio"
+  ]
+ ],
+ "/recorder/screen/": [
+  [
+   "/recorder/voice/",
+   "Dyktafon online"
+  ],
+  [
+   "/recorder/webcam/",
+   "Rejestrator Kamery Internetowej Online"
+  ],
+  [
+   "/audio/",
+   "Narzędzia audio online"
+  ],
+  [
+   "/video/",
+   "Narzędzia wideo online"
+  ],
+  [
+   "/audio/joiner/",
+   "Łączenie audio online"
+  ],
+  [
+   "/audio/split/",
+   "Rozdzielacz Audio Online"
+  ],
+  [
+   "/audio/trim/",
+   "Przycinacz Audio"
+  ],
+  [
+   "/video/compress/",
+   "Kompresuj wideo online"
+  ]
+ ],
+ "/recorder/voice/": [
+  [
+   "/recorder/webcam/",
+   "Rejestrator Kamery Internetowej Online"
+  ],
+  [
+   "/audio/",
+   "Narzędzia audio online"
+  ],
+  [
+   "/video/",
+   "Narzędzia wideo online"
+  ],
+  [
+   "/audio/joiner/",
+   "Łączenie audio online"
+  ],
+  [
+   "/audio/split/",
+   "Rozdzielacz Audio Online"
+  ],
+  [
+   "/audio/trim/",
+   "Przycinacz Audio"
+  ],
+  [
+   "/video/compress/",
+   "Kompresuj wideo online"
+  ],
+  [
+   "/video/merge/",
+   "Łączenie Filmów Online"
+  ]
+ ],
+ "/recorder/webcam/": [
+  [
+   "/audio/",
+   "Narzędzia audio online"
+  ],
+  [
+   "/video/",
+   "Narzędzia wideo online"
+  ],
+  [
+   "/audio/joiner/",
+   "Łączenie audio online"
+  ],
+  [
+   "/audio/split/",
+   "Rozdzielacz Audio Online"
+  ],
+  [
+   "/audio/trim/",
+   "Przycinacz Audio"
+  ],
+  [
+   "/video/compress/",
+   "Kompresuj wideo online"
+  ],
+  [
+   "/video/merge/",
+   "Łączenie Filmów Online"
+  ],
+  [
+   "/video/split/",
+   "Podziel Wideo Online"
+  ]
+ ],
+ "/audio/": [
+  [
+   "/video/",
+   "Narzędzia wideo online"
+  ],
+  [
+   "/audio/joiner/",
+   "Łączenie audio online"
+  ],
+  [
+   "/audio/split/",
+   "Rozdzielacz Audio Online"
+  ],
+  [
+   "/audio/trim/",
+   "Przycinacz Audio"
+  ],
+  [
+   "/video/compress/",
+   "Kompresuj wideo online"
+  ],
+  [
+   "/video/merge/",
+   "Łączenie Filmów Online"
+  ],
+  [
+   "/video/split/",
+   "Podziel Wideo Online"
+  ],
+  [
+   "/video/trim/",
+   "Przycinanie Wideo Online"
+  ]
+ ],
+ "/video/": [
+  [
+   "/audio/joiner/",
+   "Łączenie audio online"
+  ],
+  [
+   "/audio/split/",
+   "Rozdzielacz Audio Online"
+  ],
+  [
+   "/audio/trim/",
+   "Przycinacz Audio"
+  ],
+  [
+   "/video/compress/",
+   "Kompresuj wideo online"
+  ],
+  [
+   "/video/merge/",
+   "Łączenie Filmów Online"
+  ],
+  [
+   "/video/split/",
+   "Podziel Wideo Online"
+  ],
+  [
+   "/video/trim/",
+   "Przycinanie Wideo Online"
+  ],
+  [
+   "/id-photo/",
+   "Zdjęcie do dokumentów"
+  ]
+ ],
+ "/audio/joiner/": [
+  [
+   "/audio/split/",
+   "Rozdzielacz Audio Online"
+  ],
+  [
+   "/audio/trim/",
+   "Przycinacz Audio"
+  ],
+  [
+   "/video/compress/",
+   "Kompresuj wideo online"
+  ],
+  [
+   "/video/merge/",
+   "Łączenie Filmów Online"
+  ],
+  [
+   "/video/split/",
+   "Podziel Wideo Online"
+  ],
+  [
+   "/video/trim/",
+   "Przycinanie Wideo Online"
+  ],
+  [
+   "/id-photo/",
+   "Zdjęcie do dokumentów"
+  ],
+  [
+   "/id-photo/print/",
+   "Szablon do druku zdjęć do dokumentów 10×15"
+  ]
+ ],
+ "/audio/split/": [
+  [
+   "/audio/trim/",
+   "Przycinacz Audio"
+  ],
+  [
+   "/video/compress/",
+   "Kompresuj wideo online"
+  ],
+  [
+   "/video/merge/",
+   "Łączenie Filmów Online"
+  ],
+  [
+   "/video/split/",
+   "Podziel Wideo Online"
+  ],
+  [
+   "/video/trim/",
+   "Przycinanie Wideo Online"
+  ],
+  [
+   "/id-photo/",
+   "Zdjęcie do dokumentów"
+  ],
+  [
+   "/id-photo/print/",
+   "Szablon do druku zdjęć do dokumentów 10×15"
+  ],
+  [
+   "/image/add-date/",
+   "Dodaj datę do zdjęcia"
+  ]
+ ],
+ "/audio/trim/": [
+  [
+   "/video/compress/",
+   "Kompresuj wideo online"
+  ],
+  [
+   "/video/merge/",
+   "Łączenie Filmów Online"
+  ],
+  [
+   "/video/split/",
+   "Podziel Wideo Online"
+  ],
+  [
+   "/video/trim/",
+   "Przycinanie Wideo Online"
+  ],
+  [
+   "/id-photo/",
+   "Zdjęcie do dokumentów"
+  ],
+  [
+   "/id-photo/print/",
+   "Szablon do druku zdjęć do dokumentów 10×15"
+  ],
+  [
+   "/image/add-date/",
+   "Dodaj datę do zdjęcia"
+  ],
+  [
+   "/image/crop-circle/",
+   "Przytnij zdjęcie do koła"
+  ]
+ ],
+ "/video/compress/": [
+  [
+   "/video/merge/",
+   "Łączenie Filmów Online"
+  ],
+  [
+   "/video/split/",
+   "Podziel Wideo Online"
+  ],
+  [
+   "/video/trim/",
+   "Przycinanie Wideo Online"
+  ],
+  [
+   "/id-photo/",
+   "Zdjęcie do dokumentów"
+  ],
+  [
+   "/id-photo/print/",
+   "Szablon do druku zdjęć do dokumentów 10×15"
+  ],
+  [
+   "/image/add-date/",
+   "Dodaj datę do zdjęcia"
+  ],
+  [
+   "/image/crop-circle/",
+   "Przytnij zdjęcie do koła"
+  ],
+  [
+   "/image/exif-remover/",
+   "Usuwanie danych EXIF online"
+  ]
+ ],
+ "/video/merge/": [
+  [
+   "/video/split/",
+   "Podziel Wideo Online"
+  ],
+  [
+   "/video/trim/",
+   "Przycinanie Wideo Online"
+  ],
+  [
+   "/id-photo/",
+   "Zdjęcie do dokumentów"
+  ],
+  [
+   "/id-photo/print/",
+   "Szablon do druku zdjęć do dokumentów 10×15"
+  ],
+  [
+   "/image/add-date/",
+   "Dodaj datę do zdjęcia"
+  ],
+  [
+   "/image/crop-circle/",
+   "Przytnij zdjęcie do koła"
+  ],
+  [
+   "/image/exif-remover/",
+   "Usuwanie danych EXIF online"
+  ],
+  [
+   "/image/exif/",
+   "Podgląd danych EXIF online"
+  ]
+ ],
+ "/video/split/": [
+  [
+   "/video/trim/",
+   "Przycinanie Wideo Online"
+  ],
+  [
+   "/id-photo/",
+   "Zdjęcie do dokumentów"
+  ],
+  [
+   "/id-photo/print/",
+   "Szablon do druku zdjęć do dokumentów 10×15"
+  ],
+  [
+   "/image/add-date/",
+   "Dodaj datę do zdjęcia"
+  ],
+  [
+   "/image/crop-circle/",
+   "Przytnij zdjęcie do koła"
+  ],
+  [
+   "/image/exif-remover/",
+   "Usuwanie danych EXIF online"
+  ],
+  [
+   "/image/exif/",
+   "Podgląd danych EXIF online"
+  ],
+  [
+   "/image/pixelate/",
+   "Pikselizacja zdjęcia online"
+  ]
+ ],
+ "/video/trim/": [
+  [
+   "/id-photo/",
+   "Zdjęcie do dokumentów"
+  ],
+  [
+   "/id-photo/print/",
+   "Szablon do druku zdjęć do dokumentów 10×15"
+  ],
+  [
+   "/image/add-date/",
+   "Dodaj datę do zdjęcia"
+  ],
+  [
+   "/image/crop-circle/",
+   "Przytnij zdjęcie do koła"
+  ],
+  [
+   "/image/exif-remover/",
+   "Usuwanie danych EXIF online"
+  ],
+  [
+   "/image/exif/",
+   "Podgląd danych EXIF online"
+  ],
+  [
+   "/image/pixelate/",
+   "Pikselizacja zdjęcia online"
+  ],
+  [
+   "/image/rename/",
+   "Masowa zmiana nazw zdjęć online"
+  ]
+ ],
+ "/id-photo/": [
+  [
+   "/id-photo/print/",
+   "Szablon do druku zdjęć do dokumentów 10×15"
+  ],
+  [
+   "/image/add-date/",
+   "Dodaj datę do zdjęcia"
+  ],
+  [
+   "/image/crop-circle/",
+   "Przytnij zdjęcie do koła"
+  ],
+  [
+   "/image/exif-remover/",
+   "Usuwanie danych EXIF online"
+  ],
+  [
+   "/image/exif/",
+   "Podgląd danych EXIF online"
+  ],
+  [
+   "/image/pixelate/",
+   "Pikselizacja zdjęcia online"
+  ],
+  [
+   "/image/rename/",
+   "Masowa zmiana nazw zdjęć online"
+  ],
+  [
+   "/image/split/",
+   "Podziel obraz online"
+  ]
+ ],
+ "/id-photo/print/": [
+  [
+   "/image/add-date/",
+   "Dodaj datę do zdjęcia"
+  ],
+  [
+   "/image/crop-circle/",
+   "Przytnij zdjęcie do koła"
+  ],
+  [
+   "/image/exif-remover/",
+   "Usuwanie danych EXIF online"
+  ],
+  [
+   "/image/exif/",
+   "Podgląd danych EXIF online"
+  ],
+  [
+   "/image/pixelate/",
+   "Pikselizacja zdjęcia online"
+  ],
+  [
+   "/image/rename/",
+   "Masowa zmiana nazw zdjęć online"
+  ],
+  [
+   "/image/split/",
+   "Podziel obraz online"
+  ],
+  [
+   "/id-photo/passport/",
+   "Zdjęcie do paszportu"
+  ]
+ ],
+ "/image/add-date/": [
+  [
+   "/image/crop-circle/",
+   "Przytnij zdjęcie do koła"
+  ],
+  [
+   "/image/exif-remover/",
+   "Usuwanie danych EXIF online"
+  ],
+  [
+   "/image/exif/",
+   "Podgląd danych EXIF online"
+  ],
+  [
+   "/image/pixelate/",
+   "Pikselizacja zdjęcia online"
+  ],
+  [
+   "/image/rename/",
+   "Masowa zmiana nazw zdjęć online"
+  ],
+  [
+   "/image/split/",
+   "Podziel obraz online"
+  ],
+  [
+   "/id-photo/passport/",
+   "Zdjęcie do paszportu"
+  ],
+  [
+   "/id-photo/remove-background/",
+   "Usuwanie tła ze zdjęcia do dokumentów"
+  ]
+ ],
+ "/image/crop-circle/": [
+  [
+   "/image/exif-remover/",
+   "Usuwanie danych EXIF online"
+  ],
+  [
+   "/image/exif/",
+   "Podgląd danych EXIF online"
+  ],
+  [
+   "/image/pixelate/",
+   "Pikselizacja zdjęcia online"
+  ],
+  [
+   "/image/rename/",
+   "Masowa zmiana nazw zdjęć online"
+  ],
+  [
+   "/image/split/",
+   "Podziel obraz online"
+  ],
+  [
+   "/id-photo/passport/",
+   "Zdjęcie do paszportu"
+  ],
+  [
+   "/id-photo/remove-background/",
+   "Usuwanie tła ze zdjęcia do dokumentów"
+  ],
+  [
+   "/image/blur/",
+   "Rozmycie zdjęcia online"
+  ]
+ ],
+ "/image/exif-remover/": [
+  [
+   "/image/exif/",
+   "Podgląd danych EXIF online"
+  ],
+  [
+   "/image/pixelate/",
+   "Pikselizacja zdjęcia online"
+  ],
+  [
+   "/image/rename/",
+   "Masowa zmiana nazw zdjęć online"
+  ],
+  [
+   "/image/split/",
+   "Podziel obraz online"
+  ],
+  [
+   "/id-photo/passport/",
+   "Zdjęcie do paszportu"
+  ],
+  [
+   "/id-photo/remove-background/",
+   "Usuwanie tła ze zdjęcia do dokumentów"
+  ],
+  [
+   "/image/blur/",
+   "Rozmycie zdjęcia online"
+  ],
+  [
+   "/image/compress/",
+   "Kompresja zdjęć online"
+  ]
+ ],
+ "/image/exif/": [
+  [
+   "/image/pixelate/",
+   "Pikselizacja zdjęcia online"
+  ],
+  [
+   "/image/rename/",
+   "Masowa zmiana nazw zdjęć online"
+  ],
+  [
+   "/image/split/",
+   "Podziel obraz online"
+  ],
+  [
+   "/id-photo/passport/",
+   "Zdjęcie do paszportu"
+  ],
+  [
+   "/id-photo/remove-background/",
+   "Usuwanie tła ze zdjęcia do dokumentów"
+  ],
+  [
+   "/image/blur/",
+   "Rozmycie zdjęcia online"
+  ],
+  [
+   "/image/compress/",
+   "Kompresja zdjęć online"
+  ],
+  [
+   "/image/crop/",
+   "Przytnij zdjęcie online"
+  ]
+ ],
+ "/image/pixelate/": [
+  [
+   "/image/rename/",
+   "Masowa zmiana nazw zdjęć online"
+  ],
+  [
+   "/image/split/",
+   "Podziel obraz online"
+  ],
+  [
+   "/id-photo/passport/",
+   "Zdjęcie do paszportu"
+  ],
+  [
+   "/id-photo/remove-background/",
+   "Usuwanie tła ze zdjęcia do dokumentów"
+  ],
+  [
+   "/image/blur/",
+   "Rozmycie zdjęcia online"
+  ],
+  [
+   "/image/compress/",
+   "Kompresja zdjęć online"
+  ],
+  [
+   "/image/crop/",
+   "Przytnij zdjęcie online"
+  ],
+  [
+   "/image/flip/",
+   "Odbicie lustrzane zdjęcia online"
+  ]
+ ],
+ "/image/rename/": [
+  [
+   "/image/split/",
+   "Podziel obraz online"
+  ],
+  [
+   "/id-photo/passport/",
+   "Zdjęcie do paszportu"
+  ],
+  [
+   "/id-photo/remove-background/",
+   "Usuwanie tła ze zdjęcia do dokumentów"
+  ],
+  [
+   "/image/blur/",
+   "Rozmycie zdjęcia online"
+  ],
+  [
+   "/image/compress/",
+   "Kompresja zdjęć online"
+  ],
+  [
+   "/image/crop/",
+   "Przytnij zdjęcie online"
+  ],
+  [
+   "/image/flip/",
+   "Odbicie lustrzane zdjęcia online"
+  ],
+  [
+   "/image/remove-background/",
+   "Usuwanie tła ze zdjęcia online"
+  ]
+ ],
+ "/image/split/": [
+  [
+   "/id-photo/passport/",
+   "Zdjęcie do paszportu"
+  ],
+  [
+   "/id-photo/remove-background/",
+   "Usuwanie tła ze zdjęcia do dokumentów"
+  ],
+  [
+   "/image/blur/",
+   "Rozmycie zdjęcia online"
+  ],
+  [
+   "/image/compress/",
+   "Kompresja zdjęć online"
+  ],
+  [
+   "/image/crop/",
+   "Przytnij zdjęcie online"
+  ],
+  [
+   "/image/flip/",
+   "Odbicie lustrzane zdjęcia online"
+  ],
+  [
+   "/image/remove-background/",
+   "Usuwanie tła ze zdjęcia online"
+  ],
+  [
+   "/image/resize/",
+   "Zmień rozmiar zdjęć online"
+  ]
+ ],
+ "/id-photo/passport/": [
+  [
+   "/id-photo/remove-background/",
+   "Usuwanie tła ze zdjęcia do dokumentów"
+  ],
+  [
+   "/image/blur/",
+   "Rozmycie zdjęcia online"
+  ],
+  [
+   "/image/compress/",
+   "Kompresja zdjęć online"
+  ],
+  [
+   "/image/crop/",
+   "Przytnij zdjęcie online"
+  ],
+  [
+   "/image/flip/",
+   "Odbicie lustrzane zdjęcia online"
+  ],
+  [
+   "/image/remove-background/",
+   "Usuwanie tła ze zdjęcia online"
+  ],
+  [
+   "/image/resize/",
+   "Zmień rozmiar zdjęć online"
+  ],
+  [
+   "/image/rotate/",
+   "Obróć obraz online"
+  ]
+ ],
+ "/id-photo/remove-background/": [
+  [
+   "/image/blur/",
+   "Rozmycie zdjęcia online"
+  ],
+  [
+   "/image/compress/",
+   "Kompresja zdjęć online"
+  ],
+  [
+   "/image/crop/",
+   "Przytnij zdjęcie online"
+  ],
+  [
+   "/image/flip/",
+   "Odbicie lustrzane zdjęcia online"
+  ],
+  [
+   "/image/remove-background/",
+   "Usuwanie tła ze zdjęcia online"
+  ],
+  [
+   "/image/resize/",
+   "Zmień rozmiar zdjęć online"
+  ],
+  [
+   "/image/rotate/",
+   "Obróć obraz online"
+  ],
+  [
+   "/image/straighten/",
+   "Wyprostuj obraz online"
+  ]
+ ],
+ "/image/blur/": [
+  [
+   "/image/compress/",
+   "Kompresja zdjęć online"
+  ],
+  [
+   "/image/crop/",
+   "Przytnij zdjęcie online"
+  ],
+  [
+   "/image/flip/",
+   "Odbicie lustrzane zdjęcia online"
+  ],
+  [
+   "/image/remove-background/",
+   "Usuwanie tła ze zdjęcia online"
+  ],
+  [
+   "/image/resize/",
+   "Zmień rozmiar zdjęć online"
+  ],
+  [
+   "/image/rotate/",
+   "Obróć obraz online"
+  ],
+  [
+   "/image/straighten/",
+   "Wyprostuj obraz online"
+  ],
+  [
+   "/image/watermark/",
+   "Dodaj znak wodny do zdjęcia"
+  ]
+ ],
+ "/image/compress/": [
+  [
+   "/image/crop/",
+   "Przytnij zdjęcie online"
+  ],
+  [
+   "/image/flip/",
+   "Odbicie lustrzane zdjęcia online"
+  ],
+  [
+   "/image/remove-background/",
+   "Usuwanie tła ze zdjęcia online"
+  ],
+  [
+   "/image/resize/",
+   "Zmień rozmiar zdjęć online"
+  ],
+  [
+   "/image/rotate/",
+   "Obróć obraz online"
+  ],
+  [
+   "/image/straighten/",
+   "Wyprostuj obraz online"
+  ],
+  [
+   "/image/watermark/",
+   "Dodaj znak wodny do zdjęcia"
+  ],
+  [
+   "/photo/collage/",
+   "Kolaż zdjęć online"
+  ]
+ ],
+ "/image/crop/": [
+  [
+   "/image/flip/",
+   "Odbicie lustrzane zdjęcia online"
+  ],
+  [
+   "/image/remove-background/",
+   "Usuwanie tła ze zdjęcia online"
+  ],
+  [
+   "/image/resize/",
+   "Zmień rozmiar zdjęć online"
+  ],
+  [
+   "/image/rotate/",
+   "Obróć obraz online"
+  ],
+  [
+   "/image/straighten/",
+   "Wyprostuj obraz online"
+  ],
+  [
+   "/image/watermark/",
+   "Dodaj znak wodny do zdjęcia"
+  ],
+  [
+   "/photo/collage/",
+   "Kolaż zdjęć online"
+  ],
+  [
+   "/recorder/",
+   "Internetowy rejestrator głosu, ekranu & kamery"
+  ]
+ ],
+ "/image/flip/": [
+  [
+   "/image/remove-background/",
+   "Usuwanie tła ze zdjęcia online"
+  ],
+  [
+   "/image/resize/",
+   "Zmień rozmiar zdjęć online"
+  ],
+  [
+   "/image/rotate/",
+   "Obróć obraz online"
+  ],
+  [
+   "/image/straighten/",
+   "Wyprostuj obraz online"
+  ],
+  [
+   "/image/watermark/",
+   "Dodaj znak wodny do zdjęcia"
+  ],
+  [
+   "/photo/collage/",
+   "Kolaż zdjęć online"
+  ],
+  [
+   "/recorder/",
+   "Internetowy rejestrator głosu, ekranu & kamery"
+  ],
+  [
+   "/recorder/screen/",
+   "Rejestrator Ekranu Online"
+  ]
+ ],
+ "/image/remove-background/": [
+  [
+   "/image/resize/",
+   "Zmień rozmiar zdjęć online"
+  ],
+  [
+   "/image/rotate/",
+   "Obróć obraz online"
+  ],
+  [
+   "/image/straighten/",
+   "Wyprostuj obraz online"
+  ],
+  [
+   "/image/watermark/",
+   "Dodaj znak wodny do zdjęcia"
+  ],
+  [
+   "/photo/collage/",
+   "Kolaż zdjęć online"
+  ],
+  [
+   "/recorder/",
+   "Internetowy rejestrator głosu, ekranu & kamery"
+  ],
+  [
+   "/recorder/screen/",
+   "Rejestrator Ekranu Online"
+  ],
+  [
+   "/recorder/voice/",
+   "Dyktafon online"
+  ]
+ ],
+ "/image/resize/": [
+  [
+   "/image/rotate/",
+   "Obróć obraz online"
+  ],
+  [
+   "/image/straighten/",
+   "Wyprostuj obraz online"
+  ],
+  [
+   "/image/watermark/",
+   "Dodaj znak wodny do zdjęcia"
+  ],
+  [
+   "/photo/collage/",
+   "Kolaż zdjęć online"
+  ],
+  [
+   "/recorder/",
+   "Internetowy rejestrator głosu, ekranu & kamery"
+  ],
+  [
+   "/recorder/screen/",
+   "Rejestrator Ekranu Online"
+  ],
+  [
+   "/recorder/voice/",
+   "Dyktafon online"
+  ],
+  [
+   "/recorder/webcam/",
+   "Rejestrator Kamery Internetowej Online"
+  ]
+ ],
+ "/image/rotate/": [
+  [
+   "/image/straighten/",
+   "Wyprostuj obraz online"
+  ],
+  [
+   "/image/watermark/",
+   "Dodaj znak wodny do zdjęcia"
+  ],
+  [
+   "/photo/collage/",
+   "Kolaż zdjęć online"
+  ],
+  [
+   "/recorder/",
+   "Internetowy rejestrator głosu, ekranu & kamery"
+  ],
+  [
+   "/recorder/screen/",
+   "Rejestrator Ekranu Online"
+  ],
+  [
+   "/recorder/voice/",
+   "Dyktafon online"
+  ],
+  [
+   "/recorder/webcam/",
+   "Rejestrator Kamery Internetowej Online"
+  ],
+  [
+   "/audio/",
+   "Narzędzia audio online"
+  ]
+ ],
+ "/image/straighten/": [
+  [
+   "/image/watermark/",
+   "Dodaj znak wodny do zdjęcia"
+  ],
+  [
+   "/photo/collage/",
+   "Kolaż zdjęć online"
+  ],
+  [
+   "/recorder/",
+   "Internetowy rejestrator głosu, ekranu & kamery"
+  ],
+  [
+   "/recorder/screen/",
+   "Rejestrator Ekranu Online"
+  ],
+  [
+   "/recorder/voice/",
+   "Dyktafon online"
+  ],
+  [
+   "/recorder/webcam/",
+   "Rejestrator Kamery Internetowej Online"
+  ],
+  [
+   "/audio/",
+   "Narzędzia audio online"
+  ],
+  [
+   "/video/",
+   "Narzędzia wideo online"
+  ]
+ ],
+ "/image/watermark/": [
+  [
+   "/photo/collage/",
+   "Kolaż zdjęć online"
+  ],
+  [
+   "/recorder/",
+   "Internetowy rejestrator głosu, ekranu & kamery"
+  ],
+  [
+   "/recorder/screen/",
+   "Rejestrator Ekranu Online"
+  ],
+  [
+   "/recorder/voice/",
+   "Dyktafon online"
+  ],
+  [
+   "/recorder/webcam/",
+   "Rejestrator Kamery Internetowej Online"
+  ],
+  [
+   "/audio/",
+   "Narzędzia audio online"
+  ],
+  [
+   "/video/",
+   "Narzędzia wideo online"
+  ],
+  [
+   "/audio/joiner/",
+   "Łączenie audio online"
+  ]
+ ],
+ "/photo/collage/": [
+  [
+   "/recorder/",
+   "Internetowy rejestrator głosu, ekranu & kamery"
+  ],
+  [
+   "/recorder/screen/",
+   "Rejestrator Ekranu Online"
+  ],
+  [
+   "/recorder/voice/",
+   "Dyktafon online"
+  ],
+  [
+   "/recorder/webcam/",
+   "Rejestrator Kamery Internetowej Online"
+  ],
+  [
+   "/audio/",
+   "Narzędzia audio online"
+  ],
+  [
+   "/video/",
+   "Narzędzia wideo online"
+  ],
+  [
+   "/audio/joiner/",
+   "Łączenie audio online"
+  ],
+  [
+   "/audio/split/",
+   "Rozdzielacz Audio Online"
+  ]
+ ],
+ "/mini/": [
+  [
+   "/aquarium/",
+   "Akwarium 3D"
+  ],
+  [
+   "/game/blackboard-tanks/",
+   "Czołgi na tablicy"
+  ],
+  [
+   "/game/clam-digging/",
+   "Zbieranie małży"
+  ],
+  [
+   "/game/crowded-train-puzzle/",
+   "Zatłoczony pociąg"
+  ],
+  [
+   "/game/matchstick-puzzle/",
+   "Łamigłówki z zapałkami"
+  ],
+  [
+   "/game/mechanical-puzzle/",
+   "Łamigłówki mechaniczne"
+  ],
+  [
+   "/game/one-button-tanks/",
+   "Czołgi na jednym przycisku"
+  ],
+  [
+   "/game/peg-solitaire/",
+   "Samotnik"
+  ]
+ ],
+ "/aquarium/": [
+  [
+   "/game/blackboard-tanks/",
+   "Czołgi na tablicy"
+  ],
+  [
+   "/game/clam-digging/",
+   "Zbieranie małży"
+  ],
+  [
+   "/game/crowded-train-puzzle/",
+   "Zatłoczony pociąg"
+  ],
+  [
+   "/game/matchstick-puzzle/",
+   "Łamigłówki z zapałkami"
+  ],
+  [
+   "/game/mechanical-puzzle/",
+   "Łamigłówki mechaniczne"
+  ],
+  [
+   "/game/one-button-tanks/",
+   "Czołgi na jednym przycisku"
+  ],
+  [
+   "/game/peg-solitaire/",
+   "Samotnik"
+  ],
+  [
+   "/game/tank-2d/",
+   "Czołgi 2D"
+  ]
+ ],
+ "/game/blackboard-tanks/": [
+  [
+   "/game/clam-digging/",
+   "Zbieranie małży"
+  ],
+  [
+   "/game/crowded-train-puzzle/",
+   "Zatłoczony pociąg"
+  ],
+  [
+   "/game/matchstick-puzzle/",
+   "Łamigłówki z zapałkami"
+  ],
+  [
+   "/game/mechanical-puzzle/",
+   "Łamigłówki mechaniczne"
+  ],
+  [
+   "/game/one-button-tanks/",
+   "Czołgi na jednym przycisku"
+  ],
+  [
+   "/game/peg-solitaire/",
+   "Samotnik"
+  ],
+  [
+   "/game/tank-2d/",
+   "Czołgi 2D"
+  ],
+  [
+   "/game/tank-3d/",
+   "Czołgi 3D"
+  ]
+ ],
+ "/game/clam-digging/": [
+  [
+   "/game/crowded-train-puzzle/",
+   "Zatłoczony pociąg"
+  ],
+  [
+   "/game/matchstick-puzzle/",
+   "Łamigłówki z zapałkami"
+  ],
+  [
+   "/game/mechanical-puzzle/",
+   "Łamigłówki mechaniczne"
+  ],
+  [
+   "/game/one-button-tanks/",
+   "Czołgi na jednym przycisku"
+  ],
+  [
+   "/game/peg-solitaire/",
+   "Samotnik"
+  ],
+  [
+   "/game/tank-2d/",
+   "Czołgi 2D"
+  ],
+  [
+   "/game/tank-3d/",
+   "Czołgi 3D"
+  ],
+  [
+   "/game/tank-soccer/",
+   "Piłka nożna czołgami"
+  ]
+ ],
+ "/game/crowded-train-puzzle/": [
+  [
+   "/game/matchstick-puzzle/",
+   "Łamigłówki z zapałkami"
+  ],
+  [
+   "/game/mechanical-puzzle/",
+   "Łamigłówki mechaniczne"
+  ],
+  [
+   "/game/one-button-tanks/",
+   "Czołgi na jednym przycisku"
+  ],
+  [
+   "/game/peg-solitaire/",
+   "Samotnik"
+  ],
+  [
+   "/game/tank-2d/",
+   "Czołgi 2D"
+  ],
+  [
+   "/game/tank-3d/",
+   "Czołgi 3D"
+  ],
+  [
+   "/game/tank-soccer/",
+   "Piłka nożna czołgami"
+  ],
+  [
+   "/mini/bakery/",
+   "Prowadź własną piekarnię"
+  ]
+ ],
+ "/game/matchstick-puzzle/": [
+  [
+   "/game/mechanical-puzzle/",
+   "Łamigłówki mechaniczne"
+  ],
+  [
+   "/game/one-button-tanks/",
+   "Czołgi na jednym przycisku"
+  ],
+  [
+   "/game/peg-solitaire/",
+   "Samotnik"
+  ],
+  [
+   "/game/tank-2d/",
+   "Czołgi 2D"
+  ],
+  [
+   "/game/tank-3d/",
+   "Czołgi 3D"
+  ],
+  [
+   "/game/tank-soccer/",
+   "Piłka nożna czołgami"
+  ],
+  [
+   "/mini/bakery/",
+   "Prowadź własną piekarnię"
+  ],
+  [
+   "/mini/car-1912/",
+   "Model 3D roadstera z 1912 roku"
+  ]
+ ],
+ "/game/mechanical-puzzle/": [
+  [
+   "/game/one-button-tanks/",
+   "Czołgi na jednym przycisku"
+  ],
+  [
+   "/game/peg-solitaire/",
+   "Samotnik"
+  ],
+  [
+   "/game/tank-2d/",
+   "Czołgi 2D"
+  ],
+  [
+   "/game/tank-3d/",
+   "Czołgi 3D"
+  ],
+  [
+   "/game/tank-soccer/",
+   "Piłka nożna czołgami"
+  ],
+  [
+   "/mini/bakery/",
+   "Prowadź własną piekarnię"
+  ],
+  [
+   "/mini/car-1912/",
+   "Model 3D roadstera z 1912 roku"
+  ],
+  [
+   "/mini/carrier/",
+   "Model 3D lotniskowca"
+  ]
+ ],
+ "/game/one-button-tanks/": [
+  [
+   "/game/peg-solitaire/",
+   "Samotnik"
+  ],
+  [
+   "/game/tank-2d/",
+   "Czołgi 2D"
+  ],
+  [
+   "/game/tank-3d/",
+   "Czołgi 3D"
+  ],
+  [
+   "/game/tank-soccer/",
+   "Piłka nożna czołgami"
+  ],
+  [
+   "/mini/bakery/",
+   "Prowadź własną piekarnię"
+  ],
+  [
+   "/mini/car-1912/",
+   "Model 3D roadstera z 1912 roku"
+  ],
+  [
+   "/mini/carrier/",
+   "Model 3D lotniskowca"
+  ],
+  [
+   "/mini/globe/",
+   "Miasteczko w śnieżnej kuli"
+  ]
+ ],
+ "/game/peg-solitaire/": [
+  [
+   "/game/tank-2d/",
+   "Czołgi 2D"
+  ],
+  [
+   "/game/tank-3d/",
+   "Czołgi 3D"
+  ],
+  [
+   "/game/tank-soccer/",
+   "Piłka nożna czołgami"
+  ],
+  [
+   "/mini/bakery/",
+   "Prowadź własną piekarnię"
+  ],
+  [
+   "/mini/car-1912/",
+   "Model 3D roadstera z 1912 roku"
+  ],
+  [
+   "/mini/carrier/",
+   "Model 3D lotniskowca"
+  ],
+  [
+   "/mini/globe/",
+   "Miasteczko w śnieżnej kuli"
+  ],
+  [
+   "/mini/my-room/",
+   "Urządź pokój"
+  ]
+ ],
+ "/game/tank-2d/": [
+  [
+   "/game/tank-3d/",
+   "Czołgi 3D"
+  ],
+  [
+   "/game/tank-soccer/",
+   "Piłka nożna czołgami"
+  ],
+  [
+   "/mini/bakery/",
+   "Prowadź własną piekarnię"
+  ],
+  [
+   "/mini/car-1912/",
+   "Model 3D roadstera z 1912 roku"
+  ],
+  [
+   "/mini/carrier/",
+   "Model 3D lotniskowca"
+  ],
+  [
+   "/mini/globe/",
+   "Miasteczko w śnieżnej kuli"
+  ],
+  [
+   "/mini/my-room/",
+   "Urządź pokój"
+  ],
+  [
+   "/mini/rail/",
+   "Makieta kolejowa"
+  ]
+ ],
+ "/game/tank-3d/": [
+  [
+   "/game/tank-soccer/",
+   "Piłka nożna czołgami"
+  ],
+  [
+   "/mini/bakery/",
+   "Prowadź własną piekarnię"
+  ],
+  [
+   "/mini/car-1912/",
+   "Model 3D roadstera z 1912 roku"
+  ],
+  [
+   "/mini/carrier/",
+   "Model 3D lotniskowca"
+  ],
+  [
+   "/mini/globe/",
+   "Miasteczko w śnieżnej kuli"
+  ],
+  [
+   "/mini/my-room/",
+   "Urządź pokój"
+  ],
+  [
+   "/mini/rail/",
+   "Makieta kolejowa"
+  ],
+  [
+   "/mini/san-francisco/",
+   "Mapa 3D San Francisco"
+  ]
+ ],
+ "/game/tank-soccer/": [
+  [
+   "/mini/bakery/",
+   "Prowadź własną piekarnię"
+  ],
+  [
+   "/mini/car-1912/",
+   "Model 3D roadstera z 1912 roku"
+  ],
+  [
+   "/mini/carrier/",
+   "Model 3D lotniskowca"
+  ],
+  [
+   "/mini/globe/",
+   "Miasteczko w śnieżnej kuli"
+  ],
+  [
+   "/mini/my-room/",
+   "Urządź pokój"
+  ],
+  [
+   "/mini/rail/",
+   "Makieta kolejowa"
+  ],
+  [
+   "/mini/san-francisco/",
+   "Mapa 3D San Francisco"
+  ],
+  [
+   "/mini/taipei/",
+   "Mapa 3D Tajpej"
+  ]
+ ],
+ "/mini/bakery/": [
+  [
+   "/mini/car-1912/",
+   "Model 3D roadstera z 1912 roku"
+  ],
+  [
+   "/mini/carrier/",
+   "Model 3D lotniskowca"
+  ],
+  [
+   "/mini/globe/",
+   "Miasteczko w śnieżnej kuli"
+  ],
+  [
+   "/mini/my-room/",
+   "Urządź pokój"
+  ],
+  [
+   "/mini/rail/",
+   "Makieta kolejowa"
+  ],
+  [
+   "/mini/san-francisco/",
+   "Mapa 3D San Francisco"
+  ],
+  [
+   "/mini/taipei/",
+   "Mapa 3D Tajpej"
+  ],
+  [
+   "/mini/titanic/",
+   "Model 3D Titanica"
+  ]
+ ],
+ "/mini/car-1912/": [
+  [
+   "/mini/carrier/",
+   "Model 3D lotniskowca"
+  ],
+  [
+   "/mini/globe/",
+   "Miasteczko w śnieżnej kuli"
+  ],
+  [
+   "/mini/my-room/",
+   "Urządź pokój"
+  ],
+  [
+   "/mini/rail/",
+   "Makieta kolejowa"
+  ],
+  [
+   "/mini/san-francisco/",
+   "Mapa 3D San Francisco"
+  ],
+  [
+   "/mini/taipei/",
+   "Mapa 3D Tajpej"
+  ],
+  [
+   "/mini/titanic/",
+   "Model 3D Titanica"
+  ],
+  [
+   "/mini/watch/",
+   "Złóż zegarek mechaniczny"
+  ]
+ ],
+ "/mini/carrier/": [
+  [
+   "/mini/globe/",
+   "Miasteczko w śnieżnej kuli"
+  ],
+  [
+   "/mini/my-room/",
+   "Urządź pokój"
+  ],
+  [
+   "/mini/rail/",
+   "Makieta kolejowa"
+  ],
+  [
+   "/mini/san-francisco/",
+   "Mapa 3D San Francisco"
+  ],
+  [
+   "/mini/taipei/",
+   "Mapa 3D Tajpej"
+  ],
+  [
+   "/mini/titanic/",
+   "Model 3D Titanica"
+  ],
+  [
+   "/mini/watch/",
+   "Złóż zegarek mechaniczny"
+  ],
+  [
+   "/game/2048/",
+   "2048"
+  ]
+ ],
+ "/mini/globe/": [
+  [
+   "/mini/my-room/",
+   "Urządź pokój"
+  ],
+  [
+   "/mini/rail/",
+   "Makieta kolejowa"
+  ],
+  [
+   "/mini/san-francisco/",
+   "Mapa 3D San Francisco"
+  ],
+  [
+   "/mini/taipei/",
+   "Mapa 3D Tajpej"
+  ],
+  [
+   "/mini/titanic/",
+   "Model 3D Titanica"
+  ],
+  [
+   "/mini/watch/",
+   "Złóż zegarek mechaniczny"
+  ],
+  [
+   "/game/2048/",
+   "2048"
+  ],
+  [
+   "/game/air-hockey/",
+   "Cymbergaj"
+  ]
+ ],
+ "/mini/my-room/": [
+  [
+   "/mini/rail/",
+   "Makieta kolejowa"
+  ],
+  [
+   "/mini/san-francisco/",
+   "Mapa 3D San Francisco"
+  ],
+  [
+   "/mini/taipei/",
+   "Mapa 3D Tajpej"
+  ],
+  [
+   "/mini/titanic/",
+   "Model 3D Titanica"
+  ],
+  [
+   "/mini/watch/",
+   "Złóż zegarek mechaniczny"
+  ],
+  [
+   "/game/2048/",
+   "2048"
+  ],
+  [
+   "/game/air-hockey/",
+   "Cymbergaj"
+  ],
+  [
+   "/game/artillery/",
+   "Armaty"
+  ]
+ ],
+ "/mini/rail/": [
+  [
+   "/mini/san-francisco/",
+   "Mapa 3D San Francisco"
+  ],
+  [
+   "/mini/taipei/",
+   "Mapa 3D Tajpej"
+  ],
+  [
+   "/mini/titanic/",
+   "Model 3D Titanica"
+  ],
+  [
+   "/mini/watch/",
+   "Złóż zegarek mechaniczny"
+  ],
+  [
+   "/game/2048/",
+   "2048"
+  ],
+  [
+   "/game/air-hockey/",
+   "Cymbergaj"
+  ],
+  [
+   "/game/artillery/",
+   "Armaty"
+  ],
+  [
+   "/game/backgammon/",
+   "Backgammon"
+  ]
+ ],
+ "/mini/san-francisco/": [
+  [
+   "/mini/taipei/",
+   "Mapa 3D Tajpej"
+  ],
+  [
+   "/mini/titanic/",
+   "Model 3D Titanica"
+  ],
+  [
+   "/mini/watch/",
+   "Złóż zegarek mechaniczny"
+  ],
+  [
+   "/game/2048/",
+   "2048"
+  ],
+  [
+   "/game/air-hockey/",
+   "Cymbergaj"
+  ],
+  [
+   "/game/artillery/",
+   "Armaty"
+  ],
+  [
+   "/game/backgammon/",
+   "Backgammon"
+  ],
+  [
+   "/game/baseball/",
+   "Baseball"
+  ]
+ ],
+ "/mini/taipei/": [
+  [
+   "/mini/titanic/",
+   "Model 3D Titanica"
+  ],
+  [
+   "/mini/watch/",
+   "Złóż zegarek mechaniczny"
+  ],
+  [
+   "/game/2048/",
+   "2048"
+  ],
+  [
+   "/game/air-hockey/",
+   "Cymbergaj"
+  ],
+  [
+   "/game/artillery/",
+   "Armaty"
+  ],
+  [
+   "/game/backgammon/",
+   "Backgammon"
+  ],
+  [
+   "/game/baseball/",
+   "Baseball"
+  ],
+  [
+   "/game/block-puzzle/",
+   "Gra w klocki"
+  ]
+ ],
+ "/mini/titanic/": [
+  [
+   "/mini/watch/",
+   "Złóż zegarek mechaniczny"
+  ],
+  [
+   "/game/2048/",
+   "2048"
+  ],
+  [
+   "/game/air-hockey/",
+   "Cymbergaj"
+  ],
+  [
+   "/game/artillery/",
+   "Armaty"
+  ],
+  [
+   "/game/backgammon/",
+   "Backgammon"
+  ],
+  [
+   "/game/baseball/",
+   "Baseball"
+  ],
+  [
+   "/game/block-puzzle/",
+   "Gra w klocki"
+  ],
+  [
+   "/game/brick-breaker/",
+   "Zbijanie klocków"
+  ]
+ ],
+ "/mini/watch/": [
+  [
+   "/game/2048/",
+   "2048"
+  ],
+  [
+   "/game/air-hockey/",
+   "Cymbergaj"
+  ],
+  [
+   "/game/artillery/",
+   "Armaty"
+  ],
+  [
+   "/game/backgammon/",
+   "Backgammon"
+  ],
+  [
+   "/game/baseball/",
+   "Baseball"
+  ],
+  [
+   "/game/block-puzzle/",
+   "Gra w klocki"
+  ],
+  [
+   "/game/brick-breaker/",
+   "Zbijanie klocków"
+  ],
+  [
+   "/game/bubble-shooter/",
+   "Bubble Shooter"
+  ]
+ ],
+ "/game/2048/": [
+  [
+   "/game/air-hockey/",
+   "Cymbergaj"
+  ],
+  [
+   "/game/artillery/",
+   "Armaty"
+  ],
+  [
+   "/game/backgammon/",
+   "Backgammon"
+  ],
+  [
+   "/game/baseball/",
+   "Baseball"
+  ],
+  [
+   "/game/block-puzzle/",
+   "Gra w klocki"
+  ],
+  [
+   "/game/brick-breaker/",
+   "Zbijanie klocków"
+  ],
+  [
+   "/game/bubble-shooter/",
+   "Bubble Shooter"
+  ],
+  [
+   "/game/car-escape/",
+   "Wyjedź z parkingu"
+  ]
+ ],
+ "/game/air-hockey/": [
+  [
+   "/game/artillery/",
+   "Armaty"
+  ],
+  [
+   "/game/backgammon/",
+   "Backgammon"
+  ],
+  [
+   "/game/baseball/",
+   "Baseball"
+  ],
+  [
+   "/game/block-puzzle/",
+   "Gra w klocki"
+  ],
+  [
+   "/game/brick-breaker/",
+   "Zbijanie klocków"
+  ],
+  [
+   "/game/bubble-shooter/",
+   "Bubble Shooter"
+  ],
+  [
+   "/game/car-escape/",
+   "Wyjedź z parkingu"
+  ],
+  [
+   "/game/car-wash/",
+   "Myjnia samochodowa"
+  ]
+ ],
+ "/game/artillery/": [
+  [
+   "/game/backgammon/",
+   "Backgammon"
+  ],
+  [
+   "/game/baseball/",
+   "Baseball"
+  ],
+  [
+   "/game/block-puzzle/",
+   "Gra w klocki"
+  ],
+  [
+   "/game/brick-breaker/",
+   "Zbijanie klocków"
+  ],
+  [
+   "/game/bubble-shooter/",
+   "Bubble Shooter"
+  ],
+  [
+   "/game/car-escape/",
+   "Wyjedź z parkingu"
+  ],
+  [
+   "/game/car-wash/",
+   "Myjnia samochodowa"
+  ],
+  [
+   "/game/chess/",
+   "Szachy"
+  ]
+ ],
+ "/game/backgammon/": [
+  [
+   "/game/baseball/",
+   "Baseball"
+  ],
+  [
+   "/game/block-puzzle/",
+   "Gra w klocki"
+  ],
+  [
+   "/game/brick-breaker/",
+   "Zbijanie klocków"
+  ],
+  [
+   "/game/bubble-shooter/",
+   "Bubble Shooter"
+  ],
+  [
+   "/game/car-escape/",
+   "Wyjedź z parkingu"
+  ],
+  [
+   "/game/car-wash/",
+   "Myjnia samochodowa"
+  ],
+  [
+   "/game/chess/",
+   "Szachy"
+  ],
+  [
+   "/game/chinese-checkers/",
+   "Chińskie warcaby"
+  ]
+ ],
+ "/game/baseball/": [
+  [
+   "/game/block-puzzle/",
+   "Gra w klocki"
+  ],
+  [
+   "/game/brick-breaker/",
+   "Zbijanie klocków"
+  ],
+  [
+   "/game/bubble-shooter/",
+   "Bubble Shooter"
+  ],
+  [
+   "/game/car-escape/",
+   "Wyjedź z parkingu"
+  ],
+  [
+   "/game/car-wash/",
+   "Myjnia samochodowa"
+  ],
+  [
+   "/game/chess/",
+   "Szachy"
+  ],
+  [
+   "/game/chinese-checkers/",
+   "Chińskie warcaby"
+  ],
+  [
+   "/game/downstairs/",
+   "Spadająca kulka"
+  ]
+ ],
+ "/game/block-puzzle/": [
+  [
+   "/game/brick-breaker/",
+   "Zbijanie klocków"
+  ],
+  [
+   "/game/bubble-shooter/",
+   "Bubble Shooter"
+  ],
+  [
+   "/game/car-escape/",
+   "Wyjedź z parkingu"
+  ],
+  [
+   "/game/car-wash/",
+   "Myjnia samochodowa"
+  ],
+  [
+   "/game/chess/",
+   "Szachy"
+  ],
+  [
+   "/game/chinese-checkers/",
+   "Chińskie warcaby"
+  ],
+  [
+   "/game/downstairs/",
+   "Spadająca kulka"
+  ],
+  [
+   "/game/fashion/",
+   "Pracownia mody"
+  ]
+ ],
+ "/game/brick-breaker/": [
+  [
+   "/game/bubble-shooter/",
+   "Bubble Shooter"
+  ],
+  [
+   "/game/car-escape/",
+   "Wyjedź z parkingu"
+  ],
+  [
+   "/game/car-wash/",
+   "Myjnia samochodowa"
+  ],
+  [
+   "/game/chess/",
+   "Szachy"
+  ],
+  [
+   "/game/chinese-checkers/",
+   "Chińskie warcaby"
+  ],
+  [
+   "/game/downstairs/",
+   "Spadająca kulka"
+  ],
+  [
+   "/game/fashion/",
+   "Pracownia mody"
+  ],
+  [
+   "/game/flight-missions/",
+   "Misje lotnicze"
+  ]
+ ],
+ "/game/bubble-shooter/": [
+  [
+   "/game/car-escape/",
+   "Wyjedź z parkingu"
+  ],
+  [
+   "/game/car-wash/",
+   "Myjnia samochodowa"
+  ],
+  [
+   "/game/chess/",
+   "Szachy"
+  ],
+  [
+   "/game/chinese-checkers/",
+   "Chińskie warcaby"
+  ],
+  [
+   "/game/downstairs/",
+   "Spadająca kulka"
+  ],
+  [
+   "/game/fashion/",
+   "Pracownia mody"
+  ],
+  [
+   "/game/flight-missions/",
+   "Misje lotnicze"
+  ],
+  [
+   "/game/four-in-a-row/",
+   "4 w rzędzie"
+  ]
+ ],
+ "/game/car-escape/": [
+  [
+   "/game/car-wash/",
+   "Myjnia samochodowa"
+  ],
+  [
+   "/game/chess/",
+   "Szachy"
+  ],
+  [
+   "/game/chinese-checkers/",
+   "Chińskie warcaby"
+  ],
+  [
+   "/game/downstairs/",
+   "Spadająca kulka"
+  ],
+  [
+   "/game/fashion/",
+   "Pracownia mody"
+  ],
+  [
+   "/game/flight-missions/",
+   "Misje lotnicze"
+  ],
+  [
+   "/game/four-in-a-row/",
+   "4 w rzędzie"
+  ],
+  [
+   "/game/freecell/",
+   "Pasjans FreeCell"
+  ]
+ ],
+ "/game/car-wash/": [
+  [
+   "/game/chess/",
+   "Szachy"
+  ],
+  [
+   "/game/chinese-checkers/",
+   "Chińskie warcaby"
+  ],
+  [
+   "/game/downstairs/",
+   "Spadająca kulka"
+  ],
+  [
+   "/game/fashion/",
+   "Pracownia mody"
+  ],
+  [
+   "/game/flight-missions/",
+   "Misje lotnicze"
+  ],
+  [
+   "/game/four-in-a-row/",
+   "4 w rzędzie"
+  ],
+  [
+   "/game/freecell/",
+   "Pasjans FreeCell"
+  ],
+  [
+   "/game/gomoku/",
+   "Gomoku"
+  ]
+ ],
+ "/game/chess/": [
+  [
+   "/game/chinese-checkers/",
+   "Chińskie warcaby"
+  ],
+  [
+   "/game/downstairs/",
+   "Spadająca kulka"
+  ],
+  [
+   "/game/fashion/",
+   "Pracownia mody"
+  ],
+  [
+   "/game/flight-missions/",
+   "Misje lotnicze"
+  ],
+  [
+   "/game/four-in-a-row/",
+   "4 w rzędzie"
+  ],
+  [
+   "/game/freecell/",
+   "Pasjans FreeCell"
+  ],
+  [
+   "/game/gomoku/",
+   "Gomoku"
+  ],
+  [
+   "/game/jewels/",
+   "Diamenty"
+  ]
+ ],
+ "/game/chinese-checkers/": [
+  [
+   "/game/downstairs/",
+   "Spadająca kulka"
+  ],
+  [
+   "/game/fashion/",
+   "Pracownia mody"
+  ],
+  [
+   "/game/flight-missions/",
+   "Misje lotnicze"
+  ],
+  [
+   "/game/four-in-a-row/",
+   "4 w rzędzie"
+  ],
+  [
+   "/game/freecell/",
+   "Pasjans FreeCell"
+  ],
+  [
+   "/game/gomoku/",
+   "Gomoku"
+  ],
+  [
+   "/game/jewels/",
+   "Diamenty"
+  ],
+  [
+   "/game/ludo/",
+   "Chińczyk"
+  ]
+ ],
+ "/game/downstairs/": [
+  [
+   "/game/fashion/",
+   "Pracownia mody"
+  ],
+  [
+   "/game/flight-missions/",
+   "Misje lotnicze"
+  ],
+  [
+   "/game/four-in-a-row/",
+   "4 w rzędzie"
+  ],
+  [
+   "/game/freecell/",
+   "Pasjans FreeCell"
+  ],
+  [
+   "/game/gomoku/",
+   "Gomoku"
+  ],
+  [
+   "/game/jewels/",
+   "Diamenty"
+  ],
+  [
+   "/game/ludo/",
+   "Chińczyk"
+  ],
+  [
+   "/game/maze-chase/",
+   "Pościg w labiryncie"
+  ]
+ ],
+ "/game/fashion/": [
+  [
+   "/game/flight-missions/",
+   "Misje lotnicze"
+  ],
+  [
+   "/game/four-in-a-row/",
+   "4 w rzędzie"
+  ],
+  [
+   "/game/freecell/",
+   "Pasjans FreeCell"
+  ],
+  [
+   "/game/gomoku/",
+   "Gomoku"
+  ],
+  [
+   "/game/jewels/",
+   "Diamenty"
+  ],
+  [
+   "/game/ludo/",
+   "Chińczyk"
+  ],
+  [
+   "/game/maze-chase/",
+   "Pościg w labiryncie"
+  ],
+  [
+   "/game/maze/",
+   "Labirynty"
+  ]
+ ],
+ "/game/flight-missions/": [
+  [
+   "/game/four-in-a-row/",
+   "4 w rzędzie"
+  ],
+  [
+   "/game/freecell/",
+   "Pasjans FreeCell"
+  ],
+  [
+   "/game/gomoku/",
+   "Gomoku"
+  ],
+  [
+   "/game/jewels/",
+   "Diamenty"
+  ],
+  [
+   "/game/ludo/",
+   "Chińczyk"
+  ],
+  [
+   "/game/maze-chase/",
+   "Pościg w labiryncie"
+  ],
+  [
+   "/game/maze/",
+   "Labirynty"
+  ],
+  [
+   "/game/memory/",
+   "Znajdź pary"
+  ]
+ ],
+ "/game/four-in-a-row/": [
+  [
+   "/game/freecell/",
+   "Pasjans FreeCell"
+  ],
+  [
+   "/game/gomoku/",
+   "Gomoku"
+  ],
+  [
+   "/game/jewels/",
+   "Diamenty"
+  ],
+  [
+   "/game/ludo/",
+   "Chińczyk"
+  ],
+  [
+   "/game/maze-chase/",
+   "Pościg w labiryncie"
+  ],
+  [
+   "/game/maze/",
+   "Labirynty"
+  ],
+  [
+   "/game/memory/",
+   "Znajdź pary"
+  ],
+  [
+   "/game/minesweeper/",
+   "Saper"
+  ]
+ ],
+ "/game/freecell/": [
+  [
+   "/game/gomoku/",
+   "Gomoku"
+  ],
+  [
+   "/game/jewels/",
+   "Diamenty"
+  ],
+  [
+   "/game/ludo/",
+   "Chińczyk"
+  ],
+  [
+   "/game/maze-chase/",
+   "Pościg w labiryncie"
+  ],
+  [
+   "/game/maze/",
+   "Labirynty"
+  ],
+  [
+   "/game/memory/",
+   "Znajdź pary"
+  ],
+  [
+   "/game/minesweeper/",
+   "Saper"
+  ],
+  [
+   "/game/old-maid/",
+   "Czarny Piotruś"
+  ]
+ ],
+ "/game/gomoku/": [
+  [
+   "/game/jewels/",
+   "Diamenty"
+  ],
+  [
+   "/game/ludo/",
+   "Chińczyk"
+  ],
+  [
+   "/game/maze-chase/",
+   "Pościg w labiryncie"
+  ],
+  [
+   "/game/maze/",
+   "Labirynty"
+  ],
+  [
+   "/game/memory/",
+   "Znajdź pary"
+  ],
+  [
+   "/game/minesweeper/",
+   "Saper"
+  ],
+  [
+   "/game/old-maid/",
+   "Czarny Piotruś"
+  ],
+  [
+   "/game/pinball/",
+   "Pinball"
+  ]
+ ],
+ "/game/jewels/": [
+  [
+   "/game/ludo/",
+   "Chińczyk"
+  ],
+  [
+   "/game/maze-chase/",
+   "Pościg w labiryncie"
+  ],
+  [
+   "/game/maze/",
+   "Labirynty"
+  ],
+  [
+   "/game/memory/",
+   "Znajdź pary"
+  ],
+  [
+   "/game/minesweeper/",
+   "Saper"
+  ],
+  [
+   "/game/old-maid/",
+   "Czarny Piotruś"
+  ],
+  [
+   "/game/pinball/",
+   "Pinball"
+  ],
+  [
+   "/game/plane-shooter/",
+   "Strzelanka z samolotami"
+  ]
+ ],
+ "/game/ludo/": [
+  [
+   "/game/maze-chase/",
+   "Pościg w labiryncie"
+  ],
+  [
+   "/game/maze/",
+   "Labirynty"
+  ],
+  [
+   "/game/memory/",
+   "Znajdź pary"
+  ],
+  [
+   "/game/minesweeper/",
+   "Saper"
+  ],
+  [
+   "/game/old-maid/",
+   "Czarny Piotruś"
+  ],
+  [
+   "/game/pinball/",
+   "Pinball"
+  ],
+  [
+   "/game/plane-shooter/",
+   "Strzelanka z samolotami"
+  ],
+  [
+   "/game/pool/",
+   "Bilard"
+  ]
+ ],
+ "/game/maze-chase/": [
+  [
+   "/game/maze/",
+   "Labirynty"
+  ],
+  [
+   "/game/memory/",
+   "Znajdź pary"
+  ],
+  [
+   "/game/minesweeper/",
+   "Saper"
+  ],
+  [
+   "/game/old-maid/",
+   "Czarny Piotruś"
+  ],
+  [
+   "/game/pinball/",
+   "Pinball"
+  ],
+  [
+   "/game/plane-shooter/",
+   "Strzelanka z samolotami"
+  ],
+  [
+   "/game/pool/",
+   "Bilard"
+  ],
+  [
+   "/game/racing/",
+   "Wyścigi samochodowe"
+  ]
+ ],
+ "/game/maze/": [
+  [
+   "/game/memory/",
+   "Znajdź pary"
+  ],
+  [
+   "/game/minesweeper/",
+   "Saper"
+  ],
+  [
+   "/game/old-maid/",
+   "Czarny Piotruś"
+  ],
+  [
+   "/game/pinball/",
+   "Pinball"
+  ],
+  [
+   "/game/plane-shooter/",
+   "Strzelanka z samolotami"
+  ],
+  [
+   "/game/pool/",
+   "Bilard"
+  ],
+  [
+   "/game/racing/",
+   "Wyścigi samochodowe"
+  ],
+  [
+   "/game/reversi/",
+   "Reversi"
+  ]
+ ],
+ "/game/memory/": [
+  [
+   "/game/minesweeper/",
+   "Saper"
+  ],
+  [
+   "/game/old-maid/",
+   "Czarny Piotruś"
+  ],
+  [
+   "/game/pinball/",
+   "Pinball"
+  ],
+  [
+   "/game/plane-shooter/",
+   "Strzelanka z samolotami"
+  ],
+  [
+   "/game/pool/",
+   "Bilard"
+  ],
+  [
+   "/game/racing/",
+   "Wyścigi samochodowe"
+  ],
+  [
+   "/game/reversi/",
+   "Reversi"
+  ],
+  [
+   "/game/road-crossing/",
+   "Przechodzenie przez ulicę"
+  ]
+ ],
+ "/game/minesweeper/": [
+  [
+   "/game/old-maid/",
+   "Czarny Piotruś"
+  ],
+  [
+   "/game/pinball/",
+   "Pinball"
+  ],
+  [
+   "/game/plane-shooter/",
+   "Strzelanka z samolotami"
+  ],
+  [
+   "/game/pool/",
+   "Bilard"
+  ],
+  [
+   "/game/racing/",
+   "Wyścigi samochodowe"
+  ],
+  [
+   "/game/reversi/",
+   "Reversi"
+  ],
+  [
+   "/game/road-crossing/",
+   "Przechodzenie przez ulicę"
+  ],
+  [
+   "/game/snake/",
+   "Wąż"
+  ]
+ ],
+ "/game/old-maid/": [
+  [
+   "/game/pinball/",
+   "Pinball"
+  ],
+  [
+   "/game/plane-shooter/",
+   "Strzelanka z samolotami"
+  ],
+  [
+   "/game/pool/",
+   "Bilard"
+  ],
+  [
+   "/game/racing/",
+   "Wyścigi samochodowe"
+  ],
+  [
+   "/game/reversi/",
+   "Reversi"
+  ],
+  [
+   "/game/road-crossing/",
+   "Przechodzenie przez ulicę"
+  ],
+  [
+   "/game/snake/",
+   "Wąż"
+  ],
+  [
+   "/game/snakes-and-ladders/",
+   "Węże i drabiny"
+  ]
+ ],
+ "/game/pinball/": [
+  [
+   "/game/plane-shooter/",
+   "Strzelanka z samolotami"
+  ],
+  [
+   "/game/pool/",
+   "Bilard"
+  ],
+  [
+   "/game/racing/",
+   "Wyścigi samochodowe"
+  ],
+  [
+   "/game/reversi/",
+   "Reversi"
+  ],
+  [
+   "/game/road-crossing/",
+   "Przechodzenie przez ulicę"
+  ],
+  [
+   "/game/snake/",
+   "Wąż"
+  ],
+  [
+   "/game/snakes-and-ladders/",
+   "Węże i drabiny"
+  ],
+  [
+   "/game/solitaire/",
+   "Pasjans"
+  ]
+ ],
+ "/game/plane-shooter/": [
+  [
+   "/game/pool/",
+   "Bilard"
+  ],
+  [
+   "/game/racing/",
+   "Wyścigi samochodowe"
+  ],
+  [
+   "/game/reversi/",
+   "Reversi"
+  ],
+  [
+   "/game/road-crossing/",
+   "Przechodzenie przez ulicę"
+  ],
+  [
+   "/game/snake/",
+   "Wąż"
+  ],
+  [
+   "/game/snakes-and-ladders/",
+   "Węże i drabiny"
+  ],
+  [
+   "/game/solitaire/",
+   "Pasjans"
+  ],
+  [
+   "/game/spider-solitaire/",
+   "Pasjans Pająk"
+  ]
+ ],
+ "/game/pool/": [
+  [
+   "/game/racing/",
+   "Wyścigi samochodowe"
+  ],
+  [
+   "/game/reversi/",
+   "Reversi"
+  ],
+  [
+   "/game/road-crossing/",
+   "Przechodzenie przez ulicę"
+  ],
+  [
+   "/game/snake/",
+   "Wąż"
+  ],
+  [
+   "/game/snakes-and-ladders/",
+   "Węże i drabiny"
+  ],
+  [
+   "/game/solitaire/",
+   "Pasjans"
+  ],
+  [
+   "/game/spider-solitaire/",
+   "Pasjans Pająk"
+  ],
+  [
+   "/game/sudoku/",
+   "Sudoku"
+  ]
+ ],
+ "/game/racing/": [
+  [
+   "/game/reversi/",
+   "Reversi"
+  ],
+  [
+   "/game/road-crossing/",
+   "Przechodzenie przez ulicę"
+  ],
+  [
+   "/game/snake/",
+   "Wąż"
+  ],
+  [
+   "/game/snakes-and-ladders/",
+   "Węże i drabiny"
+  ],
+  [
+   "/game/solitaire/",
+   "Pasjans"
+  ],
+  [
+   "/game/spider-solitaire/",
+   "Pasjans Pająk"
+  ],
+  [
+   "/game/sudoku/",
+   "Sudoku"
+  ],
+  [
+   "/game/table-tennis/",
+   "Ping pong"
+  ]
+ ],
+ "/game/reversi/": [
+  [
+   "/game/road-crossing/",
+   "Przechodzenie przez ulicę"
+  ],
+  [
+   "/game/snake/",
+   "Wąż"
+  ],
+  [
+   "/game/snakes-and-ladders/",
+   "Węże i drabiny"
+  ],
+  [
+   "/game/solitaire/",
+   "Pasjans"
+  ],
+  [
+   "/game/spider-solitaire/",
+   "Pasjans Pająk"
+  ],
+  [
+   "/game/sudoku/",
+   "Sudoku"
+  ],
+  [
+   "/game/table-tennis/",
+   "Ping pong"
+  ],
+  [
+   "/game/tag/",
+   "Berek"
+  ]
+ ],
+ "/game/road-crossing/": [
+  [
+   "/game/snake/",
+   "Wąż"
+  ],
+  [
+   "/game/snakes-and-ladders/",
+   "Węże i drabiny"
+  ],
+  [
+   "/game/solitaire/",
+   "Pasjans"
+  ],
+  [
+   "/game/spider-solitaire/",
+   "Pasjans Pająk"
+  ],
+  [
+   "/game/sudoku/",
+   "Sudoku"
+  ],
+  [
+   "/game/table-tennis/",
+   "Ping pong"
+  ],
+  [
+   "/game/tag/",
+   "Berek"
+  ],
+  [
+   "/game/tic-tac-toe/",
+   "Kółko i krzyżyk"
+  ]
+ ],
+ "/game/snake/": [
+  [
+   "/game/snakes-and-ladders/",
+   "Węże i drabiny"
+  ],
+  [
+   "/game/solitaire/",
+   "Pasjans"
+  ],
+  [
+   "/game/spider-solitaire/",
+   "Pasjans Pająk"
+  ],
+  [
+   "/game/sudoku/",
+   "Sudoku"
+  ],
+  [
+   "/game/table-tennis/",
+   "Ping pong"
+  ],
+  [
+   "/game/tag/",
+   "Berek"
+  ],
+  [
+   "/game/tic-tac-toe/",
+   "Kółko i krzyżyk"
+  ],
+  [
+   "/game/whack-a-mole/",
+   "Uderz kreta"
+  ]
+ ],
+ "/game/snakes-and-ladders/": [
+  [
+   "/game/solitaire/",
+   "Pasjans"
+  ],
+  [
+   "/game/spider-solitaire/",
+   "Pasjans Pająk"
+  ],
+  [
+   "/game/sudoku/",
+   "Sudoku"
+  ],
+  [
+   "/game/table-tennis/",
+   "Ping pong"
+  ],
+  [
+   "/game/tag/",
+   "Berek"
+  ],
+  [
+   "/game/tic-tac-toe/",
+   "Kółko i krzyżyk"
+  ],
+  [
+   "/game/whack-a-mole/",
+   "Uderz kreta"
+  ],
+  [
+   "/mini/christmas-tree/",
+   "Ubieranie choinki"
+  ]
+ ],
+ "/game/solitaire/": [
+  [
+   "/game/spider-solitaire/",
+   "Pasjans Pająk"
+  ],
+  [
+   "/game/sudoku/",
+   "Sudoku"
+  ],
+  [
+   "/game/table-tennis/",
+   "Ping pong"
+  ],
+  [
+   "/game/tag/",
+   "Berek"
+  ],
+  [
+   "/game/tic-tac-toe/",
+   "Kółko i krzyżyk"
+  ],
+  [
+   "/game/whack-a-mole/",
+   "Uderz kreta"
+  ],
+  [
+   "/mini/christmas-tree/",
+   "Ubieranie choinki"
+  ],
+  [
+   "/mini/",
+   "Mini · Małe światy"
+  ]
+ ],
+ "/game/spider-solitaire/": [
+  [
+   "/game/sudoku/",
+   "Sudoku"
+  ],
+  [
+   "/game/table-tennis/",
+   "Ping pong"
+  ],
+  [
+   "/game/tag/",
+   "Berek"
+  ],
+  [
+   "/game/tic-tac-toe/",
+   "Kółko i krzyżyk"
+  ],
+  [
+   "/game/whack-a-mole/",
+   "Uderz kreta"
+  ],
+  [
+   "/mini/christmas-tree/",
+   "Ubieranie choinki"
+  ],
+  [
+   "/mini/",
+   "Mini · Małe światy"
+  ],
+  [
+   "/aquarium/",
+   "Akwarium 3D"
+  ]
+ ],
+ "/game/sudoku/": [
+  [
+   "/game/table-tennis/",
+   "Ping pong"
+  ],
+  [
+   "/game/tag/",
+   "Berek"
+  ],
+  [
+   "/game/tic-tac-toe/",
+   "Kółko i krzyżyk"
+  ],
+  [
+   "/game/whack-a-mole/",
+   "Uderz kreta"
+  ],
+  [
+   "/mini/christmas-tree/",
+   "Ubieranie choinki"
+  ],
+  [
+   "/mini/",
+   "Mini · Małe światy"
+  ],
+  [
+   "/aquarium/",
+   "Akwarium 3D"
+  ],
+  [
+   "/game/blackboard-tanks/",
+   "Czołgi na tablicy"
+  ]
+ ],
+ "/game/table-tennis/": [
+  [
+   "/game/tag/",
+   "Berek"
+  ],
+  [
+   "/game/tic-tac-toe/",
+   "Kółko i krzyżyk"
+  ],
+  [
+   "/game/whack-a-mole/",
+   "Uderz kreta"
+  ],
+  [
+   "/mini/christmas-tree/",
+   "Ubieranie choinki"
+  ],
+  [
+   "/mini/",
+   "Mini · Małe światy"
+  ],
+  [
+   "/aquarium/",
+   "Akwarium 3D"
+  ],
+  [
+   "/game/blackboard-tanks/",
+   "Czołgi na tablicy"
+  ],
+  [
+   "/game/clam-digging/",
+   "Zbieranie małży"
+  ]
+ ],
+ "/game/tag/": [
+  [
+   "/game/tic-tac-toe/",
+   "Kółko i krzyżyk"
+  ],
+  [
+   "/game/whack-a-mole/",
+   "Uderz kreta"
+  ],
+  [
+   "/mini/christmas-tree/",
+   "Ubieranie choinki"
+  ],
+  [
+   "/mini/",
+   "Mini · Małe światy"
+  ],
+  [
+   "/aquarium/",
+   "Akwarium 3D"
+  ],
+  [
+   "/game/blackboard-tanks/",
+   "Czołgi na tablicy"
+  ],
+  [
+   "/game/clam-digging/",
+   "Zbieranie małży"
+  ],
+  [
+   "/game/crowded-train-puzzle/",
+   "Zatłoczony pociąg"
+  ]
+ ],
+ "/game/tic-tac-toe/": [
+  [
+   "/game/whack-a-mole/",
+   "Uderz kreta"
+  ],
+  [
+   "/mini/christmas-tree/",
+   "Ubieranie choinki"
+  ],
+  [
+   "/mini/",
+   "Mini · Małe światy"
+  ],
+  [
+   "/aquarium/",
+   "Akwarium 3D"
+  ],
+  [
+   "/game/blackboard-tanks/",
+   "Czołgi na tablicy"
+  ],
+  [
+   "/game/clam-digging/",
+   "Zbieranie małży"
+  ],
+  [
+   "/game/crowded-train-puzzle/",
+   "Zatłoczony pociąg"
+  ],
+  [
+   "/game/matchstick-puzzle/",
+   "Łamigłówki z zapałkami"
+  ]
+ ],
+ "/game/whack-a-mole/": [
+  [
+   "/mini/christmas-tree/",
+   "Ubieranie choinki"
+  ],
+  [
+   "/mini/",
+   "Mini · Małe światy"
+  ],
+  [
+   "/aquarium/",
+   "Akwarium 3D"
+  ],
+  [
+   "/game/blackboard-tanks/",
+   "Czołgi na tablicy"
+  ],
+  [
+   "/game/clam-digging/",
+   "Zbieranie małży"
+  ],
+  [
+   "/game/crowded-train-puzzle/",
+   "Zatłoczony pociąg"
+  ],
+  [
+   "/game/matchstick-puzzle/",
+   "Łamigłówki z zapałkami"
+  ],
+  [
+   "/game/mechanical-puzzle/",
+   "Łamigłówki mechaniczne"
+  ]
+ ],
+ "/mini/christmas-tree/": [
+  [
+   "/mini/",
+   "Mini · Małe światy"
+  ],
+  [
+   "/aquarium/",
+   "Akwarium 3D"
+  ],
+  [
+   "/game/blackboard-tanks/",
+   "Czołgi na tablicy"
+  ],
+  [
+   "/game/clam-digging/",
+   "Zbieranie małży"
+  ],
+  [
+   "/game/crowded-train-puzzle/",
+   "Zatłoczony pociąg"
+  ],
+  [
+   "/game/matchstick-puzzle/",
+   "Łamigłówki z zapałkami"
+  ],
+  [
+   "/game/mechanical-puzzle/",
+   "Łamigłówki mechaniczne"
+  ],
+  [
+   "/game/one-button-tanks/",
+   "Czołgi na jednym przycisku"
+  ]
+ ],
+ "/converter/english-numbers/": [
+  [
+   "/converter/whitespace/",
+   "Konwerter białych znaków i podziału wiersza"
+  ],
+  [
+   "/audio/convert/",
+   "Konwerter audio"
+  ],
+  [
+   "/audio/convert/flac-to-mp3/",
+   "Konwerter FLAC do MP3"
+  ],
+  [
+   "/audio/convert/m4a-to-mp3/",
+   "Konwerter M4A do MP3"
+  ],
+  [
+   "/audio/convert/mp3-to-wav/",
+   "Konwerter MP3 do WAV"
+  ],
+  [
+   "/audio/convert/mp4-to-mp3/",
+   "Konwerter MP4 do MP3"
+  ],
+  [
+   "/audio/convert/to-mp3/",
+   "Konwerter Audio do MP3"
+  ],
+  [
+   "/audio/convert/wav-to-mp3/",
+   "Konwerter WAV do MP3"
+  ]
+ ],
+ "/converter/whitespace/": [
+  [
+   "/audio/convert/",
+   "Konwerter audio"
+  ],
+  [
+   "/audio/convert/flac-to-mp3/",
+   "Konwerter FLAC do MP3"
+  ],
+  [
+   "/audio/convert/m4a-to-mp3/",
+   "Konwerter M4A do MP3"
+  ],
+  [
+   "/audio/convert/mp3-to-wav/",
+   "Konwerter MP3 do WAV"
+  ],
+  [
+   "/audio/convert/mp4-to-mp3/",
+   "Konwerter MP4 do MP3"
+  ],
+  [
+   "/audio/convert/to-mp3/",
+   "Konwerter Audio do MP3"
+  ],
+  [
+   "/audio/convert/wav-to-mp3/",
+   "Konwerter WAV do MP3"
+  ],
+  [
+   "/video/to-gif/",
+   "Wideo na GIF"
+  ]
+ ],
+ "/audio/convert/": [
+  [
+   "/audio/convert/flac-to-mp3/",
+   "Konwerter FLAC do MP3"
+  ],
+  [
+   "/audio/convert/m4a-to-mp3/",
+   "Konwerter M4A do MP3"
+  ],
+  [
+   "/audio/convert/mp3-to-wav/",
+   "Konwerter MP3 do WAV"
+  ],
+  [
+   "/audio/convert/mp4-to-mp3/",
+   "Konwerter MP4 do MP3"
+  ],
+  [
+   "/audio/convert/to-mp3/",
+   "Konwerter Audio do MP3"
+  ],
+  [
+   "/audio/convert/wav-to-mp3/",
+   "Konwerter WAV do MP3"
+  ],
+  [
+   "/video/to-gif/",
+   "Wideo na GIF"
+  ],
+  [
+   "/webp/",
+   "Konwerter WebP Online"
+  ]
+ ],
+ "/audio/convert/flac-to-mp3/": [
+  [
+   "/audio/convert/m4a-to-mp3/",
+   "Konwerter M4A do MP3"
+  ],
+  [
+   "/audio/convert/mp3-to-wav/",
+   "Konwerter MP3 do WAV"
+  ],
+  [
+   "/audio/convert/mp4-to-mp3/",
+   "Konwerter MP4 do MP3"
+  ],
+  [
+   "/audio/convert/to-mp3/",
+   "Konwerter Audio do MP3"
+  ],
+  [
+   "/audio/convert/wav-to-mp3/",
+   "Konwerter WAV do MP3"
+  ],
+  [
+   "/video/to-gif/",
+   "Wideo na GIF"
+  ],
+  [
+   "/webp/",
+   "Konwerter WebP Online"
+  ],
+  [
+   "/image/heic/",
+   "Zamiana HEIC na JPG"
+  ]
+ ],
+ "/audio/convert/m4a-to-mp3/": [
+  [
+   "/audio/convert/mp3-to-wav/",
+   "Konwerter MP3 do WAV"
+  ],
+  [
+   "/audio/convert/mp4-to-mp3/",
+   "Konwerter MP4 do MP3"
+  ],
+  [
+   "/audio/convert/to-mp3/",
+   "Konwerter Audio do MP3"
+  ],
+  [
+   "/audio/convert/wav-to-mp3/",
+   "Konwerter WAV do MP3"
+  ],
+  [
+   "/video/to-gif/",
+   "Wideo na GIF"
+  ],
+  [
+   "/webp/",
+   "Konwerter WebP Online"
+  ],
+  [
+   "/image/heic/",
+   "Zamiana HEIC na JPG"
+  ],
+  [
+   "/webp/from-jpg/",
+   "Konwerter JPG na WebP"
+  ]
+ ],
+ "/audio/convert/mp3-to-wav/": [
+  [
+   "/audio/convert/mp4-to-mp3/",
+   "Konwerter MP4 do MP3"
+  ],
+  [
+   "/audio/convert/to-mp3/",
+   "Konwerter Audio do MP3"
+  ],
+  [
+   "/audio/convert/wav-to-mp3/",
+   "Konwerter WAV do MP3"
+  ],
+  [
+   "/video/to-gif/",
+   "Wideo na GIF"
+  ],
+  [
+   "/webp/",
+   "Konwerter WebP Online"
+  ],
+  [
+   "/image/heic/",
+   "Zamiana HEIC na JPG"
+  ],
+  [
+   "/webp/from-jpg/",
+   "Konwerter JPG na WebP"
+  ],
+  [
+   "/webp/from-png/",
+   "Konwerter PNG na WebP"
+  ]
+ ],
+ "/audio/convert/mp4-to-mp3/": [
+  [
+   "/audio/convert/to-mp3/",
+   "Konwerter Audio do MP3"
+  ],
+  [
+   "/audio/convert/wav-to-mp3/",
+   "Konwerter WAV do MP3"
+  ],
+  [
+   "/video/to-gif/",
+   "Wideo na GIF"
+  ],
+  [
+   "/webp/",
+   "Konwerter WebP Online"
+  ],
+  [
+   "/image/heic/",
+   "Zamiana HEIC na JPG"
+  ],
+  [
+   "/webp/from-jpg/",
+   "Konwerter JPG na WebP"
+  ],
+  [
+   "/webp/from-png/",
+   "Konwerter PNG na WebP"
+  ],
+  [
+   "/webp/to-jpg/",
+   "Konwerter WebP na JPG"
+  ]
+ ],
+ "/audio/convert/to-mp3/": [
+  [
+   "/audio/convert/wav-to-mp3/",
+   "Konwerter WAV do MP3"
+  ],
+  [
+   "/video/to-gif/",
+   "Wideo na GIF"
+  ],
+  [
+   "/webp/",
+   "Konwerter WebP Online"
+  ],
+  [
+   "/image/heic/",
+   "Zamiana HEIC na JPG"
+  ],
+  [
+   "/webp/from-jpg/",
+   "Konwerter JPG na WebP"
+  ],
+  [
+   "/webp/from-png/",
+   "Konwerter PNG na WebP"
+  ],
+  [
+   "/webp/to-jpg/",
+   "Konwerter WebP na JPG"
+  ],
+  [
+   "/webp/to-png/",
+   "Konwerter WebP na PNG"
+  ]
+ ],
+ "/audio/convert/wav-to-mp3/": [
+  [
+   "/video/to-gif/",
+   "Wideo na GIF"
+  ],
+  [
+   "/webp/",
+   "Konwerter WebP Online"
+  ],
+  [
+   "/image/heic/",
+   "Zamiana HEIC na JPG"
+  ],
+  [
+   "/webp/from-jpg/",
+   "Konwerter JPG na WebP"
+  ],
+  [
+   "/webp/from-png/",
+   "Konwerter PNG na WebP"
+  ],
+  [
+   "/webp/to-jpg/",
+   "Konwerter WebP na JPG"
+  ],
+  [
+   "/webp/to-png/",
+   "Konwerter WebP na PNG"
+  ],
+  [
+   "/pdf/from-jpg/",
+   "Konwertuj JPG na PDF"
+  ]
+ ],
+ "/video/to-gif/": [
+  [
+   "/webp/",
+   "Konwerter WebP Online"
+  ],
+  [
+   "/image/heic/",
+   "Zamiana HEIC na JPG"
+  ],
+  [
+   "/webp/from-jpg/",
+   "Konwerter JPG na WebP"
+  ],
+  [
+   "/webp/from-png/",
+   "Konwerter PNG na WebP"
+  ],
+  [
+   "/webp/to-jpg/",
+   "Konwerter WebP na JPG"
+  ],
+  [
+   "/webp/to-png/",
+   "Konwerter WebP na PNG"
+  ],
+  [
+   "/pdf/from-jpg/",
+   "Konwertuj JPG na PDF"
+  ],
+  [
+   "/pdf/to-jpg/",
+   "Konwertuj PDF do JPG"
+  ]
+ ],
+ "/webp/": [
+  [
+   "/image/heic/",
+   "Zamiana HEIC na JPG"
+  ],
+  [
+   "/webp/from-jpg/",
+   "Konwerter JPG na WebP"
+  ],
+  [
+   "/webp/from-png/",
+   "Konwerter PNG na WebP"
+  ],
+  [
+   "/webp/to-jpg/",
+   "Konwerter WebP na JPG"
+  ],
+  [
+   "/webp/to-png/",
+   "Konwerter WebP na PNG"
+  ],
+  [
+   "/pdf/from-jpg/",
+   "Konwertuj JPG na PDF"
+  ],
+  [
+   "/pdf/to-jpg/",
+   "Konwertuj PDF do JPG"
+  ],
+  [
+   "/converter/english-numbers/",
+   "Liczby po angielsku"
+  ]
+ ],
+ "/image/heic/": [
+  [
+   "/webp/from-jpg/",
+   "Konwerter JPG na WebP"
+  ],
+  [
+   "/webp/from-png/",
+   "Konwerter PNG na WebP"
+  ],
+  [
+   "/webp/to-jpg/",
+   "Konwerter WebP na JPG"
+  ],
+  [
+   "/webp/to-png/",
+   "Konwerter WebP na PNG"
+  ],
+  [
+   "/pdf/from-jpg/",
+   "Konwertuj JPG na PDF"
+  ],
+  [
+   "/pdf/to-jpg/",
+   "Konwertuj PDF do JPG"
+  ],
+  [
+   "/converter/english-numbers/",
+   "Liczby po angielsku"
+  ],
+  [
+   "/converter/whitespace/",
+   "Konwerter białych znaków i podziału wiersza"
+  ]
+ ],
+ "/webp/from-jpg/": [
+  [
+   "/webp/from-png/",
+   "Konwerter PNG na WebP"
+  ],
+  [
+   "/webp/to-jpg/",
+   "Konwerter WebP na JPG"
+  ],
+  [
+   "/webp/to-png/",
+   "Konwerter WebP na PNG"
+  ],
+  [
+   "/pdf/from-jpg/",
+   "Konwertuj JPG na PDF"
+  ],
+  [
+   "/pdf/to-jpg/",
+   "Konwertuj PDF do JPG"
+  ],
+  [
+   "/converter/english-numbers/",
+   "Liczby po angielsku"
+  ],
+  [
+   "/converter/whitespace/",
+   "Konwerter białych znaków i podziału wiersza"
+  ],
+  [
+   "/audio/convert/",
+   "Konwerter audio"
+  ]
+ ],
+ "/webp/from-png/": [
+  [
+   "/webp/to-jpg/",
+   "Konwerter WebP na JPG"
+  ],
+  [
+   "/webp/to-png/",
+   "Konwerter WebP na PNG"
+  ],
+  [
+   "/pdf/from-jpg/",
+   "Konwertuj JPG na PDF"
+  ],
+  [
+   "/pdf/to-jpg/",
+   "Konwertuj PDF do JPG"
+  ],
+  [
+   "/converter/english-numbers/",
+   "Liczby po angielsku"
+  ],
+  [
+   "/converter/whitespace/",
+   "Konwerter białych znaków i podziału wiersza"
+  ],
+  [
+   "/audio/convert/",
+   "Konwerter audio"
+  ],
+  [
+   "/audio/convert/flac-to-mp3/",
+   "Konwerter FLAC do MP3"
+  ]
+ ],
+ "/webp/to-jpg/": [
+  [
+   "/webp/to-png/",
+   "Konwerter WebP na PNG"
+  ],
+  [
+   "/pdf/from-jpg/",
+   "Konwertuj JPG na PDF"
+  ],
+  [
+   "/pdf/to-jpg/",
+   "Konwertuj PDF do JPG"
+  ],
+  [
+   "/converter/english-numbers/",
+   "Liczby po angielsku"
+  ],
+  [
+   "/converter/whitespace/",
+   "Konwerter białych znaków i podziału wiersza"
+  ],
+  [
+   "/audio/convert/",
+   "Konwerter audio"
+  ],
+  [
+   "/audio/convert/flac-to-mp3/",
+   "Konwerter FLAC do MP3"
+  ],
+  [
+   "/audio/convert/m4a-to-mp3/",
+   "Konwerter M4A do MP3"
+  ]
+ ],
+ "/webp/to-png/": [
+  [
+   "/pdf/from-jpg/",
+   "Konwertuj JPG na PDF"
+  ],
+  [
+   "/pdf/to-jpg/",
+   "Konwertuj PDF do JPG"
+  ],
+  [
+   "/converter/english-numbers/",
+   "Liczby po angielsku"
+  ],
+  [
+   "/converter/whitespace/",
+   "Konwerter białych znaków i podziału wiersza"
+  ],
+  [
+   "/audio/convert/",
+   "Konwerter audio"
+  ],
+  [
+   "/audio/convert/flac-to-mp3/",
+   "Konwerter FLAC do MP3"
+  ],
+  [
+   "/audio/convert/m4a-to-mp3/",
+   "Konwerter M4A do MP3"
+  ],
+  [
+   "/audio/convert/mp3-to-wav/",
+   "Konwerter MP3 do WAV"
+  ]
+ ],
+ "/pdf/from-jpg/": [
+  [
+   "/pdf/to-jpg/",
+   "Konwertuj PDF do JPG"
+  ],
+  [
+   "/converter/english-numbers/",
+   "Liczby po angielsku"
+  ],
+  [
+   "/converter/whitespace/",
+   "Konwerter białych znaków i podziału wiersza"
+  ],
+  [
+   "/audio/convert/",
+   "Konwerter audio"
+  ],
+  [
+   "/audio/convert/flac-to-mp3/",
+   "Konwerter FLAC do MP3"
+  ],
+  [
+   "/audio/convert/m4a-to-mp3/",
+   "Konwerter M4A do MP3"
+  ],
+  [
+   "/audio/convert/mp3-to-wav/",
+   "Konwerter MP3 do WAV"
+  ],
+  [
+   "/audio/convert/mp4-to-mp3/",
+   "Konwerter MP4 do MP3"
+  ]
+ ],
+ "/pdf/to-jpg/": [
+  [
+   "/converter/english-numbers/",
+   "Liczby po angielsku"
+  ],
+  [
+   "/converter/whitespace/",
+   "Konwerter białych znaków i podziału wiersza"
+  ],
+  [
+   "/audio/convert/",
+   "Konwerter audio"
+  ],
+  [
+   "/audio/convert/flac-to-mp3/",
+   "Konwerter FLAC do MP3"
+  ],
+  [
+   "/audio/convert/m4a-to-mp3/",
+   "Konwerter M4A do MP3"
+  ],
+  [
+   "/audio/convert/mp3-to-wav/",
+   "Konwerter MP3 do WAV"
+  ],
+  [
+   "/audio/convert/mp4-to-mp3/",
+   "Konwerter MP4 do MP3"
+  ],
+  [
+   "/audio/convert/to-mp3/",
+   "Konwerter Audio do MP3"
+  ]
+ ],
+ "/emoticon/": [
+  [
+   "/emoji/list/aesthetic/",
+   "Estetyczne emoji"
+  ],
+  [
+   "/emoji/list/arrow/",
+   "Strzałka emoji"
+  ],
+  [
+   "/emoji/list/check-mark/",
+   "Emoji ptaszek"
+  ],
+  [
+   "/emoji/list/christmas/",
+   "Boże narodzenie emotikony"
+  ],
+  [
+   "/emoji/list/cute/",
+   "Słodkie emoji"
+  ],
+  [
+   "/emoji/list/flags/",
+   "Flagi"
+  ],
+  [
+   "/emoji/list/heart/",
+   "Emoji serca"
+  ],
+  [
+   "/emoji/list/new-year/",
+   "Noworoczne emoji"
+  ]
+ ],
+ "/emoji/list/aesthetic/": [
+  [
+   "/emoji/list/arrow/",
+   "Strzałka emoji"
+  ],
+  [
+   "/emoji/list/check-mark/",
+   "Emoji ptaszek"
+  ],
+  [
+   "/emoji/list/christmas/",
+   "Boże narodzenie emotikony"
+  ],
+  [
+   "/emoji/list/cute/",
+   "Słodkie emoji"
+  ],
+  [
+   "/emoji/list/flags/",
+   "Flagi"
+  ],
+  [
+   "/emoji/list/heart/",
+   "Emoji serca"
+  ],
+  [
+   "/emoji/list/new-year/",
+   "Noworoczne emoji"
+  ],
+  [
+   "/emoji/list/star/",
+   "Emoji symbol gwiazdy"
+  ]
+ ],
+ "/emoji/list/arrow/": [
+  [
+   "/emoji/list/check-mark/",
+   "Emoji ptaszek"
+  ],
+  [
+   "/emoji/list/christmas/",
+   "Boże narodzenie emotikony"
+  ],
+  [
+   "/emoji/list/cute/",
+   "Słodkie emoji"
+  ],
+  [
+   "/emoji/list/flags/",
+   "Flagi"
+  ],
+  [
+   "/emoji/list/heart/",
+   "Emoji serca"
+  ],
+  [
+   "/emoji/list/new-year/",
+   "Noworoczne emoji"
+  ],
+  [
+   "/emoji/list/star/",
+   "Emoji symbol gwiazdy"
+  ],
+  [
+   "/emoji/cheat-sheet/",
+   "Ściągawka emoji"
+  ]
+ ],
+ "/emoji/list/check-mark/": [
+  [
+   "/emoji/list/christmas/",
+   "Boże narodzenie emotikony"
+  ],
+  [
+   "/emoji/list/cute/",
+   "Słodkie emoji"
+  ],
+  [
+   "/emoji/list/flags/",
+   "Flagi"
+  ],
+  [
+   "/emoji/list/heart/",
+   "Emoji serca"
+  ],
+  [
+   "/emoji/list/new-year/",
+   "Noworoczne emoji"
+  ],
+  [
+   "/emoji/list/star/",
+   "Emoji symbol gwiazdy"
+  ],
+  [
+   "/emoji/cheat-sheet/",
+   "Ściągawka emoji"
+  ],
+  [
+   "/emoji/download/",
+   "Pobierz obrazy emoji"
+  ]
+ ],
+ "/emoji/list/christmas/": [
+  [
+   "/emoji/list/cute/",
+   "Słodkie emoji"
+  ],
+  [
+   "/emoji/list/flags/",
+   "Flagi"
+  ],
+  [
+   "/emoji/list/heart/",
+   "Emoji serca"
+  ],
+  [
+   "/emoji/list/new-year/",
+   "Noworoczne emoji"
+  ],
+  [
+   "/emoji/list/star/",
+   "Emoji symbol gwiazdy"
+  ],
+  [
+   "/emoji/cheat-sheet/",
+   "Ściągawka emoji"
+  ],
+  [
+   "/emoji/download/",
+   "Pobierz obrazy emoji"
+  ],
+  [
+   "/emoji/google/",
+   "Google Emoji"
+  ]
+ ],
+ "/emoji/list/cute/": [
+  [
+   "/emoji/list/flags/",
+   "Flagi"
+  ],
+  [
+   "/emoji/list/heart/",
+   "Emoji serca"
+  ],
+  [
+   "/emoji/list/new-year/",
+   "Noworoczne emoji"
+  ],
+  [
+   "/emoji/list/star/",
+   "Emoji symbol gwiazdy"
+  ],
+  [
+   "/emoji/cheat-sheet/",
+   "Ściągawka emoji"
+  ],
+  [
+   "/emoji/download/",
+   "Pobierz obrazy emoji"
+  ],
+  [
+   "/emoji/google/",
+   "Google Emoji"
+  ],
+  [
+   "/emoticon/lenny-face/",
+   "Lenny Face"
+  ]
+ ],
+ "/emoji/list/flags/": [
+  [
+   "/emoji/list/heart/",
+   "Emoji serca"
+  ],
+  [
+   "/emoji/list/new-year/",
+   "Noworoczne emoji"
+  ],
+  [
+   "/emoji/list/star/",
+   "Emoji symbol gwiazdy"
+  ],
+  [
+   "/emoji/cheat-sheet/",
+   "Ściągawka emoji"
+  ],
+  [
+   "/emoji/download/",
+   "Pobierz obrazy emoji"
+  ],
+  [
+   "/emoji/google/",
+   "Google Emoji"
+  ],
+  [
+   "/emoticon/lenny-face/",
+   "Lenny Face"
+  ],
+  [
+   "/emoticon/shrug/",
+   "Emotikony wzruszenia ramionami"
+  ]
+ ],
+ "/emoji/list/heart/": [
+  [
+   "/emoji/list/new-year/",
+   "Noworoczne emoji"
+  ],
+  [
+   "/emoji/list/star/",
+   "Emoji symbol gwiazdy"
+  ],
+  [
+   "/emoji/cheat-sheet/",
+   "Ściągawka emoji"
+  ],
+  [
+   "/emoji/download/",
+   "Pobierz obrazy emoji"
+  ],
+  [
+   "/emoji/google/",
+   "Google Emoji"
+  ],
+  [
+   "/emoticon/lenny-face/",
+   "Lenny Face"
+  ],
+  [
+   "/emoticon/shrug/",
+   "Emotikony wzruszenia ramionami"
+  ],
+  [
+   "/emoji/list/activities/",
+   "Zajęcia"
+  ]
+ ],
+ "/emoji/list/new-year/": [
+  [
+   "/emoji/list/star/",
+   "Emoji symbol gwiazdy"
+  ],
+  [
+   "/emoji/cheat-sheet/",
+   "Ściągawka emoji"
+  ],
+  [
+   "/emoji/download/",
+   "Pobierz obrazy emoji"
+  ],
+  [
+   "/emoji/google/",
+   "Google Emoji"
+  ],
+  [
+   "/emoticon/lenny-face/",
+   "Lenny Face"
+  ],
+  [
+   "/emoticon/shrug/",
+   "Emotikony wzruszenia ramionami"
+  ],
+  [
+   "/emoji/list/activities/",
+   "Zajęcia"
+  ],
+  [
+   "/emoji/list/angry/",
+   "Zły emoji"
+  ]
+ ],
+ "/emoji/list/star/": [
+  [
+   "/emoji/cheat-sheet/",
+   "Ściągawka emoji"
+  ],
+  [
+   "/emoji/download/",
+   "Pobierz obrazy emoji"
+  ],
+  [
+   "/emoji/google/",
+   "Google Emoji"
+  ],
+  [
+   "/emoticon/lenny-face/",
+   "Lenny Face"
+  ],
+  [
+   "/emoticon/shrug/",
+   "Emotikony wzruszenia ramionami"
+  ],
+  [
+   "/emoji/list/activities/",
+   "Zajęcia"
+  ],
+  [
+   "/emoji/list/angry/",
+   "Zły emoji"
+  ],
+  [
+   "/emoji/list/animals-nature/",
+   "Zwierzęta i natura"
+  ]
+ ],
+ "/emoji/cheat-sheet/": [
+  [
+   "/emoji/download/",
+   "Pobierz obrazy emoji"
+  ],
+  [
+   "/emoji/google/",
+   "Google Emoji"
+  ],
+  [
+   "/emoticon/lenny-face/",
+   "Lenny Face"
+  ],
+  [
+   "/emoticon/shrug/",
+   "Emotikony wzruszenia ramionami"
+  ],
+  [
+   "/emoji/list/activities/",
+   "Zajęcia"
+  ],
+  [
+   "/emoji/list/angry/",
+   "Zły emoji"
+  ],
+  [
+   "/emoji/list/animals-nature/",
+   "Zwierzęta i natura"
+  ],
+  [
+   "/emoji/list/animals/",
+   "Zwierzęta emoji"
+  ]
+ ],
+ "/emoji/download/": [
+  [
+   "/emoji/google/",
+   "Google Emoji"
+  ],
+  [
+   "/emoticon/lenny-face/",
+   "Lenny Face"
+  ],
+  [
+   "/emoticon/shrug/",
+   "Emotikony wzruszenia ramionami"
+  ],
+  [
+   "/emoji/list/activities/",
+   "Zajęcia"
+  ],
+  [
+   "/emoji/list/angry/",
+   "Zły emoji"
+  ],
+  [
+   "/emoji/list/animals-nature/",
+   "Zwierzęta i natura"
+  ],
+  [
+   "/emoji/list/animals/",
+   "Zwierzęta emoji"
+  ],
+  [
+   "/emoji/list/apple/",
+   "Jabłko emoji"
+  ]
+ ],
+ "/emoji/google/": [
+  [
+   "/emoticon/lenny-face/",
+   "Lenny Face"
+  ],
+  [
+   "/emoticon/shrug/",
+   "Emotikony wzruszenia ramionami"
+  ],
+  [
+   "/emoji/list/activities/",
+   "Zajęcia"
+  ],
+  [
+   "/emoji/list/angry/",
+   "Zły emoji"
+  ],
+  [
+   "/emoji/list/animals-nature/",
+   "Zwierzęta i natura"
+  ],
+  [
+   "/emoji/list/animals/",
+   "Zwierzęta emoji"
+  ],
+  [
+   "/emoji/list/apple/",
+   "Jabłko emoji"
+  ],
+  [
+   "/emoji/list/baby/",
+   "Emoji dziecka"
+  ]
+ ],
+ "/emoticon/lenny-face/": [
+  [
+   "/emoticon/shrug/",
+   "Emotikony wzruszenia ramionami"
+  ],
+  [
+   "/emoji/list/activities/",
+   "Zajęcia"
+  ],
+  [
+   "/emoji/list/angry/",
+   "Zły emoji"
+  ],
+  [
+   "/emoji/list/animals-nature/",
+   "Zwierzęta i natura"
+  ],
+  [
+   "/emoji/list/animals/",
+   "Zwierzęta emoji"
+  ],
+  [
+   "/emoji/list/apple/",
+   "Jabłko emoji"
+  ],
+  [
+   "/emoji/list/baby/",
+   "Emoji dziecka"
+  ],
+  [
+   "/emoji/list/birthday/",
+   "Urodziny emoji"
+  ]
+ ],
+ "/emoticon/shrug/": [
+  [
+   "/emoji/list/activities/",
+   "Zajęcia"
+  ],
+  [
+   "/emoji/list/angry/",
+   "Zły emoji"
+  ],
+  [
+   "/emoji/list/animals-nature/",
+   "Zwierzęta i natura"
+  ],
+  [
+   "/emoji/list/animals/",
+   "Zwierzęta emoji"
+  ],
+  [
+   "/emoji/list/apple/",
+   "Jabłko emoji"
+  ],
+  [
+   "/emoji/list/baby/",
+   "Emoji dziecka"
+  ],
+  [
+   "/emoji/list/birthday/",
+   "Urodziny emoji"
+  ],
+  [
+   "/emoji/list/black/",
+   "Czarny emotikon"
+  ]
+ ],
+ "/emoji/list/activities/": [
+  [
+   "/emoji/list/angry/",
+   "Zły emoji"
+  ],
+  [
+   "/emoji/list/animals-nature/",
+   "Zwierzęta i natura"
+  ],
+  [
+   "/emoji/list/animals/",
+   "Zwierzęta emoji"
+  ],
+  [
+   "/emoji/list/apple/",
+   "Jabłko emoji"
+  ],
+  [
+   "/emoji/list/baby/",
+   "Emoji dziecka"
+  ],
+  [
+   "/emoji/list/birthday/",
+   "Urodziny emoji"
+  ],
+  [
+   "/emoji/list/black/",
+   "Czarny emotikon"
+  ],
+  [
+   "/emoji/list/blue/",
+   "Niebieski emotikon"
+  ]
+ ],
+ "/emoji/list/angry/": [
+  [
+   "/emoji/list/animals-nature/",
+   "Zwierzęta i natura"
+  ],
+  [
+   "/emoji/list/animals/",
+   "Zwierzęta emoji"
+  ],
+  [
+   "/emoji/list/apple/",
+   "Jabłko emoji"
+  ],
+  [
+   "/emoji/list/baby/",
+   "Emoji dziecka"
+  ],
+  [
+   "/emoji/list/birthday/",
+   "Urodziny emoji"
+  ],
+  [
+   "/emoji/list/black/",
+   "Czarny emotikon"
+  ],
+  [
+   "/emoji/list/blue/",
+   "Niebieski emotikon"
+  ],
+  [
+   "/emoji/list/bullet-point/",
+   "Punktor"
+  ]
+ ],
+ "/emoji/list/animals-nature/": [
+  [
+   "/emoji/list/animals/",
+   "Zwierzęta emoji"
+  ],
+  [
+   "/emoji/list/apple/",
+   "Jabłko emoji"
+  ],
+  [
+   "/emoji/list/baby/",
+   "Emoji dziecka"
+  ],
+  [
+   "/emoji/list/birthday/",
+   "Urodziny emoji"
+  ],
+  [
+   "/emoji/list/black/",
+   "Czarny emotikon"
+  ],
+  [
+   "/emoji/list/blue/",
+   "Niebieski emotikon"
+  ],
+  [
+   "/emoji/list/bullet-point/",
+   "Punktor"
+  ],
+  [
+   "/emoji/list/car/",
+   "Emoji samochodowe"
+  ]
+ ],
+ "/emoji/list/animals/": [
+  [
+   "/emoji/list/apple/",
+   "Jabłko emoji"
+  ],
+  [
+   "/emoji/list/baby/",
+   "Emoji dziecka"
+  ],
+  [
+   "/emoji/list/birthday/",
+   "Urodziny emoji"
+  ],
+  [
+   "/emoji/list/black/",
+   "Czarny emotikon"
+  ],
+  [
+   "/emoji/list/blue/",
+   "Niebieski emotikon"
+  ],
+  [
+   "/emoji/list/bullet-point/",
+   "Punktor"
+  ],
+  [
+   "/emoji/list/car/",
+   "Emoji samochodowe"
+  ],
+  [
+   "/emoji/list/cat/",
+   "Kot emoji"
+  ]
+ ],
+ "/emoji/list/apple/": [
+  [
+   "/emoji/list/baby/",
+   "Emoji dziecka"
+  ],
+  [
+   "/emoji/list/birthday/",
+   "Urodziny emoji"
+  ],
+  [
+   "/emoji/list/black/",
+   "Czarny emotikon"
+  ],
+  [
+   "/emoji/list/blue/",
+   "Niebieski emotikon"
+  ],
+  [
+   "/emoji/list/bullet-point/",
+   "Punktor"
+  ],
+  [
+   "/emoji/list/car/",
+   "Emoji samochodowe"
+  ],
+  [
+   "/emoji/list/cat/",
+   "Kot emoji"
+  ],
+  [
+   "/emoji/list/circle/",
+   "Koło emoji"
+  ]
+ ],
+ "/emoji/list/baby/": [
+  [
+   "/emoji/list/birthday/",
+   "Urodziny emoji"
+  ],
+  [
+   "/emoji/list/black/",
+   "Czarny emotikon"
+  ],
+  [
+   "/emoji/list/blue/",
+   "Niebieski emotikon"
+  ],
+  [
+   "/emoji/list/bullet-point/",
+   "Punktor"
+  ],
+  [
+   "/emoji/list/car/",
+   "Emoji samochodowe"
+  ],
+  [
+   "/emoji/list/cat/",
+   "Kot emoji"
+  ],
+  [
+   "/emoji/list/circle/",
+   "Koło emoji"
+  ],
+  [
+   "/emoji/list/confused/",
+   "Zdezorientowane emoji"
+  ]
+ ],
+ "/emoji/list/birthday/": [
+  [
+   "/emoji/list/black/",
+   "Czarny emotikon"
+  ],
+  [
+   "/emoji/list/blue/",
+   "Niebieski emotikon"
+  ],
+  [
+   "/emoji/list/bullet-point/",
+   "Punktor"
+  ],
+  [
+   "/emoji/list/car/",
+   "Emoji samochodowe"
+  ],
+  [
+   "/emoji/list/cat/",
+   "Kot emoji"
+  ],
+  [
+   "/emoji/list/circle/",
+   "Koło emoji"
+  ],
+  [
+   "/emoji/list/confused/",
+   "Zdezorientowane emoji"
+  ],
+  [
+   "/emoji/list/constellation/",
+   "Emoji znaki zodiaku"
+  ]
+ ],
+ "/emoji/list/black/": [
+  [
+   "/emoji/list/blue/",
+   "Niebieski emotikon"
+  ],
+  [
+   "/emoji/list/bullet-point/",
+   "Punktor"
+  ],
+  [
+   "/emoji/list/car/",
+   "Emoji samochodowe"
+  ],
+  [
+   "/emoji/list/cat/",
+   "Kot emoji"
+  ],
+  [
+   "/emoji/list/circle/",
+   "Koło emoji"
+  ],
+  [
+   "/emoji/list/confused/",
+   "Zdezorientowane emoji"
+  ],
+  [
+   "/emoji/list/constellation/",
+   "Emoji znaki zodiaku"
+  ],
+  [
+   "/emoji/list/cool/",
+   "Fajne emotikony"
+  ]
+ ],
+ "/emoji/list/blue/": [
+  [
+   "/emoji/list/bullet-point/",
+   "Punktor"
+  ],
+  [
+   "/emoji/list/car/",
+   "Emoji samochodowe"
+  ],
+  [
+   "/emoji/list/cat/",
+   "Kot emoji"
+  ],
+  [
+   "/emoji/list/circle/",
+   "Koło emoji"
+  ],
+  [
+   "/emoji/list/confused/",
+   "Zdezorientowane emoji"
+  ],
+  [
+   "/emoji/list/constellation/",
+   "Emoji znaki zodiaku"
+  ],
+  [
+   "/emoji/list/cool/",
+   "Fajne emotikony"
+  ],
+  [
+   "/emoji/list/crying/",
+   "Płaczący emoji"
+  ]
+ ],
+ "/emoji/list/bullet-point/": [
+  [
+   "/emoji/list/car/",
+   "Emoji samochodowe"
+  ],
+  [
+   "/emoji/list/cat/",
+   "Kot emoji"
+  ],
+  [
+   "/emoji/list/circle/",
+   "Koło emoji"
+  ],
+  [
+   "/emoji/list/confused/",
+   "Zdezorientowane emoji"
+  ],
+  [
+   "/emoji/list/constellation/",
+   "Emoji znaki zodiaku"
+  ],
+  [
+   "/emoji/list/cool/",
+   "Fajne emotikony"
+  ],
+  [
+   "/emoji/list/crying/",
+   "Płaczący emoji"
+  ],
+  [
+   "/emoji/list/dance/",
+   "Emoji tańca"
+  ]
+ ],
+ "/emoji/list/car/": [
+  [
+   "/emoji/list/cat/",
+   "Kot emoji"
+  ],
+  [
+   "/emoji/list/circle/",
+   "Koło emoji"
+  ],
+  [
+   "/emoji/list/confused/",
+   "Zdezorientowane emoji"
+  ],
+  [
+   "/emoji/list/constellation/",
+   "Emoji znaki zodiaku"
+  ],
+  [
+   "/emoji/list/cool/",
+   "Fajne emotikony"
+  ],
+  [
+   "/emoji/list/crying/",
+   "Płaczący emoji"
+  ],
+  [
+   "/emoji/list/dance/",
+   "Emoji tańca"
+  ],
+  [
+   "/emoji/list/dog/",
+   "Pies emoji"
+  ]
+ ],
+ "/emoji/list/cat/": [
+  [
+   "/emoji/list/circle/",
+   "Koło emoji"
+  ],
+  [
+   "/emoji/list/confused/",
+   "Zdezorientowane emoji"
+  ],
+  [
+   "/emoji/list/constellation/",
+   "Emoji znaki zodiaku"
+  ],
+  [
+   "/emoji/list/cool/",
+   "Fajne emotikony"
+  ],
+  [
+   "/emoji/list/crying/",
+   "Płaczący emoji"
+  ],
+  [
+   "/emoji/list/dance/",
+   "Emoji tańca"
+  ],
+  [
+   "/emoji/list/dog/",
+   "Pies emoji"
+  ],
+  [
+   "/emoji/list/eye/",
+   "Emoji oka"
+  ]
+ ],
+ "/emoji/list/circle/": [
+  [
+   "/emoji/list/confused/",
+   "Zdezorientowane emoji"
+  ],
+  [
+   "/emoji/list/constellation/",
+   "Emoji znaki zodiaku"
+  ],
+  [
+   "/emoji/list/cool/",
+   "Fajne emotikony"
+  ],
+  [
+   "/emoji/list/crying/",
+   "Płaczący emoji"
+  ],
+  [
+   "/emoji/list/dance/",
+   "Emoji tańca"
+  ],
+  [
+   "/emoji/list/dog/",
+   "Pies emoji"
+  ],
+  [
+   "/emoji/list/eye/",
+   "Emoji oka"
+  ],
+  [
+   "/emoji/list/flower/",
+   "Kwiat emoji"
+  ]
+ ],
+ "/emoji/list/confused/": [
+  [
+   "/emoji/list/constellation/",
+   "Emoji znaki zodiaku"
+  ],
+  [
+   "/emoji/list/cool/",
+   "Fajne emotikony"
+  ],
+  [
+   "/emoji/list/crying/",
+   "Płaczący emoji"
+  ],
+  [
+   "/emoji/list/dance/",
+   "Emoji tańca"
+  ],
+  [
+   "/emoji/list/dog/",
+   "Pies emoji"
+  ],
+  [
+   "/emoji/list/eye/",
+   "Emoji oka"
+  ],
+  [
+   "/emoji/list/flower/",
+   "Kwiat emoji"
+  ],
+  [
+   "/emoji/list/food-drink/",
+   "Jedzenie i napoje"
+  ]
+ ],
+ "/emoji/list/constellation/": [
+  [
+   "/emoji/list/cool/",
+   "Fajne emotikony"
+  ],
+  [
+   "/emoji/list/crying/",
+   "Płaczący emoji"
+  ],
+  [
+   "/emoji/list/dance/",
+   "Emoji tańca"
+  ],
+  [
+   "/emoji/list/dog/",
+   "Pies emoji"
+  ],
+  [
+   "/emoji/list/eye/",
+   "Emoji oka"
+  ],
+  [
+   "/emoji/list/flower/",
+   "Kwiat emoji"
+  ],
+  [
+   "/emoji/list/food-drink/",
+   "Jedzenie i napoje"
+  ],
+  [
+   "/emoji/list/game/",
+   "Emotikony z gry"
+  ]
+ ],
+ "/emoji/list/cool/": [
+  [
+   "/emoji/list/crying/",
+   "Płaczący emoji"
+  ],
+  [
+   "/emoji/list/dance/",
+   "Emoji tańca"
+  ],
+  [
+   "/emoji/list/dog/",
+   "Pies emoji"
+  ],
+  [
+   "/emoji/list/eye/",
+   "Emoji oka"
+  ],
+  [
+   "/emoji/list/flower/",
+   "Kwiat emoji"
+  ],
+  [
+   "/emoji/list/food-drink/",
+   "Jedzenie i napoje"
+  ],
+  [
+   "/emoji/list/game/",
+   "Emotikony z gry"
+  ],
+  [
+   "/emoji/list/girl/",
+   "Dziewczyna emoji"
+  ]
+ ],
+ "/emoji/list/crying/": [
+  [
+   "/emoji/list/dance/",
+   "Emoji tańca"
+  ],
+  [
+   "/emoji/list/dog/",
+   "Pies emoji"
+  ],
+  [
+   "/emoji/list/eye/",
+   "Emoji oka"
+  ],
+  [
+   "/emoji/list/flower/",
+   "Kwiat emoji"
+  ],
+  [
+   "/emoji/list/food-drink/",
+   "Jedzenie i napoje"
+  ],
+  [
+   "/emoji/list/game/",
+   "Emotikony z gry"
+  ],
+  [
+   "/emoji/list/girl/",
+   "Dziewczyna emoji"
+  ],
+  [
+   "/emoji/list/good/",
+   "Dobry emotikon"
+  ]
+ ],
+ "/emoji/list/dance/": [
+  [
+   "/emoji/list/dog/",
+   "Pies emoji"
+  ],
+  [
+   "/emoji/list/eye/",
+   "Emoji oka"
+  ],
+  [
+   "/emoji/list/flower/",
+   "Kwiat emoji"
+  ],
+  [
+   "/emoji/list/food-drink/",
+   "Jedzenie i napoje"
+  ],
+  [
+   "/emoji/list/game/",
+   "Emotikony z gry"
+  ],
+  [
+   "/emoji/list/girl/",
+   "Dziewczyna emoji"
+  ],
+  [
+   "/emoji/list/good/",
+   "Dobry emotikon"
+  ],
+  [
+   "/emoji/list/green/",
+   "Zielony emotikon"
+  ]
+ ],
+ "/emoji/list/dog/": [
+  [
+   "/emoji/list/eye/",
+   "Emoji oka"
+  ],
+  [
+   "/emoji/list/flower/",
+   "Kwiat emoji"
+  ],
+  [
+   "/emoji/list/food-drink/",
+   "Jedzenie i napoje"
+  ],
+  [
+   "/emoji/list/game/",
+   "Emotikony z gry"
+  ],
+  [
+   "/emoji/list/girl/",
+   "Dziewczyna emoji"
+  ],
+  [
+   "/emoji/list/good/",
+   "Dobry emotikon"
+  ],
+  [
+   "/emoji/list/green/",
+   "Zielony emotikon"
+  ],
+  [
+   "/emoji/list/halloween/",
+   "Emoji na Halloween"
+  ]
+ ],
+ "/emoji/list/eye/": [
+  [
+   "/emoji/list/flower/",
+   "Kwiat emoji"
+  ],
+  [
+   "/emoji/list/food-drink/",
+   "Jedzenie i napoje"
+  ],
+  [
+   "/emoji/list/game/",
+   "Emotikony z gry"
+  ],
+  [
+   "/emoji/list/girl/",
+   "Dziewczyna emoji"
+  ],
+  [
+   "/emoji/list/good/",
+   "Dobry emotikon"
+  ],
+  [
+   "/emoji/list/green/",
+   "Zielony emotikon"
+  ],
+  [
+   "/emoji/list/halloween/",
+   "Emoji na Halloween"
+  ],
+  [
+   "/emoji/list/hand/",
+   "Emoji dłoni"
+  ]
+ ],
+ "/emoji/list/flower/": [
+  [
+   "/emoji/list/food-drink/",
+   "Jedzenie i napoje"
+  ],
+  [
+   "/emoji/list/game/",
+   "Emotikony z gry"
+  ],
+  [
+   "/emoji/list/girl/",
+   "Dziewczyna emoji"
+  ],
+  [
+   "/emoji/list/good/",
+   "Dobry emotikon"
+  ],
+  [
+   "/emoji/list/green/",
+   "Zielony emotikon"
+  ],
+  [
+   "/emoji/list/halloween/",
+   "Emoji na Halloween"
+  ],
+  [
+   "/emoji/list/hand/",
+   "Emoji dłoni"
+  ],
+  [
+   "/emoji/list/happy/",
+   "Szczęśliwy emoji"
+  ]
+ ],
+ "/emoji/list/food-drink/": [
+  [
+   "/emoji/list/game/",
+   "Emotikony z gry"
+  ],
+  [
+   "/emoji/list/girl/",
+   "Dziewczyna emoji"
+  ],
+  [
+   "/emoji/list/good/",
+   "Dobry emotikon"
+  ],
+  [
+   "/emoji/list/green/",
+   "Zielony emotikon"
+  ],
+  [
+   "/emoji/list/halloween/",
+   "Emoji na Halloween"
+  ],
+  [
+   "/emoji/list/hand/",
+   "Emoji dłoni"
+  ],
+  [
+   "/emoji/list/happy/",
+   "Szczęśliwy emoji"
+  ],
+  [
+   "/emoji/list/hazard/",
+   "Symbole zagrożenia"
+  ]
+ ],
+ "/emoji/list/game/": [
+  [
+   "/emoji/list/girl/",
+   "Dziewczyna emoji"
+  ],
+  [
+   "/emoji/list/good/",
+   "Dobry emotikon"
+  ],
+  [
+   "/emoji/list/green/",
+   "Zielony emotikon"
+  ],
+  [
+   "/emoji/list/halloween/",
+   "Emoji na Halloween"
+  ],
+  [
+   "/emoji/list/hand/",
+   "Emoji dłoni"
+  ],
+  [
+   "/emoji/list/happy/",
+   "Szczęśliwy emoji"
+  ],
+  [
+   "/emoji/list/hazard/",
+   "Symbole zagrożenia"
+  ],
+  [
+   "/emoji/list/hot/",
+   "Gorące emotikony"
+  ]
+ ],
+ "/emoji/list/girl/": [
+  [
+   "/emoji/list/good/",
+   "Dobry emotikon"
+  ],
+  [
+   "/emoji/list/green/",
+   "Zielony emotikon"
+  ],
+  [
+   "/emoji/list/halloween/",
+   "Emoji na Halloween"
+  ],
+  [
+   "/emoji/list/hand/",
+   "Emoji dłoni"
+  ],
+  [
+   "/emoji/list/happy/",
+   "Szczęśliwy emoji"
+  ],
+  [
+   "/emoji/list/hazard/",
+   "Symbole zagrożenia"
+  ],
+  [
+   "/emoji/list/hot/",
+   "Gorące emotikony"
+  ],
+  [
+   "/emoji/list/hug/",
+   "Uścisk emotikonów"
+  ]
+ ],
+ "/emoji/list/good/": [
+  [
+   "/emoji/list/green/",
+   "Zielony emotikon"
+  ],
+  [
+   "/emoji/list/halloween/",
+   "Emoji na Halloween"
+  ],
+  [
+   "/emoji/list/hand/",
+   "Emoji dłoni"
+  ],
+  [
+   "/emoji/list/happy/",
+   "Szczęśliwy emoji"
+  ],
+  [
+   "/emoji/list/hazard/",
+   "Symbole zagrożenia"
+  ],
+  [
+   "/emoji/list/hot/",
+   "Gorące emotikony"
+  ],
+  [
+   "/emoji/list/hug/",
+   "Uścisk emotikonów"
+  ],
+  [
+   "/emoji/list/japan/",
+   "Emoji kultury japońskiej"
+  ]
+ ],
+ "/emoji/list/green/": [
+  [
+   "/emoji/list/halloween/",
+   "Emoji na Halloween"
+  ],
+  [
+   "/emoji/list/hand/",
+   "Emoji dłoni"
+  ],
+  [
+   "/emoji/list/happy/",
+   "Szczęśliwy emoji"
+  ],
+  [
+   "/emoji/list/hazard/",
+   "Symbole zagrożenia"
+  ],
+  [
+   "/emoji/list/hot/",
+   "Gorące emotikony"
+  ],
+  [
+   "/emoji/list/hug/",
+   "Uścisk emotikonów"
+  ],
+  [
+   "/emoji/list/japan/",
+   "Emoji kultury japońskiej"
+  ],
+  [
+   "/emoji/list/kiss/",
+   "Pocałunek emoji"
+  ]
+ ],
+ "/emoji/list/halloween/": [
+  [
+   "/emoji/list/hand/",
+   "Emoji dłoni"
+  ],
+  [
+   "/emoji/list/happy/",
+   "Szczęśliwy emoji"
+  ],
+  [
+   "/emoji/list/hazard/",
+   "Symbole zagrożenia"
+  ],
+  [
+   "/emoji/list/hot/",
+   "Gorące emotikony"
+  ],
+  [
+   "/emoji/list/hug/",
+   "Uścisk emotikonów"
+  ],
+  [
+   "/emoji/list/japan/",
+   "Emoji kultury japońskiej"
+  ],
+  [
+   "/emoji/list/kiss/",
+   "Pocałunek emoji"
+  ],
+  [
+   "/emoji/list/laughing/",
+   "Śmiejący się emotikon"
+  ]
+ ],
+ "/emoji/list/hand/": [
+  [
+   "/emoji/list/happy/",
+   "Szczęśliwy emoji"
+  ],
+  [
+   "/emoji/list/hazard/",
+   "Symbole zagrożenia"
+  ],
+  [
+   "/emoji/list/hot/",
+   "Gorące emotikony"
+  ],
+  [
+   "/emoji/list/hug/",
+   "Uścisk emotikonów"
+  ],
+  [
+   "/emoji/list/japan/",
+   "Emoji kultury japońskiej"
+  ],
+  [
+   "/emoji/list/kiss/",
+   "Pocałunek emoji"
+  ],
+  [
+   "/emoji/list/laughing/",
+   "Śmiejący się emotikon"
+  ],
+  [
+   "/emoji/list/lgbt/",
+   "Flagi i emoji LGBT"
+  ]
+ ],
+ "/emoji/list/happy/": [
+  [
+   "/emoji/list/hazard/",
+   "Symbole zagrożenia"
+  ],
+  [
+   "/emoji/list/hot/",
+   "Gorące emotikony"
+  ],
+  [
+   "/emoji/list/hug/",
+   "Uścisk emotikonów"
+  ],
+  [
+   "/emoji/list/japan/",
+   "Emoji kultury japońskiej"
+  ],
+  [
+   "/emoji/list/kiss/",
+   "Pocałunek emoji"
+  ],
+  [
+   "/emoji/list/laughing/",
+   "Śmiejący się emotikon"
+  ],
+  [
+   "/emoji/list/lgbt/",
+   "Flagi i emoji LGBT"
+  ],
+  [
+   "/emoji/list/mail/",
+   "Emoji poczty"
+  ]
+ ],
+ "/emoji/list/hazard/": [
+  [
+   "/emoji/list/hot/",
+   "Gorące emotikony"
+  ],
+  [
+   "/emoji/list/hug/",
+   "Uścisk emotikonów"
+  ],
+  [
+   "/emoji/list/japan/",
+   "Emoji kultury japońskiej"
+  ],
+  [
+   "/emoji/list/kiss/",
+   "Pocałunek emoji"
+  ],
+  [
+   "/emoji/list/laughing/",
+   "Śmiejący się emotikon"
+  ],
+  [
+   "/emoji/list/lgbt/",
+   "Flagi i emoji LGBT"
+  ],
+  [
+   "/emoji/list/mail/",
+   "Emoji poczty"
+  ],
+  [
+   "/emoji/list/money/",
+   "Emoji pieniędzy"
+  ]
+ ],
+ "/emoji/list/hot/": [
+  [
+   "/emoji/list/hug/",
+   "Uścisk emotikonów"
+  ],
+  [
+   "/emoji/list/japan/",
+   "Emoji kultury japońskiej"
+  ],
+  [
+   "/emoji/list/kiss/",
+   "Pocałunek emoji"
+  ],
+  [
+   "/emoji/list/laughing/",
+   "Śmiejący się emotikon"
+  ],
+  [
+   "/emoji/list/lgbt/",
+   "Flagi i emoji LGBT"
+  ],
+  [
+   "/emoji/list/mail/",
+   "Emoji poczty"
+  ],
+  [
+   "/emoji/list/money/",
+   "Emoji pieniędzy"
+  ],
+  [
+   "/emoji/list/monkey/",
+   "Małpa emoji"
+  ]
+ ],
+ "/emoji/list/hug/": [
+  [
+   "/emoji/list/japan/",
+   "Emoji kultury japońskiej"
+  ],
+  [
+   "/emoji/list/kiss/",
+   "Pocałunek emoji"
+  ],
+  [
+   "/emoji/list/laughing/",
+   "Śmiejący się emotikon"
+  ],
+  [
+   "/emoji/list/lgbt/",
+   "Flagi i emoji LGBT"
+  ],
+  [
+   "/emoji/list/mail/",
+   "Emoji poczty"
+  ],
+  [
+   "/emoji/list/money/",
+   "Emoji pieniędzy"
+  ],
+  [
+   "/emoji/list/monkey/",
+   "Małpa emoji"
+  ],
+  [
+   "/emoji/list/moon/",
+   "Emoji księżyca"
+  ]
+ ],
+ "/emoji/list/japan/": [
+  [
+   "/emoji/list/kiss/",
+   "Pocałunek emoji"
+  ],
+  [
+   "/emoji/list/laughing/",
+   "Śmiejący się emotikon"
+  ],
+  [
+   "/emoji/list/lgbt/",
+   "Flagi i emoji LGBT"
+  ],
+  [
+   "/emoji/list/mail/",
+   "Emoji poczty"
+  ],
+  [
+   "/emoji/list/money/",
+   "Emoji pieniędzy"
+  ],
+  [
+   "/emoji/list/monkey/",
+   "Małpa emoji"
+  ],
+  [
+   "/emoji/list/moon/",
+   "Emoji księżyca"
+  ],
+  [
+   "/emoji/list/movie/",
+   "Emotikony filmowe"
+  ]
+ ],
+ "/emoji/list/kiss/": [
+  [
+   "/emoji/list/laughing/",
+   "Śmiejący się emotikon"
+  ],
+  [
+   "/emoji/list/lgbt/",
+   "Flagi i emoji LGBT"
+  ],
+  [
+   "/emoji/list/mail/",
+   "Emoji poczty"
+  ],
+  [
+   "/emoji/list/money/",
+   "Emoji pieniędzy"
+  ],
+  [
+   "/emoji/list/monkey/",
+   "Małpa emoji"
+  ],
+  [
+   "/emoji/list/moon/",
+   "Emoji księżyca"
+  ],
+  [
+   "/emoji/list/movie/",
+   "Emotikony filmowe"
+  ],
+  [
+   "/emoji/list/music/",
+   "Emoji muzyki"
+  ]
+ ],
+ "/emoji/list/laughing/": [
+  [
+   "/emoji/list/lgbt/",
+   "Flagi i emoji LGBT"
+  ],
+  [
+   "/emoji/list/mail/",
+   "Emoji poczty"
+  ],
+  [
+   "/emoji/list/money/",
+   "Emoji pieniędzy"
+  ],
+  [
+   "/emoji/list/monkey/",
+   "Małpa emoji"
+  ],
+  [
+   "/emoji/list/moon/",
+   "Emoji księżyca"
+  ],
+  [
+   "/emoji/list/movie/",
+   "Emotikony filmowe"
+  ],
+  [
+   "/emoji/list/music/",
+   "Emoji muzyki"
+  ],
+  [
+   "/emoji/list/nervous/",
+   "Zestresowane emoji"
+  ]
+ ],
+ "/emoji/list/lgbt/": [
+  [
+   "/emoji/list/mail/",
+   "Emoji poczty"
+  ],
+  [
+   "/emoji/list/money/",
+   "Emoji pieniędzy"
+  ],
+  [
+   "/emoji/list/monkey/",
+   "Małpa emoji"
+  ],
+  [
+   "/emoji/list/moon/",
+   "Emoji księżyca"
+  ],
+  [
+   "/emoji/list/movie/",
+   "Emotikony filmowe"
+  ],
+  [
+   "/emoji/list/music/",
+   "Emoji muzyki"
+  ],
+  [
+   "/emoji/list/nervous/",
+   "Zestresowane emoji"
+  ],
+  [
+   "/emoji/list/number/",
+   "Emotikony liczbowe"
+  ]
+ ],
+ "/emoji/list/mail/": [
+  [
+   "/emoji/list/money/",
+   "Emoji pieniędzy"
+  ],
+  [
+   "/emoji/list/monkey/",
+   "Małpa emoji"
+  ],
+  [
+   "/emoji/list/moon/",
+   "Emoji księżyca"
+  ],
+  [
+   "/emoji/list/movie/",
+   "Emotikony filmowe"
+  ],
+  [
+   "/emoji/list/music/",
+   "Emoji muzyki"
+  ],
+  [
+   "/emoji/list/nervous/",
+   "Zestresowane emoji"
+  ],
+  [
+   "/emoji/list/number/",
+   "Emotikony liczbowe"
+  ],
+  [
+   "/emoji/list/objects/",
+   "Obiekty"
+  ]
+ ],
+ "/emoji/list/money/": [
+  [
+   "/emoji/list/monkey/",
+   "Małpa emoji"
+  ],
+  [
+   "/emoji/list/moon/",
+   "Emoji księżyca"
+  ],
+  [
+   "/emoji/list/movie/",
+   "Emotikony filmowe"
+  ],
+  [
+   "/emoji/list/music/",
+   "Emoji muzyki"
+  ],
+  [
+   "/emoji/list/nervous/",
+   "Zestresowane emoji"
+  ],
+  [
+   "/emoji/list/number/",
+   "Emotikony liczbowe"
+  ],
+  [
+   "/emoji/list/objects/",
+   "Obiekty"
+  ],
+  [
+   "/emoji/list/party/",
+   "Impreza emoji"
+  ]
+ ],
+ "/emoji/list/monkey/": [
+  [
+   "/emoji/list/moon/",
+   "Emoji księżyca"
+  ],
+  [
+   "/emoji/list/movie/",
+   "Emotikony filmowe"
+  ],
+  [
+   "/emoji/list/music/",
+   "Emoji muzyki"
+  ],
+  [
+   "/emoji/list/nervous/",
+   "Zestresowane emoji"
+  ],
+  [
+   "/emoji/list/number/",
+   "Emotikony liczbowe"
+  ],
+  [
+   "/emoji/list/objects/",
+   "Obiekty"
+  ],
+  [
+   "/emoji/list/party/",
+   "Impreza emoji"
+  ],
+  [
+   "/emoji/list/phone/",
+   "Emotikony telefonu"
+  ]
+ ],
+ "/emoji/list/moon/": [
+  [
+   "/emoji/list/movie/",
+   "Emotikony filmowe"
+  ],
+  [
+   "/emoji/list/music/",
+   "Emoji muzyki"
+  ],
+  [
+   "/emoji/list/nervous/",
+   "Zestresowane emoji"
+  ],
+  [
+   "/emoji/list/number/",
+   "Emotikony liczbowe"
+  ],
+  [
+   "/emoji/list/objects/",
+   "Obiekty"
+  ],
+  [
+   "/emoji/list/party/",
+   "Impreza emoji"
+  ],
+  [
+   "/emoji/list/phone/",
+   "Emotikony telefonu"
+  ],
+  [
+   "/emoji/list/pink/",
+   "Różowy emotikon"
+  ]
+ ],
+ "/emoji/list/movie/": [
+  [
+   "/emoji/list/music/",
+   "Emoji muzyki"
+  ],
+  [
+   "/emoji/list/nervous/",
+   "Zestresowane emoji"
+  ],
+  [
+   "/emoji/list/number/",
+   "Emotikony liczbowe"
+  ],
+  [
+   "/emoji/list/objects/",
+   "Obiekty"
+  ],
+  [
+   "/emoji/list/party/",
+   "Impreza emoji"
+  ],
+  [
+   "/emoji/list/phone/",
+   "Emotikony telefonu"
+  ],
+  [
+   "/emoji/list/pink/",
+   "Różowy emotikon"
+  ],
+  [
+   "/emoji/list/playing-cards/",
+   "Talie kart do gry"
+  ]
+ ],
+ "/emoji/list/music/": [
+  [
+   "/emoji/list/nervous/",
+   "Zestresowane emoji"
+  ],
+  [
+   "/emoji/list/number/",
+   "Emotikony liczbowe"
+  ],
+  [
+   "/emoji/list/objects/",
+   "Obiekty"
+  ],
+  [
+   "/emoji/list/party/",
+   "Impreza emoji"
+  ],
+  [
+   "/emoji/list/phone/",
+   "Emotikony telefonu"
+  ],
+  [
+   "/emoji/list/pink/",
+   "Różowy emotikon"
+  ],
+  [
+   "/emoji/list/playing-cards/",
+   "Talie kart do gry"
+  ],
+  [
+   "/emoji/list/purple/",
+   "Fioletowy emotikon"
+  ]
+ ],
+ "/emoji/list/nervous/": [
+  [
+   "/emoji/list/number/",
+   "Emotikony liczbowe"
+  ],
+  [
+   "/emoji/list/objects/",
+   "Obiekty"
+  ],
+  [
+   "/emoji/list/party/",
+   "Impreza emoji"
+  ],
+  [
+   "/emoji/list/phone/",
+   "Emotikony telefonu"
+  ],
+  [
+   "/emoji/list/pink/",
+   "Różowy emotikon"
+  ],
+  [
+   "/emoji/list/playing-cards/",
+   "Talie kart do gry"
+  ],
+  [
+   "/emoji/list/purple/",
+   "Fioletowy emotikon"
+  ],
+  [
+   "/emoji/list/red/",
+   "Czerwony emotikon"
+  ]
+ ],
+ "/emoji/list/number/": [
+  [
+   "/emoji/list/objects/",
+   "Obiekty"
+  ],
+  [
+   "/emoji/list/party/",
+   "Impreza emoji"
+  ],
+  [
+   "/emoji/list/phone/",
+   "Emotikony telefonu"
+  ],
+  [
+   "/emoji/list/pink/",
+   "Różowy emotikon"
+  ],
+  [
+   "/emoji/list/playing-cards/",
+   "Talie kart do gry"
+  ],
+  [
+   "/emoji/list/purple/",
+   "Fioletowy emotikon"
+  ],
+  [
+   "/emoji/list/red/",
+   "Czerwony emotikon"
+  ],
+  [
+   "/emoji/list/sad/",
+   "Smutne emoji"
+  ]
+ ],
+ "/emoji/list/objects/": [
+  [
+   "/emoji/list/party/",
+   "Impreza emoji"
+  ],
+  [
+   "/emoji/list/phone/",
+   "Emotikony telefonu"
+  ],
+  [
+   "/emoji/list/pink/",
+   "Różowy emotikon"
+  ],
+  [
+   "/emoji/list/playing-cards/",
+   "Talie kart do gry"
+  ],
+  [
+   "/emoji/list/purple/",
+   "Fioletowy emotikon"
+  ],
+  [
+   "/emoji/list/red/",
+   "Czerwony emotikon"
+  ],
+  [
+   "/emoji/list/sad/",
+   "Smutne emoji"
+  ],
+  [
+   "/emoji/list/scared/",
+   "Przestraszony emoji"
+  ]
+ ],
+ "/emoji/list/party/": [
+  [
+   "/emoji/list/phone/",
+   "Emotikony telefonu"
+  ],
+  [
+   "/emoji/list/pink/",
+   "Różowy emotikon"
+  ],
+  [
+   "/emoji/list/playing-cards/",
+   "Talie kart do gry"
+  ],
+  [
+   "/emoji/list/purple/",
+   "Fioletowy emotikon"
+  ],
+  [
+   "/emoji/list/red/",
+   "Czerwony emotikon"
+  ],
+  [
+   "/emoji/list/sad/",
+   "Smutne emoji"
+  ],
+  [
+   "/emoji/list/scared/",
+   "Przestraszony emoji"
+  ],
+  [
+   "/emoji/list/shocked/",
+   "Zszokowane emoji"
+  ]
+ ],
+ "/emoji/list/phone/": [
+  [
+   "/emoji/list/pink/",
+   "Różowy emotikon"
+  ],
+  [
+   "/emoji/list/playing-cards/",
+   "Talie kart do gry"
+  ],
+  [
+   "/emoji/list/purple/",
+   "Fioletowy emotikon"
+  ],
+  [
+   "/emoji/list/red/",
+   "Czerwony emotikon"
+  ],
+  [
+   "/emoji/list/sad/",
+   "Smutne emoji"
+  ],
+  [
+   "/emoji/list/scared/",
+   "Przestraszony emoji"
+  ],
+  [
+   "/emoji/list/shocked/",
+   "Zszokowane emoji"
+  ],
+  [
+   "/emoji/list/shy/",
+   "Nieśmiałe emoji"
+  ]
+ ],
+ "/emoji/list/pink/": [
+  [
+   "/emoji/list/playing-cards/",
+   "Talie kart do gry"
+  ],
+  [
+   "/emoji/list/purple/",
+   "Fioletowy emotikon"
+  ],
+  [
+   "/emoji/list/red/",
+   "Czerwony emotikon"
+  ],
+  [
+   "/emoji/list/sad/",
+   "Smutne emoji"
+  ],
+  [
+   "/emoji/list/scared/",
+   "Przestraszony emoji"
+  ],
+  [
+   "/emoji/list/shocked/",
+   "Zszokowane emoji"
+  ],
+  [
+   "/emoji/list/shy/",
+   "Nieśmiałe emoji"
+  ],
+  [
+   "/emoji/list/sick/",
+   "Chory emoji"
+  ]
+ ],
+ "/emoji/list/playing-cards/": [
+  [
+   "/emoji/list/purple/",
+   "Fioletowy emotikon"
+  ],
+  [
+   "/emoji/list/red/",
+   "Czerwony emotikon"
+  ],
+  [
+   "/emoji/list/sad/",
+   "Smutne emoji"
+  ],
+  [
+   "/emoji/list/scared/",
+   "Przestraszony emoji"
+  ],
+  [
+   "/emoji/list/shocked/",
+   "Zszokowane emoji"
+  ],
+  [
+   "/emoji/list/shy/",
+   "Nieśmiałe emoji"
+  ],
+  [
+   "/emoji/list/sick/",
+   "Chory emoji"
+  ],
+  [
+   "/emoji/list/sleeping/",
+   "Spanie emoji"
+  ]
+ ],
+ "/emoji/list/purple/": [
+  [
+   "/emoji/list/red/",
+   "Czerwony emotikon"
+  ],
+  [
+   "/emoji/list/sad/",
+   "Smutne emoji"
+  ],
+  [
+   "/emoji/list/scared/",
+   "Przestraszony emoji"
+  ],
+  [
+   "/emoji/list/shocked/",
+   "Zszokowane emoji"
+  ],
+  [
+   "/emoji/list/shy/",
+   "Nieśmiałe emoji"
+  ],
+  [
+   "/emoji/list/sick/",
+   "Chory emoji"
+  ],
+  [
+   "/emoji/list/sleeping/",
+   "Spanie emoji"
+  ],
+  [
+   "/emoji/list/smileys-people/",
+   "Uśmiechy i ludzie"
+  ]
+ ],
+ "/emoji/list/red/": [
+  [
+   "/emoji/list/sad/",
+   "Smutne emoji"
+  ],
+  [
+   "/emoji/list/scared/",
+   "Przestraszony emoji"
+  ],
+  [
+   "/emoji/list/shocked/",
+   "Zszokowane emoji"
+  ],
+  [
+   "/emoji/list/shy/",
+   "Nieśmiałe emoji"
+  ],
+  [
+   "/emoji/list/sick/",
+   "Chory emoji"
+  ],
+  [
+   "/emoji/list/sleeping/",
+   "Spanie emoji"
+  ],
+  [
+   "/emoji/list/smileys-people/",
+   "Uśmiechy i ludzie"
+  ],
+  [
+   "/emoji/list/sparkle/",
+   "Błyszczący emotikon"
+  ]
+ ],
+ "/emoji/list/sad/": [
+  [
+   "/emoji/list/scared/",
+   "Przestraszony emoji"
+  ],
+  [
+   "/emoji/list/shocked/",
+   "Zszokowane emoji"
+  ],
+  [
+   "/emoji/list/shy/",
+   "Nieśmiałe emoji"
+  ],
+  [
+   "/emoji/list/sick/",
+   "Chory emoji"
+  ],
+  [
+   "/emoji/list/sleeping/",
+   "Spanie emoji"
+  ],
+  [
+   "/emoji/list/smileys-people/",
+   "Uśmiechy i ludzie"
+  ],
+  [
+   "/emoji/list/sparkle/",
+   "Błyszczący emotikon"
+  ],
+  [
+   "/emoji/list/speechless/",
+   "Emoji bez słów"
+  ]
+ ],
+ "/emoji/list/scared/": [
+  [
+   "/emoji/list/shocked/",
+   "Zszokowane emoji"
+  ],
+  [
+   "/emoji/list/shy/",
+   "Nieśmiałe emoji"
+  ],
+  [
+   "/emoji/list/sick/",
+   "Chory emoji"
+  ],
+  [
+   "/emoji/list/sleeping/",
+   "Spanie emoji"
+  ],
+  [
+   "/emoji/list/smileys-people/",
+   "Uśmiechy i ludzie"
+  ],
+  [
+   "/emoji/list/sparkle/",
+   "Błyszczący emotikon"
+  ],
+  [
+   "/emoji/list/speechless/",
+   "Emoji bez słów"
+  ],
+  [
+   "/emoji/list/sun/",
+   "Emoji słońca"
+  ]
+ ],
+ "/emoji/list/shocked/": [
+  [
+   "/emoji/list/shy/",
+   "Nieśmiałe emoji"
+  ],
+  [
+   "/emoji/list/sick/",
+   "Chory emoji"
+  ],
+  [
+   "/emoji/list/sleeping/",
+   "Spanie emoji"
+  ],
+  [
+   "/emoji/list/smileys-people/",
+   "Uśmiechy i ludzie"
+  ],
+  [
+   "/emoji/list/sparkle/",
+   "Błyszczący emotikon"
+  ],
+  [
+   "/emoji/list/speechless/",
+   "Emoji bez słów"
+  ],
+  [
+   "/emoji/list/sun/",
+   "Emoji słońca"
+  ],
+  [
+   "/emoji/list/surprised/",
+   "Zaskoczone emoji"
+  ]
+ ],
+ "/emoji/list/shy/": [
+  [
+   "/emoji/list/sick/",
+   "Chory emoji"
+  ],
+  [
+   "/emoji/list/sleeping/",
+   "Spanie emoji"
+  ],
+  [
+   "/emoji/list/smileys-people/",
+   "Uśmiechy i ludzie"
+  ],
+  [
+   "/emoji/list/sparkle/",
+   "Błyszczący emotikon"
+  ],
+  [
+   "/emoji/list/speechless/",
+   "Emoji bez słów"
+  ],
+  [
+   "/emoji/list/sun/",
+   "Emoji słońca"
+  ],
+  [
+   "/emoji/list/surprised/",
+   "Zaskoczone emoji"
+  ],
+  [
+   "/emoji/list/symbols/",
+   "Symbole"
+  ]
+ ],
+ "/emoji/list/sick/": [
+  [
+   "/emoji/list/sleeping/",
+   "Spanie emoji"
+  ],
+  [
+   "/emoji/list/smileys-people/",
+   "Uśmiechy i ludzie"
+  ],
+  [
+   "/emoji/list/sparkle/",
+   "Błyszczący emotikon"
+  ],
+  [
+   "/emoji/list/speechless/",
+   "Emoji bez słów"
+  ],
+  [
+   "/emoji/list/sun/",
+   "Emoji słońca"
+  ],
+  [
+   "/emoji/list/surprised/",
+   "Zaskoczone emoji"
+  ],
+  [
+   "/emoji/list/symbols/",
+   "Symbole"
+  ],
+  [
+   "/emoji/list/thank-you/",
+   "Emoji dziękuję"
+  ]
+ ],
+ "/emoji/list/sleeping/": [
+  [
+   "/emoji/list/smileys-people/",
+   "Uśmiechy i ludzie"
+  ],
+  [
+   "/emoji/list/sparkle/",
+   "Błyszczący emotikon"
+  ],
+  [
+   "/emoji/list/speechless/",
+   "Emoji bez słów"
+  ],
+  [
+   "/emoji/list/sun/",
+   "Emoji słońca"
+  ],
+  [
+   "/emoji/list/surprised/",
+   "Zaskoczone emoji"
+  ],
+  [
+   "/emoji/list/symbols/",
+   "Symbole"
+  ],
+  [
+   "/emoji/list/thank-you/",
+   "Emoji dziękuję"
+  ],
+  [
+   "/emoji/list/thinking/",
+   "Myślenie emoji"
+  ]
+ ],
+ "/emoji/list/smileys-people/": [
+  [
+   "/emoji/list/sparkle/",
+   "Błyszczący emotikon"
+  ],
+  [
+   "/emoji/list/speechless/",
+   "Emoji bez słów"
+  ],
+  [
+   "/emoji/list/sun/",
+   "Emoji słońca"
+  ],
+  [
+   "/emoji/list/surprised/",
+   "Zaskoczone emoji"
+  ],
+  [
+   "/emoji/list/symbols/",
+   "Symbole"
+  ],
+  [
+   "/emoji/list/thank-you/",
+   "Emoji dziękuję"
+  ],
+  [
+   "/emoji/list/thinking/",
+   "Myślenie emoji"
+  ],
+  [
+   "/emoji/list/time/",
+   "Emoji czasu"
+  ]
+ ],
+ "/emoji/list/sparkle/": [
+  [
+   "/emoji/list/speechless/",
+   "Emoji bez słów"
+  ],
+  [
+   "/emoji/list/sun/",
+   "Emoji słońca"
+  ],
+  [
+   "/emoji/list/surprised/",
+   "Zaskoczone emoji"
+  ],
+  [
+   "/emoji/list/symbols/",
+   "Symbole"
+  ],
+  [
+   "/emoji/list/thank-you/",
+   "Emoji dziękuję"
+  ],
+  [
+   "/emoji/list/thinking/",
+   "Myślenie emoji"
+  ],
+  [
+   "/emoji/list/time/",
+   "Emoji czasu"
+  ],
+  [
+   "/emoji/list/tired/",
+   "Zmęczone emoji"
+  ]
+ ],
+ "/emoji/list/speechless/": [
+  [
+   "/emoji/list/sun/",
+   "Emoji słońca"
+  ],
+  [
+   "/emoji/list/surprised/",
+   "Zaskoczone emoji"
+  ],
+  [
+   "/emoji/list/symbols/",
+   "Symbole"
+  ],
+  [
+   "/emoji/list/thank-you/",
+   "Emoji dziękuję"
+  ],
+  [
+   "/emoji/list/thinking/",
+   "Myślenie emoji"
+  ],
+  [
+   "/emoji/list/time/",
+   "Emoji czasu"
+  ],
+  [
+   "/emoji/list/tired/",
+   "Zmęczone emoji"
+  ],
+  [
+   "/emoji/list/travel-places/",
+   "Podróże i miejsca"
+  ]
+ ],
+ "/emoji/list/sun/": [
+  [
+   "/emoji/list/surprised/",
+   "Zaskoczone emoji"
+  ],
+  [
+   "/emoji/list/symbols/",
+   "Symbole"
+  ],
+  [
+   "/emoji/list/thank-you/",
+   "Emoji dziękuję"
+  ],
+  [
+   "/emoji/list/thinking/",
+   "Myślenie emoji"
+  ],
+  [
+   "/emoji/list/time/",
+   "Emoji czasu"
+  ],
+  [
+   "/emoji/list/tired/",
+   "Zmęczone emoji"
+  ],
+  [
+   "/emoji/list/travel-places/",
+   "Podróże i miejsca"
+  ],
+  [
+   "/emoji/list/water/",
+   "Emoji wody"
+  ]
+ ],
+ "/emoji/list/surprised/": [
+  [
+   "/emoji/list/symbols/",
+   "Symbole"
+  ],
+  [
+   "/emoji/list/thank-you/",
+   "Emoji dziękuję"
+  ],
+  [
+   "/emoji/list/thinking/",
+   "Myślenie emoji"
+  ],
+  [
+   "/emoji/list/time/",
+   "Emoji czasu"
+  ],
+  [
+   "/emoji/list/tired/",
+   "Zmęczone emoji"
+  ],
+  [
+   "/emoji/list/travel-places/",
+   "Podróże i miejsca"
+  ],
+  [
+   "/emoji/list/water/",
+   "Emoji wody"
+  ],
+  [
+   "/emoji/list/weather/",
+   "Emoji pogody"
+  ]
+ ],
+ "/emoji/list/symbols/": [
+  [
+   "/emoji/list/thank-you/",
+   "Emoji dziękuję"
+  ],
+  [
+   "/emoji/list/thinking/",
+   "Myślenie emoji"
+  ],
+  [
+   "/emoji/list/time/",
+   "Emoji czasu"
+  ],
+  [
+   "/emoji/list/tired/",
+   "Zmęczone emoji"
+  ],
+  [
+   "/emoji/list/travel-places/",
+   "Podróże i miejsca"
+  ],
+  [
+   "/emoji/list/water/",
+   "Emoji wody"
+  ],
+  [
+   "/emoji/list/weather/",
+   "Emoji pogody"
+  ],
+  [
+   "/emoji/list/white/",
+   "Biały emotikon"
+  ]
+ ],
+ "/emoji/list/thank-you/": [
+  [
+   "/emoji/list/thinking/",
+   "Myślenie emoji"
+  ],
+  [
+   "/emoji/list/time/",
+   "Emoji czasu"
+  ],
+  [
+   "/emoji/list/tired/",
+   "Zmęczone emoji"
+  ],
+  [
+   "/emoji/list/travel-places/",
+   "Podróże i miejsca"
+  ],
+  [
+   "/emoji/list/water/",
+   "Emoji wody"
+  ],
+  [
+   "/emoji/list/weather/",
+   "Emoji pogody"
+  ],
+  [
+   "/emoji/list/white/",
+   "Biały emotikon"
+  ],
+  [
+   "/emoji/list/x-mark/",
+   "Emoji znak x"
+  ]
+ ],
+ "/emoji/list/thinking/": [
+  [
+   "/emoji/list/time/",
+   "Emoji czasu"
+  ],
+  [
+   "/emoji/list/tired/",
+   "Zmęczone emoji"
+  ],
+  [
+   "/emoji/list/travel-places/",
+   "Podróże i miejsca"
+  ],
+  [
+   "/emoji/list/water/",
+   "Emoji wody"
+  ],
+  [
+   "/emoji/list/weather/",
+   "Emoji pogody"
+  ],
+  [
+   "/emoji/list/white/",
+   "Biały emotikon"
+  ],
+  [
+   "/emoji/list/x-mark/",
+   "Emoji znak x"
+  ],
+  [
+   "/emoji/list/yellow/",
+   "Żółty emotikon"
+  ]
+ ],
+ "/emoji/list/time/": [
+  [
+   "/emoji/list/tired/",
+   "Zmęczone emoji"
+  ],
+  [
+   "/emoji/list/travel-places/",
+   "Podróże i miejsca"
+  ],
+  [
+   "/emoji/list/water/",
+   "Emoji wody"
+  ],
+  [
+   "/emoji/list/weather/",
+   "Emoji pogody"
+  ],
+  [
+   "/emoji/list/white/",
+   "Biały emotikon"
+  ],
+  [
+   "/emoji/list/x-mark/",
+   "Emoji znak x"
+  ],
+  [
+   "/emoji/list/yellow/",
+   "Żółty emotikon"
+  ],
+  [
+   "/emoticon/",
+   "Emotikony tekstowe"
+  ]
+ ],
+ "/emoji/list/tired/": [
+  [
+   "/emoji/list/travel-places/",
+   "Podróże i miejsca"
+  ],
+  [
+   "/emoji/list/water/",
+   "Emoji wody"
+  ],
+  [
+   "/emoji/list/weather/",
+   "Emoji pogody"
+  ],
+  [
+   "/emoji/list/white/",
+   "Biały emotikon"
+  ],
+  [
+   "/emoji/list/x-mark/",
+   "Emoji znak x"
+  ],
+  [
+   "/emoji/list/yellow/",
+   "Żółty emotikon"
+  ],
+  [
+   "/emoticon/",
+   "Emotikony tekstowe"
+  ],
+  [
+   "/emoji/list/aesthetic/",
+   "Estetyczne emoji"
+  ]
+ ],
+ "/emoji/list/travel-places/": [
+  [
+   "/emoji/list/water/",
+   "Emoji wody"
+  ],
+  [
+   "/emoji/list/weather/",
+   "Emoji pogody"
+  ],
+  [
+   "/emoji/list/white/",
+   "Biały emotikon"
+  ],
+  [
+   "/emoji/list/x-mark/",
+   "Emoji znak x"
+  ],
+  [
+   "/emoji/list/yellow/",
+   "Żółty emotikon"
+  ],
+  [
+   "/emoticon/",
+   "Emotikony tekstowe"
+  ],
+  [
+   "/emoji/list/aesthetic/",
+   "Estetyczne emoji"
+  ],
+  [
+   "/emoji/list/arrow/",
+   "Strzałka emoji"
+  ]
+ ],
+ "/emoji/list/water/": [
+  [
+   "/emoji/list/weather/",
+   "Emoji pogody"
+  ],
+  [
+   "/emoji/list/white/",
+   "Biały emotikon"
+  ],
+  [
+   "/emoji/list/x-mark/",
+   "Emoji znak x"
+  ],
+  [
+   "/emoji/list/yellow/",
+   "Żółty emotikon"
+  ],
+  [
+   "/emoticon/",
+   "Emotikony tekstowe"
+  ],
+  [
+   "/emoji/list/aesthetic/",
+   "Estetyczne emoji"
+  ],
+  [
+   "/emoji/list/arrow/",
+   "Strzałka emoji"
+  ],
+  [
+   "/emoji/list/check-mark/",
+   "Emoji ptaszek"
+  ]
+ ],
+ "/emoji/list/weather/": [
+  [
+   "/emoji/list/white/",
+   "Biały emotikon"
+  ],
+  [
+   "/emoji/list/x-mark/",
+   "Emoji znak x"
+  ],
+  [
+   "/emoji/list/yellow/",
+   "Żółty emotikon"
+  ],
+  [
+   "/emoticon/",
+   "Emotikony tekstowe"
+  ],
+  [
+   "/emoji/list/aesthetic/",
+   "Estetyczne emoji"
+  ],
+  [
+   "/emoji/list/arrow/",
+   "Strzałka emoji"
+  ],
+  [
+   "/emoji/list/check-mark/",
+   "Emoji ptaszek"
+  ],
+  [
+   "/emoji/list/christmas/",
+   "Boże narodzenie emotikony"
+  ]
+ ],
+ "/emoji/list/white/": [
+  [
+   "/emoji/list/x-mark/",
+   "Emoji znak x"
+  ],
+  [
+   "/emoji/list/yellow/",
+   "Żółty emotikon"
+  ],
+  [
+   "/emoticon/",
+   "Emotikony tekstowe"
+  ],
+  [
+   "/emoji/list/aesthetic/",
+   "Estetyczne emoji"
+  ],
+  [
+   "/emoji/list/arrow/",
+   "Strzałka emoji"
+  ],
+  [
+   "/emoji/list/check-mark/",
+   "Emoji ptaszek"
+  ],
+  [
+   "/emoji/list/christmas/",
+   "Boże narodzenie emotikony"
+  ],
+  [
+   "/emoji/list/cute/",
+   "Słodkie emoji"
+  ]
+ ],
+ "/emoji/list/x-mark/": [
+  [
+   "/emoji/list/yellow/",
+   "Żółty emotikon"
+  ],
+  [
+   "/emoticon/",
+   "Emotikony tekstowe"
+  ],
+  [
+   "/emoji/list/aesthetic/",
+   "Estetyczne emoji"
+  ],
+  [
+   "/emoji/list/arrow/",
+   "Strzałka emoji"
+  ],
+  [
+   "/emoji/list/check-mark/",
+   "Emoji ptaszek"
+  ],
+  [
+   "/emoji/list/christmas/",
+   "Boże narodzenie emotikony"
+  ],
+  [
+   "/emoji/list/cute/",
+   "Słodkie emoji"
+  ],
+  [
+   "/emoji/list/flags/",
+   "Flagi"
+  ]
+ ],
+ "/emoji/list/yellow/": [
+  [
+   "/emoticon/",
+   "Emotikony tekstowe"
+  ],
+  [
+   "/emoji/list/aesthetic/",
+   "Estetyczne emoji"
+  ],
+  [
+   "/emoji/list/arrow/",
+   "Strzałka emoji"
+  ],
+  [
+   "/emoji/list/check-mark/",
+   "Emoji ptaszek"
+  ],
+  [
+   "/emoji/list/christmas/",
+   "Boże narodzenie emotikony"
+  ],
+  [
+   "/emoji/list/cute/",
+   "Słodkie emoji"
+  ],
+  [
+   "/emoji/list/flags/",
+   "Flagi"
+  ],
+  [
+   "/emoji/list/heart/",
+   "Emoji serca"
+  ]
+ ],
+ "/symbols/arrow/": [
+  [
+   "/symbols/heart/",
+   "Symbole serca"
+  ],
+  [
+   "/symbols/math/",
+   "Symbole matematyczne"
+  ],
+  [
+   "/symbols/pi/",
+   "Symbole PI"
+  ],
+  [
+   "/symbols/star/",
+   "Symbole gwiazd"
+  ],
+  [
+   "/symbols/tick/",
+   "Symbole zaznaczenia i pola wyboru"
+  ],
+  [
+   "/symbols/activity/",
+   "Ludzie i działania"
+  ],
+  [
+   "/symbols/animals/",
+   "Symbole zwierząt"
+  ],
+  [
+   "/symbols/asterisk/",
+   "Symbole gwiazdki"
+  ]
+ ],
+ "/symbols/heart/": [
+  [
+   "/symbols/math/",
+   "Symbole matematyczne"
+  ],
+  [
+   "/symbols/pi/",
+   "Symbole PI"
+  ],
+  [
+   "/symbols/star/",
+   "Symbole gwiazd"
+  ],
+  [
+   "/symbols/tick/",
+   "Symbole zaznaczenia i pola wyboru"
+  ],
+  [
+   "/symbols/activity/",
+   "Ludzie i działania"
+  ],
+  [
+   "/symbols/animals/",
+   "Symbole zwierząt"
+  ],
+  [
+   "/symbols/asterisk/",
+   "Symbole gwiazdki"
+  ],
+  [
+   "/symbols/brackets/",
+   "Symbole nawiasów"
+  ]
+ ],
+ "/symbols/math/": [
+  [
+   "/symbols/pi/",
+   "Symbole PI"
+  ],
+  [
+   "/symbols/star/",
+   "Symbole gwiazd"
+  ],
+  [
+   "/symbols/tick/",
+   "Symbole zaznaczenia i pola wyboru"
+  ],
+  [
+   "/symbols/activity/",
+   "Ludzie i działania"
+  ],
+  [
+   "/symbols/animals/",
+   "Symbole zwierząt"
+  ],
+  [
+   "/symbols/asterisk/",
+   "Symbole gwiazdki"
+  ],
+  [
+   "/symbols/brackets/",
+   "Symbole nawiasów"
+  ],
+  [
+   "/symbols/braille/",
+   "Symbole brajlowskie"
+  ]
+ ],
+ "/symbols/pi/": [
+  [
+   "/symbols/star/",
+   "Symbole gwiazd"
+  ],
+  [
+   "/symbols/tick/",
+   "Symbole zaznaczenia i pola wyboru"
+  ],
+  [
+   "/symbols/activity/",
+   "Ludzie i działania"
+  ],
+  [
+   "/symbols/animals/",
+   "Symbole zwierząt"
+  ],
+  [
+   "/symbols/asterisk/",
+   "Symbole gwiazdki"
+  ],
+  [
+   "/symbols/brackets/",
+   "Symbole nawiasów"
+  ],
+  [
+   "/symbols/braille/",
+   "Symbole brajlowskie"
+  ],
+  [
+   "/symbols/bullet-point/",
+   "Lista wypunktowana"
+  ]
+ ],
+ "/symbols/star/": [
+  [
+   "/symbols/tick/",
+   "Symbole zaznaczenia i pola wyboru"
+  ],
+  [
+   "/symbols/activity/",
+   "Ludzie i działania"
+  ],
+  [
+   "/symbols/animals/",
+   "Symbole zwierząt"
+  ],
+  [
+   "/symbols/asterisk/",
+   "Symbole gwiazdki"
+  ],
+  [
+   "/symbols/brackets/",
+   "Symbole nawiasów"
+  ],
+  [
+   "/symbols/braille/",
+   "Symbole brajlowskie"
+  ],
+  [
+   "/symbols/bullet-point/",
+   "Lista wypunktowana"
+  ],
+  [
+   "/symbols/business/",
+   "Symbole biznesowe"
+  ]
+ ],
+ "/symbols/tick/": [
+  [
+   "/symbols/activity/",
+   "Ludzie i działania"
+  ],
+  [
+   "/symbols/animals/",
+   "Symbole zwierząt"
+  ],
+  [
+   "/symbols/asterisk/",
+   "Symbole gwiazdki"
+  ],
+  [
+   "/symbols/brackets/",
+   "Symbole nawiasów"
+  ],
+  [
+   "/symbols/braille/",
+   "Symbole brajlowskie"
+  ],
+  [
+   "/symbols/bullet-point/",
+   "Lista wypunktowana"
+  ],
+  [
+   "/symbols/business/",
+   "Symbole biznesowe"
+  ],
+  [
+   "/symbols/card-suit/",
+   "Symbole kolorów kart"
+  ]
+ ],
+ "/symbols/activity/": [
+  [
+   "/symbols/animals/",
+   "Symbole zwierząt"
+  ],
+  [
+   "/symbols/asterisk/",
+   "Symbole gwiazdki"
+  ],
+  [
+   "/symbols/brackets/",
+   "Symbole nawiasów"
+  ],
+  [
+   "/symbols/braille/",
+   "Symbole brajlowskie"
+  ],
+  [
+   "/symbols/bullet-point/",
+   "Lista wypunktowana"
+  ],
+  [
+   "/symbols/business/",
+   "Symbole biznesowe"
+  ],
+  [
+   "/symbols/card-suit/",
+   "Symbole kolorów kart"
+  ],
+  [
+   "/symbols/chess/",
+   "Symbole szachowe"
+  ]
+ ],
+ "/symbols/animals/": [
+  [
+   "/symbols/asterisk/",
+   "Symbole gwiazdki"
+  ],
+  [
+   "/symbols/brackets/",
+   "Symbole nawiasów"
+  ],
+  [
+   "/symbols/braille/",
+   "Symbole brajlowskie"
+  ],
+  [
+   "/symbols/bullet-point/",
+   "Lista wypunktowana"
+  ],
+  [
+   "/symbols/business/",
+   "Symbole biznesowe"
+  ],
+  [
+   "/symbols/card-suit/",
+   "Symbole kolorów kart"
+  ],
+  [
+   "/symbols/chess/",
+   "Symbole szachowe"
+  ],
+  [
+   "/symbols/circle/",
+   "Symbole koła"
+  ]
+ ],
+ "/symbols/asterisk/": [
+  [
+   "/symbols/brackets/",
+   "Symbole nawiasów"
+  ],
+  [
+   "/symbols/braille/",
+   "Symbole brajlowskie"
+  ],
+  [
+   "/symbols/bullet-point/",
+   "Lista wypunktowana"
+  ],
+  [
+   "/symbols/business/",
+   "Symbole biznesowe"
+  ],
+  [
+   "/symbols/card-suit/",
+   "Symbole kolorów kart"
+  ],
+  [
+   "/symbols/chess/",
+   "Symbole szachowe"
+  ],
+  [
+   "/symbols/circle/",
+   "Symbole koła"
+  ],
+  [
+   "/symbols/confidential/",
+   "Poufne symbole tekstowe"
+  ]
+ ],
+ "/symbols/brackets/": [
+  [
+   "/symbols/braille/",
+   "Symbole brajlowskie"
+  ],
+  [
+   "/symbols/bullet-point/",
+   "Lista wypunktowana"
+  ],
+  [
+   "/symbols/business/",
+   "Symbole biznesowe"
+  ],
+  [
+   "/symbols/card-suit/",
+   "Symbole kolorów kart"
+  ],
+  [
+   "/symbols/chess/",
+   "Symbole szachowe"
+  ],
+  [
+   "/symbols/circle/",
+   "Symbole koła"
+  ],
+  [
+   "/symbols/confidential/",
+   "Poufne symbole tekstowe"
+  ],
+  [
+   "/symbols/cross/",
+   "Symbole krzyża chrześcijańskiego"
+  ]
+ ],
+ "/symbols/braille/": [
+  [
+   "/symbols/bullet-point/",
+   "Lista wypunktowana"
+  ],
+  [
+   "/symbols/business/",
+   "Symbole biznesowe"
+  ],
+  [
+   "/symbols/card-suit/",
+   "Symbole kolorów kart"
+  ],
+  [
+   "/symbols/chess/",
+   "Symbole szachowe"
+  ],
+  [
+   "/symbols/circle/",
+   "Symbole koła"
+  ],
+  [
+   "/symbols/confidential/",
+   "Poufne symbole tekstowe"
+  ],
+  [
+   "/symbols/cross/",
+   "Symbole krzyża chrześcijańskiego"
+  ],
+  [
+   "/symbols/culture/",
+   "Symbole religijne i kulturowe"
+  ]
+ ],
+ "/symbols/bullet-point/": [
+  [
+   "/symbols/business/",
+   "Symbole biznesowe"
+  ],
+  [
+   "/symbols/card-suit/",
+   "Symbole kolorów kart"
+  ],
+  [
+   "/symbols/chess/",
+   "Symbole szachowe"
+  ],
+  [
+   "/symbols/circle/",
+   "Symbole koła"
+  ],
+  [
+   "/symbols/confidential/",
+   "Poufne symbole tekstowe"
+  ],
+  [
+   "/symbols/cross/",
+   "Symbole krzyża chrześcijańskiego"
+  ],
+  [
+   "/symbols/culture/",
+   "Symbole religijne i kulturowe"
+  ],
+  [
+   "/symbols/currency/",
+   "Symbole walut"
+  ]
+ ],
+ "/symbols/business/": [
+  [
+   "/symbols/card-suit/",
+   "Symbole kolorów kart"
+  ],
+  [
+   "/symbols/chess/",
+   "Symbole szachowe"
+  ],
+  [
+   "/symbols/circle/",
+   "Symbole koła"
+  ],
+  [
+   "/symbols/confidential/",
+   "Poufne symbole tekstowe"
+  ],
+  [
+   "/symbols/cross/",
+   "Symbole krzyża chrześcijańskiego"
+  ],
+  [
+   "/symbols/culture/",
+   "Symbole religijne i kulturowe"
+  ],
+  [
+   "/symbols/currency/",
+   "Symbole walut"
+  ],
+  [
+   "/symbols/dice/",
+   "Symbole kości"
+  ]
+ ],
+ "/symbols/card-suit/": [
+  [
+   "/symbols/chess/",
+   "Symbole szachowe"
+  ],
+  [
+   "/symbols/circle/",
+   "Symbole koła"
+  ],
+  [
+   "/symbols/confidential/",
+   "Poufne symbole tekstowe"
+  ],
+  [
+   "/symbols/cross/",
+   "Symbole krzyża chrześcijańskiego"
+  ],
+  [
+   "/symbols/culture/",
+   "Symbole religijne i kulturowe"
+  ],
+  [
+   "/symbols/currency/",
+   "Symbole walut"
+  ],
+  [
+   "/symbols/dice/",
+   "Symbole kości"
+  ],
+  [
+   "/symbols/eye/",
+   "Symbole oczu"
+  ]
+ ],
+ "/symbols/chess/": [
+  [
+   "/symbols/circle/",
+   "Symbole koła"
+  ],
+  [
+   "/symbols/confidential/",
+   "Poufne symbole tekstowe"
+  ],
+  [
+   "/symbols/cross/",
+   "Symbole krzyża chrześcijańskiego"
+  ],
+  [
+   "/symbols/culture/",
+   "Symbole religijne i kulturowe"
+  ],
+  [
+   "/symbols/currency/",
+   "Symbole walut"
+  ],
+  [
+   "/symbols/dice/",
+   "Symbole kości"
+  ],
+  [
+   "/symbols/eye/",
+   "Symbole oczu"
+  ],
+  [
+   "/symbols/flower/",
+   "Symbole kwiatów"
+  ]
+ ],
+ "/symbols/circle/": [
+  [
+   "/symbols/confidential/",
+   "Poufne symbole tekstowe"
+  ],
+  [
+   "/symbols/cross/",
+   "Symbole krzyża chrześcijańskiego"
+  ],
+  [
+   "/symbols/culture/",
+   "Symbole religijne i kulturowe"
+  ],
+  [
+   "/symbols/currency/",
+   "Symbole walut"
+  ],
+  [
+   "/symbols/dice/",
+   "Symbole kości"
+  ],
+  [
+   "/symbols/eye/",
+   "Symbole oczu"
+  ],
+  [
+   "/symbols/flower/",
+   "Symbole kwiatów"
+  ],
+  [
+   "/symbols/fraction/",
+   "Symbole ułamkowe"
+  ]
+ ],
+ "/symbols/confidential/": [
+  [
+   "/symbols/cross/",
+   "Symbole krzyża chrześcijańskiego"
+  ],
+  [
+   "/symbols/culture/",
+   "Symbole religijne i kulturowe"
+  ],
+  [
+   "/symbols/currency/",
+   "Symbole walut"
+  ],
+  [
+   "/symbols/dice/",
+   "Symbole kości"
+  ],
+  [
+   "/symbols/eye/",
+   "Symbole oczu"
+  ],
+  [
+   "/symbols/flower/",
+   "Symbole kwiatów"
+  ],
+  [
+   "/symbols/fraction/",
+   "Symbole ułamkowe"
+  ],
+  [
+   "/symbols/gender/",
+   "Symbole płci"
+  ]
+ ],
+ "/symbols/cross/": [
+  [
+   "/symbols/culture/",
+   "Symbole religijne i kulturowe"
+  ],
+  [
+   "/symbols/currency/",
+   "Symbole walut"
+  ],
+  [
+   "/symbols/dice/",
+   "Symbole kości"
+  ],
+  [
+   "/symbols/eye/",
+   "Symbole oczu"
+  ],
+  [
+   "/symbols/flower/",
+   "Symbole kwiatów"
+  ],
+  [
+   "/symbols/fraction/",
+   "Symbole ułamkowe"
+  ],
+  [
+   "/symbols/gender/",
+   "Symbole płci"
+  ],
+  [
+   "/symbols/greek/",
+   "Litery greckie"
+  ]
+ ],
+ "/symbols/culture/": [
+  [
+   "/symbols/currency/",
+   "Symbole walut"
+  ],
+  [
+   "/symbols/dice/",
+   "Symbole kości"
+  ],
+  [
+   "/symbols/eye/",
+   "Symbole oczu"
+  ],
+  [
+   "/symbols/flower/",
+   "Symbole kwiatów"
+  ],
+  [
+   "/symbols/fraction/",
+   "Symbole ułamkowe"
+  ],
+  [
+   "/symbols/gender/",
+   "Symbole płci"
+  ],
+  [
+   "/symbols/greek/",
+   "Litery greckie"
+  ],
+  [
+   "/symbols/kana/",
+   "Japońskie znaki"
+  ]
+ ],
+ "/symbols/currency/": [
+  [
+   "/symbols/dice/",
+   "Symbole kości"
+  ],
+  [
+   "/symbols/eye/",
+   "Symbole oczu"
+  ],
+  [
+   "/symbols/flower/",
+   "Symbole kwiatów"
+  ],
+  [
+   "/symbols/fraction/",
+   "Symbole ułamkowe"
+  ],
+  [
+   "/symbols/gender/",
+   "Symbole płci"
+  ],
+  [
+   "/symbols/greek/",
+   "Litery greckie"
+  ],
+  [
+   "/symbols/kana/",
+   "Japońskie znaki"
+  ],
+  [
+   "/symbols/korean/",
+   "Symbole koreańskie"
+  ]
+ ],
+ "/symbols/dice/": [
+  [
+   "/symbols/eye/",
+   "Symbole oczu"
+  ],
+  [
+   "/symbols/flower/",
+   "Symbole kwiatów"
+  ],
+  [
+   "/symbols/fraction/",
+   "Symbole ułamkowe"
+  ],
+  [
+   "/symbols/gender/",
+   "Symbole płci"
+  ],
+  [
+   "/symbols/greek/",
+   "Litery greckie"
+  ],
+  [
+   "/symbols/kana/",
+   "Japońskie znaki"
+  ],
+  [
+   "/symbols/korean/",
+   "Symbole koreańskie"
+  ],
+  [
+   "/symbols/latin-extended/",
+   "Rozszerzone znaki łacińskie"
+  ]
+ ],
+ "/symbols/eye/": [
+  [
+   "/symbols/flower/",
+   "Symbole kwiatów"
+  ],
+  [
+   "/symbols/fraction/",
+   "Symbole ułamkowe"
+  ],
+  [
+   "/symbols/gender/",
+   "Symbole płci"
+  ],
+  [
+   "/symbols/greek/",
+   "Litery greckie"
+  ],
+  [
+   "/symbols/kana/",
+   "Japońskie znaki"
+  ],
+  [
+   "/symbols/korean/",
+   "Symbole koreańskie"
+  ],
+  [
+   "/symbols/latin-extended/",
+   "Rozszerzone znaki łacińskie"
+  ],
+  [
+   "/symbols/latin/",
+   "Litery łacińskie"
+  ]
+ ],
+ "/symbols/flower/": [
+  [
+   "/symbols/fraction/",
+   "Symbole ułamkowe"
+  ],
+  [
+   "/symbols/gender/",
+   "Symbole płci"
+  ],
+  [
+   "/symbols/greek/",
+   "Litery greckie"
+  ],
+  [
+   "/symbols/kana/",
+   "Japońskie znaki"
+  ],
+  [
+   "/symbols/korean/",
+   "Symbole koreańskie"
+  ],
+  [
+   "/symbols/latin-extended/",
+   "Rozszerzone znaki łacińskie"
+  ],
+  [
+   "/symbols/latin/",
+   "Litery łacińskie"
+  ],
+  [
+   "/symbols/line/",
+   "Symbole linii"
+  ]
+ ],
+ "/symbols/fraction/": [
+  [
+   "/symbols/gender/",
+   "Symbole płci"
+  ],
+  [
+   "/symbols/greek/",
+   "Litery greckie"
+  ],
+  [
+   "/symbols/kana/",
+   "Japońskie znaki"
+  ],
+  [
+   "/symbols/korean/",
+   "Symbole koreańskie"
+  ],
+  [
+   "/symbols/latin-extended/",
+   "Rozszerzone znaki łacińskie"
+  ],
+  [
+   "/symbols/latin/",
+   "Litery łacińskie"
+  ],
+  [
+   "/symbols/line/",
+   "Symbole linii"
+  ],
+  [
+   "/symbols/mashup/",
+   "Symbole mashup"
+  ]
+ ],
+ "/symbols/gender/": [
+  [
+   "/symbols/greek/",
+   "Litery greckie"
+  ],
+  [
+   "/symbols/kana/",
+   "Japońskie znaki"
+  ],
+  [
+   "/symbols/korean/",
+   "Symbole koreańskie"
+  ],
+  [
+   "/symbols/latin-extended/",
+   "Rozszerzone znaki łacińskie"
+  ],
+  [
+   "/symbols/latin/",
+   "Litery łacińskie"
+  ],
+  [
+   "/symbols/line/",
+   "Symbole linii"
+  ],
+  [
+   "/symbols/mashup/",
+   "Symbole mashup"
+  ],
+  [
+   "/symbols/menu/",
+   "Menu"
+  ]
+ ],
+ "/symbols/greek/": [
+  [
+   "/symbols/kana/",
+   "Japońskie znaki"
+  ],
+  [
+   "/symbols/korean/",
+   "Symbole koreańskie"
+  ],
+  [
+   "/symbols/latin-extended/",
+   "Rozszerzone znaki łacińskie"
+  ],
+  [
+   "/symbols/latin/",
+   "Litery łacińskie"
+  ],
+  [
+   "/symbols/line/",
+   "Symbole linii"
+  ],
+  [
+   "/symbols/mashup/",
+   "Symbole mashup"
+  ],
+  [
+   "/symbols/menu/",
+   "Menu"
+  ],
+  [
+   "/symbols/misc/",
+   "Różne symbole"
+  ]
+ ],
+ "/symbols/kana/": [
+  [
+   "/symbols/korean/",
+   "Symbole koreańskie"
+  ],
+  [
+   "/symbols/latin-extended/",
+   "Rozszerzone znaki łacińskie"
+  ],
+  [
+   "/symbols/latin/",
+   "Litery łacińskie"
+  ],
+  [
+   "/symbols/line/",
+   "Symbole linii"
+  ],
+  [
+   "/symbols/mashup/",
+   "Symbole mashup"
+  ],
+  [
+   "/symbols/menu/",
+   "Menu"
+  ],
+  [
+   "/symbols/misc/",
+   "Różne symbole"
+  ],
+  [
+   "/symbols/monochrome/",
+   "Emoji monochromatyczne"
+  ]
+ ],
+ "/symbols/korean/": [
+  [
+   "/symbols/latin-extended/",
+   "Rozszerzone znaki łacińskie"
+  ],
+  [
+   "/symbols/latin/",
+   "Litery łacińskie"
+  ],
+  [
+   "/symbols/line/",
+   "Symbole linii"
+  ],
+  [
+   "/symbols/mashup/",
+   "Symbole mashup"
+  ],
+  [
+   "/symbols/menu/",
+   "Menu"
+  ],
+  [
+   "/symbols/misc/",
+   "Różne symbole"
+  ],
+  [
+   "/symbols/monochrome/",
+   "Emoji monochromatyczne"
+  ],
+  [
+   "/symbols/music/",
+   "Symbole muzyczne"
+  ]
+ ],
+ "/symbols/latin-extended/": [
+  [
+   "/symbols/latin/",
+   "Litery łacińskie"
+  ],
+  [
+   "/symbols/line/",
+   "Symbole linii"
+  ],
+  [
+   "/symbols/mashup/",
+   "Symbole mashup"
+  ],
+  [
+   "/symbols/menu/",
+   "Menu"
+  ],
+  [
+   "/symbols/misc/",
+   "Różne symbole"
+  ],
+  [
+   "/symbols/monochrome/",
+   "Emoji monochromatyczne"
+  ],
+  [
+   "/symbols/music/",
+   "Symbole muzyczne"
+  ],
+  [
+   "/symbols/number/",
+   "Symbole liczbowe"
+  ]
+ ],
+ "/symbols/latin/": [
+  [
+   "/symbols/line/",
+   "Symbole linii"
+  ],
+  [
+   "/symbols/mashup/",
+   "Symbole mashup"
+  ],
+  [
+   "/symbols/menu/",
+   "Menu"
+  ],
+  [
+   "/symbols/misc/",
+   "Różne symbole"
+  ],
+  [
+   "/symbols/monochrome/",
+   "Emoji monochromatyczne"
+  ],
+  [
+   "/symbols/music/",
+   "Symbole muzyczne"
+  ],
+  [
+   "/symbols/number/",
+   "Symbole liczbowe"
+  ],
+  [
+   "/symbols/other-shapes/",
+   "Inne kształty"
+  ]
+ ],
+ "/symbols/line/": [
+  [
+   "/symbols/mashup/",
+   "Symbole mashup"
+  ],
+  [
+   "/symbols/menu/",
+   "Menu"
+  ],
+  [
+   "/symbols/misc/",
+   "Różne symbole"
+  ],
+  [
+   "/symbols/monochrome/",
+   "Emoji monochromatyczne"
+  ],
+  [
+   "/symbols/music/",
+   "Symbole muzyczne"
+  ],
+  [
+   "/symbols/number/",
+   "Symbole liczbowe"
+  ],
+  [
+   "/symbols/other-shapes/",
+   "Inne kształty"
+  ],
+  [
+   "/symbols/pilcrow/",
+   "Znak akapitu"
+  ]
+ ],
+ "/symbols/mashup/": [
+  [
+   "/symbols/menu/",
+   "Menu"
+  ],
+  [
+   "/symbols/misc/",
+   "Różne symbole"
+  ],
+  [
+   "/symbols/monochrome/",
+   "Emoji monochromatyczne"
+  ],
+  [
+   "/symbols/music/",
+   "Symbole muzyczne"
+  ],
+  [
+   "/symbols/number/",
+   "Symbole liczbowe"
+  ],
+  [
+   "/symbols/other-shapes/",
+   "Inne kształty"
+  ],
+  [
+   "/symbols/pilcrow/",
+   "Znak akapitu"
+  ],
+  [
+   "/symbols/punctuation/",
+   "Znaki interpunkcyjne"
+  ]
+ ],
+ "/symbols/menu/": [
+  [
+   "/symbols/misc/",
+   "Różne symbole"
+  ],
+  [
+   "/symbols/monochrome/",
+   "Emoji monochromatyczne"
+  ],
+  [
+   "/symbols/music/",
+   "Symbole muzyczne"
+  ],
+  [
+   "/symbols/number/",
+   "Symbole liczbowe"
+  ],
+  [
+   "/symbols/other-shapes/",
+   "Inne kształty"
+  ],
+  [
+   "/symbols/pilcrow/",
+   "Znak akapitu"
+  ],
+  [
+   "/symbols/punctuation/",
+   "Znaki interpunkcyjne"
+  ],
+  [
+   "/symbols/quotation-mark/",
+   "Cudzysłów"
+  ]
+ ],
+ "/symbols/misc/": [
+  [
+   "/symbols/monochrome/",
+   "Emoji monochromatyczne"
+  ],
+  [
+   "/symbols/music/",
+   "Symbole muzyczne"
+  ],
+  [
+   "/symbols/number/",
+   "Symbole liczbowe"
+  ],
+  [
+   "/symbols/other-shapes/",
+   "Inne kształty"
+  ],
+  [
+   "/symbols/pilcrow/",
+   "Znak akapitu"
+  ],
+  [
+   "/symbols/punctuation/",
+   "Znaki interpunkcyjne"
+  ],
+  [
+   "/symbols/quotation-mark/",
+   "Cudzysłów"
+  ],
+  [
+   "/symbols/random-lines/",
+   "Losowe Linie"
+  ]
+ ],
+ "/symbols/monochrome/": [
+  [
+   "/symbols/music/",
+   "Symbole muzyczne"
+  ],
+  [
+   "/symbols/number/",
+   "Symbole liczbowe"
+  ],
+  [
+   "/symbols/other-shapes/",
+   "Inne kształty"
+  ],
+  [
+   "/symbols/pilcrow/",
+   "Znak akapitu"
+  ],
+  [
+   "/symbols/punctuation/",
+   "Znaki interpunkcyjne"
+  ],
+  [
+   "/symbols/quotation-mark/",
+   "Cudzysłów"
+  ],
+  [
+   "/symbols/random-lines/",
+   "Losowe Linie"
+  ],
+  [
+   "/symbols/square/",
+   "Kwadratowe symbole"
+  ]
+ ],
+ "/symbols/music/": [
+  [
+   "/symbols/number/",
+   "Symbole liczbowe"
+  ],
+  [
+   "/symbols/other-shapes/",
+   "Inne kształty"
+  ],
+  [
+   "/symbols/pilcrow/",
+   "Znak akapitu"
+  ],
+  [
+   "/symbols/punctuation/",
+   "Znaki interpunkcyjne"
+  ],
+  [
+   "/symbols/quotation-mark/",
+   "Cudzysłów"
+  ],
+  [
+   "/symbols/random-lines/",
+   "Losowe Linie"
+  ],
+  [
+   "/symbols/square/",
+   "Kwadratowe symbole"
+  ],
+  [
+   "/symbols/subscript-superscript/",
+   "Symbole indeksu dolnego / indeksu górnego"
+  ]
+ ],
+ "/symbols/number/": [
+  [
+   "/symbols/other-shapes/",
+   "Inne kształty"
+  ],
+  [
+   "/symbols/pilcrow/",
+   "Znak akapitu"
+  ],
+  [
+   "/symbols/punctuation/",
+   "Znaki interpunkcyjne"
+  ],
+  [
+   "/symbols/quotation-mark/",
+   "Cudzysłów"
+  ],
+  [
+   "/symbols/random-lines/",
+   "Losowe Linie"
+  ],
+  [
+   "/symbols/square/",
+   "Kwadratowe symbole"
+  ],
+  [
+   "/symbols/subscript-superscript/",
+   "Symbole indeksu dolnego / indeksu górnego"
+  ],
+  [
+   "/symbols/tech/",
+   "Symbole techniczne"
+  ]
+ ],
+ "/symbols/other-shapes/": [
+  [
+   "/symbols/pilcrow/",
+   "Znak akapitu"
+  ],
+  [
+   "/symbols/punctuation/",
+   "Znaki interpunkcyjne"
+  ],
+  [
+   "/symbols/quotation-mark/",
+   "Cudzysłów"
+  ],
+  [
+   "/symbols/random-lines/",
+   "Losowe Linie"
+  ],
+  [
+   "/symbols/square/",
+   "Kwadratowe symbole"
+  ],
+  [
+   "/symbols/subscript-superscript/",
+   "Symbole indeksu dolnego / indeksu górnego"
+  ],
+  [
+   "/symbols/tech/",
+   "Symbole techniczne"
+  ],
+  [
+   "/symbols/totem/",
+   "Symbole Totemów"
+  ]
+ ],
+ "/symbols/pilcrow/": [
+  [
+   "/symbols/punctuation/",
+   "Znaki interpunkcyjne"
+  ],
+  [
+   "/symbols/quotation-mark/",
+   "Cudzysłów"
+  ],
+  [
+   "/symbols/random-lines/",
+   "Losowe Linie"
+  ],
+  [
+   "/symbols/square/",
+   "Kwadratowe symbole"
+  ],
+  [
+   "/symbols/subscript-superscript/",
+   "Symbole indeksu dolnego / indeksu górnego"
+  ],
+  [
+   "/symbols/tech/",
+   "Symbole techniczne"
+  ],
+  [
+   "/symbols/totem/",
+   "Symbole Totemów"
+  ],
+  [
+   "/symbols/triangle/",
+   "Symbole trójkąta"
+  ]
+ ],
+ "/symbols/punctuation/": [
+  [
+   "/symbols/quotation-mark/",
+   "Cudzysłów"
+  ],
+  [
+   "/symbols/random-lines/",
+   "Losowe Linie"
+  ],
+  [
+   "/symbols/square/",
+   "Kwadratowe symbole"
+  ],
+  [
+   "/symbols/subscript-superscript/",
+   "Symbole indeksu dolnego / indeksu górnego"
+  ],
+  [
+   "/symbols/tech/",
+   "Symbole techniczne"
+  ],
+  [
+   "/symbols/totem/",
+   "Symbole Totemów"
+  ],
+  [
+   "/symbols/triangle/",
+   "Symbole trójkąta"
+  ],
+  [
+   "/symbols/unit/",
+   "Symbole jednostek"
+  ]
+ ],
+ "/symbols/quotation-mark/": [
+  [
+   "/symbols/random-lines/",
+   "Losowe Linie"
+  ],
+  [
+   "/symbols/square/",
+   "Kwadratowe symbole"
+  ],
+  [
+   "/symbols/subscript-superscript/",
+   "Symbole indeksu dolnego / indeksu górnego"
+  ],
+  [
+   "/symbols/tech/",
+   "Symbole techniczne"
+  ],
+  [
+   "/symbols/totem/",
+   "Symbole Totemów"
+  ],
+  [
+   "/symbols/triangle/",
+   "Symbole trójkąta"
+  ],
+  [
+   "/symbols/unit/",
+   "Symbole jednostek"
+  ],
+  [
+   "/symbols/weather/",
+   "Symbole pogody"
+  ]
+ ],
+ "/symbols/random-lines/": [
+  [
+   "/symbols/square/",
+   "Kwadratowe symbole"
+  ],
+  [
+   "/symbols/subscript-superscript/",
+   "Symbole indeksu dolnego / indeksu górnego"
+  ],
+  [
+   "/symbols/tech/",
+   "Symbole techniczne"
+  ],
+  [
+   "/symbols/totem/",
+   "Symbole Totemów"
+  ],
+  [
+   "/symbols/triangle/",
+   "Symbole trójkąta"
+  ],
+  [
+   "/symbols/unit/",
+   "Symbole jednostek"
+  ],
+  [
+   "/symbols/weather/",
+   "Symbole pogody"
+  ],
+  [
+   "/symbols/x-mark/",
+   "Symbole znaku x"
+  ]
+ ],
+ "/symbols/square/": [
+  [
+   "/symbols/subscript-superscript/",
+   "Symbole indeksu dolnego / indeksu górnego"
+  ],
+  [
+   "/symbols/tech/",
+   "Symbole techniczne"
+  ],
+  [
+   "/symbols/totem/",
+   "Symbole Totemów"
+  ],
+  [
+   "/symbols/triangle/",
+   "Symbole trójkąta"
+  ],
+  [
+   "/symbols/unit/",
+   "Symbole jednostek"
+  ],
+  [
+   "/symbols/weather/",
+   "Symbole pogody"
+  ],
+  [
+   "/symbols/x-mark/",
+   "Symbole znaku x"
+  ],
+  [
+   "/symbols/zodiac/",
+   "Symbole zodiaku"
+  ]
+ ],
+ "/symbols/subscript-superscript/": [
+  [
+   "/symbols/tech/",
+   "Symbole techniczne"
+  ],
+  [
+   "/symbols/totem/",
+   "Symbole Totemów"
+  ],
+  [
+   "/symbols/triangle/",
+   "Symbole trójkąta"
+  ],
+  [
+   "/symbols/unit/",
+   "Symbole jednostek"
+  ],
+  [
+   "/symbols/weather/",
+   "Symbole pogody"
+  ],
+  [
+   "/symbols/x-mark/",
+   "Symbole znaku x"
+  ],
+  [
+   "/symbols/zodiac/",
+   "Symbole zodiaku"
+  ],
+  [
+   "/symbols/arrow/",
+   "Symbole strzałek"
+  ]
+ ],
+ "/symbols/tech/": [
+  [
+   "/symbols/totem/",
+   "Symbole Totemów"
+  ],
+  [
+   "/symbols/triangle/",
+   "Symbole trójkąta"
+  ],
+  [
+   "/symbols/unit/",
+   "Symbole jednostek"
+  ],
+  [
+   "/symbols/weather/",
+   "Symbole pogody"
+  ],
+  [
+   "/symbols/x-mark/",
+   "Symbole znaku x"
+  ],
+  [
+   "/symbols/zodiac/",
+   "Symbole zodiaku"
+  ],
+  [
+   "/symbols/arrow/",
+   "Symbole strzałek"
+  ],
+  [
+   "/symbols/heart/",
+   "Symbole serca"
+  ]
+ ],
+ "/symbols/totem/": [
+  [
+   "/symbols/triangle/",
+   "Symbole trójkąta"
+  ],
+  [
+   "/symbols/unit/",
+   "Symbole jednostek"
+  ],
+  [
+   "/symbols/weather/",
+   "Symbole pogody"
+  ],
+  [
+   "/symbols/x-mark/",
+   "Symbole znaku x"
+  ],
+  [
+   "/symbols/zodiac/",
+   "Symbole zodiaku"
+  ],
+  [
+   "/symbols/arrow/",
+   "Symbole strzałek"
+  ],
+  [
+   "/symbols/heart/",
+   "Symbole serca"
+  ],
+  [
+   "/symbols/math/",
+   "Symbole matematyczne"
+  ]
+ ],
+ "/symbols/triangle/": [
+  [
+   "/symbols/unit/",
+   "Symbole jednostek"
+  ],
+  [
+   "/symbols/weather/",
+   "Symbole pogody"
+  ],
+  [
+   "/symbols/x-mark/",
+   "Symbole znaku x"
+  ],
+  [
+   "/symbols/zodiac/",
+   "Symbole zodiaku"
+  ],
+  [
+   "/symbols/arrow/",
+   "Symbole strzałek"
+  ],
+  [
+   "/symbols/heart/",
+   "Symbole serca"
+  ],
+  [
+   "/symbols/math/",
+   "Symbole matematyczne"
+  ],
+  [
+   "/symbols/pi/",
+   "Symbole PI"
+  ]
+ ],
+ "/symbols/unit/": [
+  [
+   "/symbols/weather/",
+   "Symbole pogody"
+  ],
+  [
+   "/symbols/x-mark/",
+   "Symbole znaku x"
+  ],
+  [
+   "/symbols/zodiac/",
+   "Symbole zodiaku"
+  ],
+  [
+   "/symbols/arrow/",
+   "Symbole strzałek"
+  ],
+  [
+   "/symbols/heart/",
+   "Symbole serca"
+  ],
+  [
+   "/symbols/math/",
+   "Symbole matematyczne"
+  ],
+  [
+   "/symbols/pi/",
+   "Symbole PI"
+  ],
+  [
+   "/symbols/star/",
+   "Symbole gwiazd"
+  ]
+ ],
+ "/symbols/weather/": [
+  [
+   "/symbols/x-mark/",
+   "Symbole znaku x"
+  ],
+  [
+   "/symbols/zodiac/",
+   "Symbole zodiaku"
+  ],
+  [
+   "/symbols/arrow/",
+   "Symbole strzałek"
+  ],
+  [
+   "/symbols/heart/",
+   "Symbole serca"
+  ],
+  [
+   "/symbols/math/",
+   "Symbole matematyczne"
+  ],
+  [
+   "/symbols/pi/",
+   "Symbole PI"
+  ],
+  [
+   "/symbols/star/",
+   "Symbole gwiazd"
+  ],
+  [
+   "/symbols/tick/",
+   "Symbole zaznaczenia i pola wyboru"
+  ]
+ ],
+ "/symbols/x-mark/": [
+  [
+   "/symbols/zodiac/",
+   "Symbole zodiaku"
+  ],
+  [
+   "/symbols/arrow/",
+   "Symbole strzałek"
+  ],
+  [
+   "/symbols/heart/",
+   "Symbole serca"
+  ],
+  [
+   "/symbols/math/",
+   "Symbole matematyczne"
+  ],
+  [
+   "/symbols/pi/",
+   "Symbole PI"
+  ],
+  [
+   "/symbols/star/",
+   "Symbole gwiazd"
+  ],
+  [
+   "/symbols/tick/",
+   "Symbole zaznaczenia i pola wyboru"
+  ],
+  [
+   "/symbols/activity/",
+   "Ludzie i działania"
+  ]
+ ],
+ "/symbols/zodiac/": [
+  [
+   "/symbols/arrow/",
+   "Symbole strzałek"
+  ],
+  [
+   "/symbols/heart/",
+   "Symbole serca"
+  ],
+  [
+   "/symbols/math/",
+   "Symbole matematyczne"
+  ],
+  [
+   "/symbols/pi/",
+   "Symbole PI"
+  ],
+  [
+   "/symbols/star/",
+   "Symbole gwiazd"
+  ],
+  [
+   "/symbols/tick/",
+   "Symbole zaznaczenia i pola wyboru"
+  ],
+  [
+   "/symbols/activity/",
+   "Ludzie i działania"
+  ],
+  [
+   "/symbols/animals/",
+   "Symbole zwierząt"
+  ]
+ ]
+}

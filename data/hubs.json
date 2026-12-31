@@ -1,0 +1,82 @@
+[
+ {
+  "key": "text",
+  "url": "/cool-text/",
+  "name": "Narzędzia tekstowe",
+  "color": "#0f766e",
+  "icon": "type",
+  "desc": "Czcionki, porównywanie tekstu i zamiana na mowę."
+ },
+ {
+  "key": "random",
+  "url": "/random/",
+  "name": "Generatory losowe",
+  "color": "#7c3aed",
+  "icon": "dices",
+  "desc": "Koło fortuny, liczby, drużyny i hasła."
+ },
+ {
+  "key": "time",
+  "url": "/time/",
+  "name": "Czas i minutniki",
+  "color": "#0369a1",
+  "icon": "clock",
+  "desc": "Zegary, stopery, minutniki i odliczanie."
+ },
+ {
+  "key": "test",
+  "url": "/test/",
+  "name": "Urządzenie, ekran i przydatne narzędzia",
+  "color": "#1d4ed8",
+  "icon": "monitor-smartphone",
+  "desc": "Testy sprzętu, narzędzia ekranowe, linijka i liczniki."
+ },
+ {
+  "key": "pdf",
+  "url": "/pdf/",
+  "name": "PDF, pliki i narzędzia deweloperskie",
+  "color": "#b91c1c",
+  "icon": "file-text",
+  "desc": "PDF, archiwa, skróty, JSON i formatowanie kodu."
+ },
+ {
+  "key": "image",
+  "url": "/image/",
+  "name": "Obraz, audio i wideo",
+  "color": "#047857",
+  "icon": "image",
+  "desc": "Edycja zdjęć, nagrywanie oraz obróbka audio i wideo."
+ },
+ {
+  "key": "game",
+  "url": "/game/",
+  "name": "Gry",
+  "color": "#dc2626",
+  "icon": "gamepad-2",
+  "desc": "Gry i światy 3D działające w przeglądarce."
+ },
+ {
+  "key": "converter",
+  "url": "/converter/",
+  "name": "Konwertery",
+  "color": "#a16207",
+  "icon": "arrow-left-right",
+  "desc": "Konwersja obrazów, audio, wideo, PDF i tekstu."
+ },
+ {
+  "key": "emoji",
+  "url": "/emoji/list/",
+  "name": "Emoji",
+  "color": "#d97706",
+  "icon": "smile",
+  "desc": "Listy emoji i emotikony do skopiowania."
+ },
+ {
+  "key": "symbols",
+  "url": "/symbols/",
+  "name": "Symbole",
+  "color": "#2563eb",
+  "icon": "shapes",
+  "desc": "Znaki, strzałki i glify gotowe do wklejenia."
+ }
+]

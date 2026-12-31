@@ -1,0 +1,1 @@
+{{ define "main" }}{{ partial "crumbs.html" . }}<div class="pagehead"><h1>{{ .Params.h1 }}</h1></div><ul class="prose"><li><a href="/">Strona główna</a></li>{{ range where site.Pages "Kind" "section" }}{{ if .Params.hub }}<li><a href="{{ .RelPermalink }}">{{ .Params.h1 }}</a></li>{{ end }}{{ end }}</ul>{{ end }}

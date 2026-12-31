@@ -1,0 +1,5 @@
+{{ define "main" }}{{ partial "crumbs.html" . }}
+<div class="pagehead"><h1>{{ .Params.h1 }}</h1>{{ with .Description }}<p class="sub">{{ . }}</p>{{ end }}
+{{ if eq .Section "tools" }}<p class="status label">{{ if .Content }}<span class="live">Działa od razu</span>{{ end }}<span>{{ .Params.category }}</span></p>{{ end }}</div>
+{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}{{ partial "ad.html" (dict "page" . "c" "mid") }}
+{{ $live := partialCached "published.html" . }}{{ with index hugo.Data.related .RelPermalink }}<h2>Podobne narzędzia</h2><ul class="grid">{{ range . }}{{ $u := index . 0 }}{{ $h := index . 1 }}{{ if index $live $u }}<li><a class="card" href="{{ $u }}"><span class="card-top"><strong>{{ $h }}</strong>{{ partial "icon.html" "arrow-up-right" }}</span></a></li>{{ end }}{{ end }}</ul>{{ end }}{{ end }}

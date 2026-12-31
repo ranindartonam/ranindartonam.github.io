@@ -1,0 +1,10 @@
+{{ define "main" }}{{ $tools := where site.RegularPages "Section" "tools" }}
+<section class="hero"><div class="label eyebrow">Darmowe · Bez rejestracji{{ with len $tools }} · {{ partial "count.html" . }}{{ end }}</div>
+<h1>{{ .Params.h1 }}</h1><p class="lead">Darmowe narzędzia działające w przeglądarce, bez instalacji i bez zakładania konta.</p>
+{{ partial "search.html" (dict "ph" "Czego potrzebujesz? Np. test klawiatury") }}
+<ul class="chips">{{ range site.Params.popular }}{{ $u := . }}{{ range where site.Pages "RelPermalink" $u }}<li><a href="{{ .RelPermalink }}">{{ if eq .RelPermalink "/emoji/list/" }}Lista emoji{{ else }}{{ .Params.h1 }}{{ end }}</a></li>{{ end }}{{ end }}</ul></section>
+{{ $cats := slice }}{{ range hugo.Data.hubs }}{{ $h := . }}{{ range where site.Pages "Kind" "section" }}{{ if eq .Params.hub $h.key }}{{ $cats = $cats | append (dict "h" $h "u" .RelPermalink) }}{{ end }}{{ end }}{{ end }}
+{{ with $cats }}<div class="section-head"><h2>Kategorie</h2><span class="label">Kategorie: {{ len . }}</span></div>
+<div class="grid">{{ range . }}<a class="card cat" href="{{ .u }}"><span class="row"><span class="box">{{ partial "icon.html" .h.icon }}</span><small>{{ len (where $tools "Params.hub" .h.key) }}</small></span><strong>{{ .h.name }}</strong><p>{{ .h.desc }}</p></a>{{ end }}</div>{{ end }}
+{{ with first 6 $tools }}<h2>Narzędzia</h2><div class="grid">{{ range . }}{{ partial "card.html" . }}{{ end }}</div>{{ end }}
+{{ partial "ad.html" (dict "page" . "c" "mid") }}{{ end }}

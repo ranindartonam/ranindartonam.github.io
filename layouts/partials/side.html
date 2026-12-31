@@ -1,0 +1,5 @@
+<span class="label">Kategorie</span>
+<a href="/"{{ if .IsHome }} class="on" aria-current="page"{{ end }}><span class="n">Strona główna</span></a>
+{{ range hugo.Data.hubs }}{{ $h := . }}{{ $on := eq .key $.Params.hub }}{{ $count := len (where (where site.RegularPages "Section" "tools") "Params.hub" .key) }}
+{{ range where site.Pages "Kind" "section" }}{{ if eq .Params.hub $h.key }}<a href="{{ .RelPermalink }}"{{ if $on }} class="on"{{ end }}>{{ partial "icon.html" $h.icon }}<span class="n">{{ $h.name }}</span><small>{{ $count }}</small></a>{{ end }}{{ end }}{{ end }}
+<div class="note"><span class="label">Bez rejestracji</span><p>Wszystkie narzędzia działają od razu w przeglądarce. Nic nie instalujesz.</p></div>

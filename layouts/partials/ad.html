@@ -1,0 +1,8 @@
+{{ $p := .page }}{{ $full := or $p.IsHome (eq $p.Kind "section") (gt (len $p.Content) 0) }}
+{{ if and $full (or site.Params.ads hugo.IsServer) }}{{ $size := index (dict "rail" "300 × 600" "mid" "728 × 90"
+"anchor" "970 × 90") .c }}
+{{ if eq .c "anchor" }}<div class="anchor-bar">{{ end }}<div class="ad {{ .c }}">{{ if site.Params.ads }}<ins
+            class="adsbygoogle" data-ad-client="{{ site.Params.adClient }}"></ins>{{ else }}<span>REKLAMA</span><span>{{
+            $size }}</span>{{ if ne .c "anchor" }}Miejsce na baner reklamowy{{ end }}{{ end }}</div>
+    {{ if eq .c "anchor" }}<button type="button" aria-label="Zamknij reklamę">{{ partial "icon.html" "x" }}</button>
+</div>{{ end }}{{ end }}
