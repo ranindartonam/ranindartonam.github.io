@@ -1,5 +1,5 @@
 baseURL = "https://ranindartonam.github.io/"
-languageCode = "pl"
+locale = "pl"
 title = "PL"
 enableRobotsTXT = true
 disableKinds = ["taxonomy","term","RSS"]
