@@ -122,7 +122,9 @@ header {
 .logo {
     display: grid;
     place-items: center;
-    width: 28px;
+    min-width: 28px;
+    padding: 0 8px;
+    white-space: nowrap;
     height: 28px;
     border-radius: 6px;
     background: var(--text);
@@ -934,14 +936,4 @@ footer {
     .grid {
         grid-template-columns: minmax(0, 1fr)
     }
-}
-
-.thumb {
-    margin-bottom: 12px;
-    font-size: 20px
-}
-
-.thumb .i {
-    width: 22px;
-    height: 22px
 }

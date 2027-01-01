@@ -2,13 +2,11 @@
 <html lang="pl">
 
 <head>
-    <meta name="google-site-verification" content="Xlw3QfjcYi9b11Yampj1nXYPAEEp1zAKjL4iupKO2ZU" />
     <meta charset="utf-8">
-    <meta name="google-site-verification" content="W4ok7WzYeJsIx-BIQ5hn3mkvUXC0vUB7aoTxUfn3OO8" />
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    {{- $t := cond .IsHome .Title (printf "%s | PL" .Title) }}
-    {{- $d := printf "%s – %s. Darmowe narzędzie online w serwisie PL, bez instalacji i rejestracji." (.Params.h1 | default .Title) (.Params.category | default "PL") }}
-    {{- $url := .Permalink }}{{ if eq .Kind "section" }}{{ $pg := .Paginate (where (where site.RegularPages "Section" "tools") "Params.hub" .Params.hub) }}{{ $url = $pg.URL | absURL }}{{ if gt $pg.PageNumber 1 }}{{ $t = printf "%s – strona %d | PL" .Title $pg.PageNumber }}{{ $d = printf "Strona %d. %s" $pg.PageNumber $d }}{{ end }}{{ end }}
+    {{- $t := .Title }}
+    {{- $d := printf "%s – %s. Darmowe narzędzie online w serwisie Rani Ndartonam, bez instalacji i rejestracji." (.Params.h1 | default .Title) (.Params.category | default "Rani Ndartonam") }}
+    {{- $url := .Permalink }}{{ if eq .Kind "section" }}{{ $pg := .Paginate (where (where site.RegularPages "Section" "tools") "Params.hub" .Params.hub) }}{{ $url = $pg.URL | absURL }}{{ if gt $pg.PageNumber 1 }}{{ $t = printf "%s – strona %d" .Title $pg.PageNumber }}{{ $d = printf "Strona %d. %s" $pg.PageNumber $d }}{{ end }}{{ end }}
     <title>{{ $t }}</title>
     <meta name="description" content="{{ $d }}">
     <link rel="canonical" href="{{ $url }}">
@@ -22,8 +20,7 @@
     <link rel="preload" href="/fonts/inter-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
     {{ with resources.Get "css/main.css" | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
-    {{ $css := .Params.css }}{{ $js := .Params.js }}{{ if and (eq .Section "tools") .File }}{{ $css = $css | default (slice (printf "css/%s.css" .File.ContentBaseName)) }}{{ $js = $js | default (slice (printf "js/%s.js" .File.ContentBaseName)) }}{{ end }}
-    {{ range $css }}{{ with resources.Get . }}{{ with . | minify | fingerprint }}
+    {{ range .Params.css }}{{ with resources.Get . }}{{ with . | minify | fingerprint }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}{{ end }}{{ end }}
     {{ if ne .Kind "404" }}{{ partial "schema.html" . }}{{ end }}
     {{ if and site.Params.ads site.Params.adClient }}
@@ -36,7 +33,7 @@
     <header>
         <div class="brand"><button id="menu" type="button" aria-label="Menu" aria-controls="side"
                 aria-expanded="false">{{ partial "icon.html" "menu" }}</button><a class="logo" href="/"
-                aria-label="PL – strona główna">PL</a></div>
+                aria-label="Rani Ndartonam – strona główna">RN</a></div>
         {{ partial "search.html" (dict "id" "q" "ph" "Szukaj narzędzi…") }}
         <nav class="top" aria-label="Informacje"><a href="/about/">O nas</a><a href="/contact/">Kontakt</a></nav>
     </header>
@@ -47,20 +44,20 @@
             <aside>{{ partial "ad.html" (dict "page" . "c" "rail") }}</aside>
         </main>
         <footer>
-            <div class="foot"><a class="logo" href="/" aria-label="PL – strona główna">PL</a>
+            <div class="foot"><a class="logo" href="/" aria-label="Rani Ndartonam – strona główna">RN</a>
                 <nav aria-label="Stopka"><a href="/about/">O nas</a><a href="/contact/">Kontakt</a><a
                         href="/privacy-policy/">Prywatność</a><a href="/terms/">Regulamin</a><a href="/sitemap/">Mapa
                         strony</a>{{ if site.Params.ads }}<a href="#" id="consent">Ustawienia cookies</a>{{ end }}</nav>
             </div>
             <div class="foot">
-                <p>© {{ now.Year }} PL. Wszystkie narzędzia są darmowe.</p>
+                <p>© {{ now.Year }} Rani Ndartonam. Wszystkie narzędzia są darmowe.</p>
                 <p class="label">Działa w przeglądarce</p>
             </div>
         </footer>
     </div>
     {{ partial "ad.html" (dict "page" . "c" "anchor") }}
     <script src="/js/app.js" defer></script>
-    {{ range $js }}{{ with resources.Get . }}{{ with . | minify | fingerprint }}
+    {{ range .Params.js }}{{ with resources.Get . }}{{ with . | minify | fingerprint }}
     <script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}{{ end }}{{ end }}
 </body>
 

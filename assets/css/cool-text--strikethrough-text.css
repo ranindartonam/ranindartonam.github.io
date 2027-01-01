@@ -1,0 +1,26 @@
+.stt { --stt-border: #d5d9e0; --stt-accent: #1a5fd0; max-width: 100%; margin: 1.5rem 0; }
+.stt *, .stt *::before, .stt *::after { box-sizing: border-box; }
+.stt-label { display: block; margin-bottom: .4rem; font-weight: 700; }
+.stt textarea, .stt select { width: 100%; padding: .7rem; border: 1px solid var(--stt-border); border-radius: 8px; font: inherit; }
+.stt textarea { resize: vertical; }
+.stt select { width: auto; margin-bottom: .6rem; }
+.stt-options { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin: .8rem 0; padding: .8rem; border: 1px solid var(--stt-border); border-radius: 8px; }
+.stt-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.stt button { min-height: 44px; padding: .5rem 1rem; border: 1px solid var(--stt-accent); border-radius: 8px; background: #fff; color: var(--stt-accent); font: inherit; cursor: pointer; }
+.stt button:hover:not(:disabled), .stt button[aria-pressed="true"] { background: var(--stt-accent); color: #fff; }
+.stt button:disabled { opacity: .45; cursor: not-allowed; }
+.stt button:focus-visible, .stt textarea:focus-visible, .stt select:focus-visible { outline: 3px solid #f0a500; outline-offset: 2px; }
+.stt-status { min-height: 1.5em; margin: .5rem 0; }
+.stt-results { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: .8rem; }
+.stt-card { display: flex; flex-wrap: wrap; align-content: start; gap: .5rem; padding: .8rem; border: 1px solid var(--stt-border); border-radius: 8px; }
+.stt-card strong, .stt-output { width: 100%; }
+.stt-card.stt-active { border-color: var(--stt-accent); box-shadow: 0 0 0 1px var(--stt-accent); }
+.stt-output { max-height: 7.5em; overflow: auto; line-height: 1.8; white-space: pre-wrap; overflow-wrap: anywhere; }
+.stt-preview-panel { margin-top: 1.5rem; }
+.stt-preview { margin-bottom: .8rem; padding: 1rem; border: 1px solid var(--stt-border); line-height: 1.8; white-space: pre-wrap; overflow-wrap: anywhere; color: #111; }
+.stt-chat { max-width: 420px; border-radius: 16px 16px 4px 16px; background: #dcf8c6; }
+.stt-post { max-width: 560px; border-radius: 8px; background: #fff; }
+.stt-bio { max-width: 320px; border-radius: 8px; background: #f4f5f7; text-align: center; }
+.stt-counts { padding-left: 1.2rem; }
+.stt-over { color: #b00020; font-weight: 700; }
+.stt-hidden { position: fixed; top: 0; left: 0; opacity: 0; }
