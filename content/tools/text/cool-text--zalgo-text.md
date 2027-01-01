@@ -6,9 +6,10 @@ slug: "zalgo-text"
 url: "/cool-text/zalgo-text/"
 lastmod: 2027-01-01
 draft: false
+css: ["css/cool-text--zalgo-text.css"]
+js: ["js/cool-text--zalgo-text.js"]
 ---
 
-<link rel="stylesheet" href="/css/cool-text--zalgo-text.css">
 
 <div id="zg-app" class="zg">
 <noscript><p>Włącz JavaScript, aby korzystać z konwertera.</p></noscript>
@@ -53,8 +54,6 @@ draft: false
 <ul id="zg-fit"></ul>
 </div>
 </div>
-
-<script src="/js/cool-text--zalgo-text.js" defer></script>
 
 ## Jak korzystać z konwertera Zalgo
 

@@ -6,9 +6,9 @@ url: "/cool-text/invisible-ink/"
 description: "Niewidzialny tusz online: stwórz ozdobny lub pusty tekst, ukryj tajną wiadomość i wykryj niewidoczne znaki. Darmowy generator, kopiuj i wklej w sekundę."
 lastmod: 2026-12-31
 draft: false
+css: ["css/cool-text--invisible-ink.css"]
+js: ["js/cool-text--invisible-ink.js"]
 ---
-
-<link rel="stylesheet" href="/css/cool-text--invisible-ink.css">
 
 <div id="ink-tool" class="ink">
 <div class="ink-tabs" role="tablist" aria-label="Narzędzia">
@@ -95,8 +95,6 @@ draft: false
 </section>
 <p id="ink-status" class="ink-status" role="status" aria-live="polite"></p>
 </div>
-
-<script src="/js/cool-text--invisible-ink.js" defer></script>
 
 Generator tworzy ozdobny „tusz”, puste znaki i ukryte wiadomości. Wszystko działa w Twojej przeglądarce, a wpisany tekst nie jest wysyłany na serwer.
 

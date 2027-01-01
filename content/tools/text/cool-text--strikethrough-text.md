@@ -6,11 +6,12 @@ url: "/cool-text/strikethrough-text/"
 description: "Generator przekreślonego tekstu online: przekreśl cały tekst lub fragment, skopiuj wynik na WhatsApp, Instagram, Discord i X albo pobierz go jako PNG."
 lastmod: 2027-01-01
 draft: false
+css: ["css/cool-text--strikethrough-text.css"]
+js: ["js/cool-text--strikethrough-text.js"]
 ---
 
 Wpisz tekst, wybierz styl i skopiuj wynik. Możesz przekreślić całość albo tylko fragment, na przykład starą cenę czy nieaktualną datę.
 
-<link rel="stylesheet" href="/css/cool-text--strikethrough-text.css">
 <div id="stt" class="stt">
 <noscript><p>Włącz JavaScript, aby korzystać z generatora.</p></noscript>
 <label class="stt-label" for="stt-input">Twój tekst</label>
@@ -40,7 +41,6 @@ Wpisz tekst, wybierz styl i skopiuj wynik. Możesz przekreślić całość albo 
 <button type="button" id="stt-png">Pobierz jako PNG</button>
 </div>
 </div>
-<script src="/js/cool-text--strikethrough-text.js" defer></script>
 
 ## Jak korzystać z generatora
 

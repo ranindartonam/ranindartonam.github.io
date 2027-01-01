@@ -6,9 +6,10 @@ slug: "cursive"
 url: "/cool-text/cursive/"
 lastmod: 2026-12-31
 draft: false
+css: ["css/cool-text--cursive.css"]
+js: ["js/cool-text--cursive.js"]
 ---
 
-<link rel="stylesheet" href="/css/cool-text--cursive.css">
 <div class="kg" id="kg">
 <label for="kg-input">Twój tekst</label>
 <textarea id="kg-input" rows="3" maxlength="500" placeholder="Dzień dobry, zażółć gęślą jaźń"></textarea>
@@ -49,7 +50,6 @@ draft: false
 </div>
 <noscript>Aby korzystać z generatora, włącz JavaScript.</noscript>
 </div>
-<script src="/js/cool-text--cursive.js" defer></script>
 
 Zamień zwykły tekst w ozdobne pismo, które skopiujesz do bio, podpisu pod zdjęciem lub wiadomości. Generator obsługuje litery ą, ć, ę, ł, ń, ó, ś, ź i ż, a tekst przetwarzany jest w Twojej przeglądarce.
 

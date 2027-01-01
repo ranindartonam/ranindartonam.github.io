@@ -6,9 +6,9 @@ slug: "small-caps"
 url: "/cool-text/small-caps/"
 lastmod: 2027-01-01
 draft: false
+css: ["css/cool-text--small-caps.css"]
+js: ["js/cool-text--small-caps.js"]
 ---
-
-<link rel="stylesheet" href="/css/cool-text--small-caps.css">
 
 <div id="sc-tool">
 <label for="sc-input">Wpisz lub wklej tekst:</label>
@@ -29,8 +29,6 @@ draft: false
 </details>
 <noscript><p>Włącz obsługę JavaScript, aby korzystać z generatora.</p></noscript>
 </div>
-
-<script src="/js/cool-text--small-caps.js" defer></script>
 
 Ten darmowy generator zamienia zwykły tekst na **ᴋᴀᴘɪᴛᴀʟɪᴋɪ**, czyli małe litery o kształcie wielkich. Działa w przeglądarce, bez rejestracji, i zachowuje polskie znaki.
 

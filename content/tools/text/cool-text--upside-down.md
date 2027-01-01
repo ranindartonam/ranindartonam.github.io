@@ -6,11 +6,12 @@ slug: "upside-down"
 url: "/cool-text/upside-down/"
 lastmod: 2027-01-01
 draft: false
+css: ["css/cool-text--upside-down.css"]
+js: ["js/cool-text--upside-down.js"]
 ---
 
 Wpisz tekst, a od razu zobaczysz go do góry nogami. Skopiuj wynik i wklej go w mediach społecznościowych, na czacie lub w nazwie użytkownika. Narzędzie obsługuje polskie litery i działa w Twojej przeglądarce.
 
-<link rel="stylesheet" href="/css/cool-text--upside-down.css">
 
 <div id="udt">
   <label for="udt-input">Twój tekst</label>
@@ -45,7 +46,6 @@ Wpisz tekst, a od razu zobaczysz go do góry nogami. Skopiuj wynik i wklej go w 
   <noscript><p>Włącz JavaScript, aby korzystać z generatora.</p></noscript>
 </div>
 
-<script src="/js/cool-text--upside-down.js" defer></script>
 
 ## Jak korzystać z generatora?
 
