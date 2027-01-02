@@ -10,3 +10,8 @@ https://ranindartonam.github.io/cool-text/upside-down/
 https://ranindartonam.github.io/cool-text/zalgo-text/
 
 2/1/2027
+http://localhost:1313/instagram/fonts/
+http://localhost:1313/cool-text/bold-italic/
+http://localhost:1313/cool-text/bubble/
+
+3/1/2027
